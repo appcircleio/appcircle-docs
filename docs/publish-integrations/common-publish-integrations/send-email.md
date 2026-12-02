@@ -1,5 +1,5 @@
 ---
-title: Send Email
+title: Send Email (Publish Flow)
 sidebar_label: Send Email
 description: Allows you to send customized emails from Publish Flow steps.
 tags: [send email, publish]

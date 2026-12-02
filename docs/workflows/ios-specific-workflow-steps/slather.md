@@ -1,5 +1,6 @@
 ---
-title: Slather
+title: Slather Workflow Step
+sidebar_label: Slather
 description: Use Slather to convert Xcode's test results into various formats. Prerequisites include Xcodebuild for Tests and Git Clone.
 tags: [slather, ios, build, test, unit, testing, step]
 ---

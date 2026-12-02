@@ -1,5 +1,6 @@
 ---
-title: CodePush SDK
+title: CodePush SDK for React Native
+sidebar_label: CodePush SDK
 description: Learn how to integrate Appcircle CodePush SDK to React Native projects.
 tags: [appcircle codepush, sdk, codepush, react native]
 sidebar_position: 2

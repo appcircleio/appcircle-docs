@@ -1,10 +1,13 @@
 ---
-title: Build Cache
+title: Build Cache Workflow Steps
+sidebar_label: Build Cache
 description: Build Cache in Appcircle
 tags: [cache push, cache pull, efficiency, data sharing]
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
+
+# Build Cache
 
 ## [Cache Push](/workflows/common-workflow-steps/build-cache/cache-push)
 

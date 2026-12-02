@@ -1,5 +1,6 @@
 ---
-title: Enterprise App Store and Testing Distribution in DMZ
+title: EAS and Testing Distribution in DMZ
+sidebar_label: Enterprise App Store and Testing Distribution in DMZ
 description: Learn how to create a server in DMZ for Appcircle Enterprise App Store and Testing Distribution for accessing from internet.
 tags:
   [
@@ -25,6 +26,8 @@ import UFWConfiguration from '@site/docs/self-hosted-appcircle/install-server/li
 import SwapConfiguration from '@site/docs/self-hosted-appcircle/install-server/linux-package/configure-server/\_swap-configuration.mdx';
 import DowntimeCaution from '@site/docs/self-hosted-appcircle/install-server/linux-package/configure-server/\_appcircle-server-downtime-caution.mdx';
 import Screenshot from '@site/src/components/Screenshot';
+
+# Enterprise App Store and Testing Distribution in DMZ
 
 ## Overview
 

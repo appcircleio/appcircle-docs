@@ -1,5 +1,6 @@
 ---
-title: API Keys
+title: Organization API Keys
+sidebar_label: API Keys
 description: Learn how to generate and manage your API Keys.
 tags: [security, api key, token]
 ---

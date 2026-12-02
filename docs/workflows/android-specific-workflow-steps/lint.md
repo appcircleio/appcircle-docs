@@ -1,5 +1,6 @@
 ---
-title: Lint
+title: Android Lint Workflow Step
+sidebar_label: Lint
 description: Learn how to use the Android Lint workflow step in Appcircle
 tags: [android, mobile, lint]
 ---

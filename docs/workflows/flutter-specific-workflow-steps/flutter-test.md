@@ -1,5 +1,6 @@
 ---
-title: Flutter Test
+title: Flutter Test Workflow Step
+sidebar_label: Flutter Test
 description: This component allows you to run Flutter unit tests.
 tags: [flutter, test, unit]
 ---

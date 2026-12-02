@@ -1,5 +1,6 @@
 ---
-title: Cache Push 
+title: Cache Push Workflow Step
+sidebar_label: Cache Push
 description: Optimize your workflow by utilizing Cache Push to save and streamline data access, improving speed and reliability in your projects.
 tags: [cache push, optimization, storage, dependencies, cache structure]
 ---

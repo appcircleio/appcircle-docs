@@ -1,5 +1,6 @@
 ---
-title: Xcode Select
+title: Xcode Select Workflow Step
+sidebar_label: Xcode Select
 description: Specify Xcode version for your build process with Xcode Select.
 tags: [xcode, version, workflow, step]
 ---

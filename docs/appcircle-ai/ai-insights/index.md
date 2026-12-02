@@ -1,5 +1,6 @@
 ---
-title: AI Insights
+title: AI Insights for Build History
+sidebar_label: AI Insights
 description: AI Insights turns your Appcircle build history into answers - trends, root causes, and a maturity score, generated from your CI data.
 tags: [appcircle ai, ai insights, build insights]
 sidebar_position: 4

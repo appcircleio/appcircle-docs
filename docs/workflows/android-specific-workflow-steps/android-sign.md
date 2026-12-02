@@ -1,5 +1,6 @@
 ---
-title: Android Sign
+title: Android Sign Workflow Step
+sidebar_label: Android Sign
 description: This step signs your APK or AAB with the given Android keystore and exports a binary file compatible with Android devices.
 tags: [android, mobile, sign]
 ---

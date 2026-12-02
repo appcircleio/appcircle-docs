@@ -1,5 +1,6 @@
 ---
-title: Auto Re-sign
+title: Auto Re-sign Configuration
+sidebar_label: Auto Re-sign
 description: Learn how to automatically re-sign your binary in the Publish module of Appcircle
 slug: /publish-to-stores-module/publish-information/auto-resign-configuration
 tags: [publish, publish module, auto, re-sign, configuration]

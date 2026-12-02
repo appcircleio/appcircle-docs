@@ -1,5 +1,6 @@
 ---
-title: MobSF Binary Scan
+title: MobSF Binary Scan (Publish Flow)
+sidebar_label: MobSF Binary Scan
 description: Scan the binary being published with MobSF and stop the publish flow on a security finding or a low security score.
 tags: [mobsf, security, scan, binary scan, publish, publish module]
 ---

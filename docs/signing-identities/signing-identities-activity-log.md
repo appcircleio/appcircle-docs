@@ -1,5 +1,6 @@
 ---
-title: Activity Log
+title: Signing Identities Activity Log
+sidebar_label: Activity Log
 description: Understand the Activity Log for Signing Identities in Appcircle, providing visibility on the usage of signing identities module over a given time period.
 tags: [activity log, signing identities]
 sidebar_position: 7

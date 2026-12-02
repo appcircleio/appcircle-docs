@@ -1,5 +1,6 @@
 ---
-title: Credentials
+title: Organization Credentials
+sidebar_label: Credentials
 description: Manage and securely store your credentials in Appcircle. Easily configure and access API keys, and other sensitive information.
 tags: [security, api keys, authentication, sensitive data, storage]
 ---

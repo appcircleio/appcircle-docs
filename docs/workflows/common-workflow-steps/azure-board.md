@@ -1,5 +1,6 @@
 ---
-title: Azure Boards
+title: Azure Boards Workflow Step
+sidebar_label: Azure Boards
 description: Manage your software development process with Azure Boards. Track work items' progress throughout the development lifecycle.
 tags: [workflow, build and test, azure, boards]
 ---
