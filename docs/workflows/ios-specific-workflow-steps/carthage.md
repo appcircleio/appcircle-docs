@@ -1,5 +1,6 @@
 ---
-title: Carthage
+title: Carthage Workflow Step
+sidebar_label: Carthage
 description: Appcircle supports Carthage for dependency management in iOS projects.
 tags: [carthage, ios, management, workflow, step]
 ---

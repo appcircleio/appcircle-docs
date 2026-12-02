@@ -1,5 +1,6 @@
 ---
-title: FTP Upload
+title: FTP Upload Workflow Step
+sidebar_label: FTP Upload
 description: Streamline your file transfers with FTP Upload. Secure, fast, and reliable FTP solutions to enhance your data management and operational efficiency.
 tags: [file, transfer, secure, fast, upload file]
 ---

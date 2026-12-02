@@ -1,11 +1,14 @@
 ---
-title: Triggers
+title: Build Triggers and Manual Builds
+sidebar_label: Triggers
 description: Learn how to build manually or automatically with webhooks, event-based triggers, and scheduled triggers in Appcircle
 tags: [build, build process management, manual build, automatic build, triggers, webhooks, scheduled build, cron]
 sidebar_position: 5
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
+
+# Triggers
 
 There are multiple ways to trigger a build in Appcircle. You can run builds manually, automate the build process with various event-based triggers, or schedule builds to run automatically at times you define.
 

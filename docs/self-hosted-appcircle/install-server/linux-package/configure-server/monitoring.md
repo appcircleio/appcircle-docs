@@ -1,5 +1,6 @@
 ---
-title: Monitoring
+title: Server Monitoring with Grafana
+sidebar_label: Monitoring
 description: Monitoring the Appcircle Server service logs and metrics with Grafana.
 tags: [monitoring, logging, grafana]
 sidebar_position: 90
@@ -11,6 +12,8 @@ import RestartAppcircleServer from '@site/docs/self-hosted-appcircle/install-ser
 import DowntimeCaution from '@site/docs/self-hosted-appcircle/install-server/linux-package/configure-server/\_appcircle-server-downtime-caution.mdx';
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+
+# Monitoring
 
 ## Overview
 

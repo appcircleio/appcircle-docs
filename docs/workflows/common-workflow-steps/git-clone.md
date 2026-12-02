@@ -1,5 +1,6 @@
 ---
-title: Git Clone
+title: Git Clone Workflow Step
+sidebar_label: Git Clone
 description: Learn more about Git Clone step in Appcircle.
 tags: [git, clone, workflow, step]
 ---

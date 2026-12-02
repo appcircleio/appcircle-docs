@@ -1,11 +1,14 @@
 ---
-title: Upgrades
+title: Helm Chart Upgrades
+sidebar_label: Upgrades
 description: Learn how to upgrade the Appcircle server Helm chart deployment
 tags: [self-hosted, helm, configuration, kubernetes]
 sidebar_position: 30
 ---
 
 import NeedHelp from '@site/docs/\_need-help.mdx';
+
+# Upgrades
 
 To **upgrade** the Appcircle server to the **latest** version and apply any configuration changes, you can follow the sections below.
 

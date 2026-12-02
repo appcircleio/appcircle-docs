@@ -1,5 +1,5 @@
 ---
-title: Troubleshooting & FAQ for Appcircle Server and Runner
+title: Server and Runner Troubleshooting & FAQ
 description: Troubleshooting and FAQ for Appcircle server and runner
 tags: [troubleshooting, faq, self-hosted]
 sidebar_position: 80

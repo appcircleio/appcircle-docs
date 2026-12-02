@@ -1,5 +1,6 @@
 ---
-title: Detekt
+title: Detekt Workflow Step
+sidebar_label: Detekt
 description: Detekt step, checks for code smells, performance problems, bugs, and adherence to best practices, offering configurable rules and plugins for customization.
 tags: [detekt, android, code quality]
 ---

@@ -1,5 +1,6 @@
 ---
-title: My Account
+title: My Account Settings
+sidebar_label: My Account
 description: Learn how to manage your personal account details
 tags: [account, account management]
 ---

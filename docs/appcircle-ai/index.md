@@ -1,5 +1,6 @@
 ---
-title: Appcircle AI
+title: Appcircle AI Features Overview
+sidebar_label: Appcircle AI
 description: Explore AI-powered Appcircle and all AI-related features.
 tags: [appcircle ai, mcp, model context protocol, ai]
 sidebar_position: 1

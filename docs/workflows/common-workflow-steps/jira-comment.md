@@ -1,5 +1,6 @@
 ---
-title: Jira Comment
+title: Jira Comment Workflow Step
+sidebar_label: Jira Comment
 description: Explore Jira Comment, a tool for efficient project management and issue tracking. Enhance your workflow with Appcircle's integration.
 tags: [jira, workflow, issue tracking, step]
 ---

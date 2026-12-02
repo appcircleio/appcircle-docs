@@ -1,5 +1,6 @@
 ---
-title: Podman
+title: Linux Package Installation with Podman
+sidebar_label: Podman
 description: Learn how to install and configure self-hosted Appcircle server with Podman
 tags: [self-hosted, podman, installation, configuration]
 sidebar_position: 40

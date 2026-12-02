@@ -1,9 +1,12 @@
 ---
-title: Server Setup
+title: Self-Hosted Server Installation Overview
+sidebar_label: Server Setup
 description: Overview of the steps required to setup the self-hosted Appcircle server on your infrastructure.
 tags: [self-hosted, helm, docker, podman, server-setup]
 sidebar_position: 1
 ---
+
+# Server Setup
 
 Setting up the server involves deploying the application using containerized environments. The recommended methods for deployment include Docker/Podman and Helm Chart. Each method provides flexibility in managing application instances, scaling, and configurations based on the infrastructure requirements.
 

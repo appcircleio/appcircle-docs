@@ -1,5 +1,6 @@
 ---
-title: Signing In
+title: Signing In and Two-Factor Authentication
+sidebar_label: Signing In
 description: Learn how to change your password and setup two factor authenticator in Appcircle
 tags: [account, account management, change password, two-factor authentication, 2FA, authenticator]
 sidebar_position: 2

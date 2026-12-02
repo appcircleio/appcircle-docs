@@ -1,5 +1,6 @@
 ---
-title: History
+title: Publish and Re-sign History
+sidebar_label: History
 description: Learn how to access and review the History for Publish History and Resign History in Appcircle
 slug: /publish-to-stores-module/publish-information/history
 tags: [publish history, publish module, publish information, resign history, history]

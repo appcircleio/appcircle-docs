@@ -1,5 +1,6 @@
 ---
-title: Custom Roles
+title: Custom Roles and Permissions
+sidebar_label: Custom Roles
 description: Create granular, scope-based custom roles and assign them to organization members.
 tags: [team, management, roles, permissions, organization, custom role]
 sidebar_position: 4

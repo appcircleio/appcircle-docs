@@ -1,5 +1,6 @@
 ---
-title: OpenShift
+title: Install with Helm on OpenShift
+sidebar_label: OpenShift
 description: Learn how to install and configure self-hosted Appcircle server with Helm chart to OpenShift
 tags: [self-hosted, helm, installation, configuration, openshift]
 sidebar_position: 20
@@ -8,6 +9,8 @@ sidebar_position: 20
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import NeedHelp from '@site/docs/\_need-help.mdx';
+
+# OpenShift
 
 ## Overview
 

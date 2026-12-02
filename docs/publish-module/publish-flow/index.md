@@ -1,5 +1,6 @@
 ---
-title: Publish Flow
+title: Publish Flow Configuration
+sidebar_label: Publish Flow
 description: Learn how to customize the publish flow in Appcircle
 slug: /publish-to-stores-module/publish-flow
 tags: [publish, publish flow, distribution]
