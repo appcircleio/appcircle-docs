@@ -75,11 +75,11 @@ For detailed information on the usage of **Test Reports for iOS**, please refer 
 
 ## [Tuist Commands](/workflows/ios-specific-workflow-steps/tuist-commands)
 
-This step runs specific [Tuist Commands](https://docs.tuist.io/en/cli/auth) such as `tuist build` or `tuist test`.
+This step runs specific [Tuist Commands](https://tuist.dev/en/docs/cli) such as `tuist build` or `tuist test`.
 
 ## [Tuist Install](/workflows/ios-specific-workflow-steps/tuist-install)
 
-This step installs [Tuist](https://tuist.io/) and runs `tuist generate` with given options.
+This step installs [Tuist](https://tuist.dev/) and runs `tuist generate` with given options.
 
 ## [Xcode Select (Version)](/workflows/ios-specific-workflow-steps/xcode-select)
 

@@ -8,7 +8,9 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Tuist Install
 
-[**Tuist**](https://docs.tuist.io/) is a command-line tool that abstracts the intricacies of Xcode projects through project generation. It serves as a foundation to help teams maintain and optimize their large modular projects.
+[**Tuist**](https://tuist.dev/) is a command-line tool that abstracts the intricacies of Xcode projects through project generation. It serves as a foundation to help teams maintain and optimize their large modular projects.
+
+Tuist also offers build caching and build and test insights for other build systems, such as Gradle and Bazel. The **Tuist Install** step covers only Xcode project generation. For other integrations, see the [Tuist build systems overview](https://tuist.dev/build-systems).
 
 You can seamlessly integrate Tuist Install into your workflow with Appcircle, making setup and utilization within your existing development processes easy.
 
@@ -62,7 +64,7 @@ In some projects, the version of Tuist that needs to be installed and used can b
 
 :::caution Tuist Install
 
-Appcircle uses homebrew as [installation method](https://docs.tuist.io/en/guides/quick-start/install-tuist) in **Tuist Install** step, therefore only compatible versions are supported. For more information, please check this [list](https://github.com/tuist/homebrew-tuist/tree/main/Formula) for compatible versions of Tuist.
+Appcircle uses homebrew as [installation method](https://tuist.dev/en/docs/guides/install-tuist) in **Tuist Install** step, therefore only compatible versions are supported. For more information, please check this [list](https://github.com/tuist/homebrew-tuist/tree/main/Formula) for compatible versions of Tuist.
 
 For this reason, iOS apps using Tuist versions `1.x` or `2.x` are not supported with Appcircle's Tuist Components.
 
