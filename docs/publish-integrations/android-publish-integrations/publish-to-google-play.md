@@ -36,7 +36,7 @@ If you are using [Publish Variables](/publish-to-stores-module/publish-settings#
 
 The parameters required for this step to work as expected are listed below:
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE5649-info3_v2.png'/>
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE5649-info3_v3.png'/>
 
 | Variable Name        | Description                                                                                                      | Status    |
 | -------------------- | ---------------------------------------------------------------------------------------------------------------- | --------- |
@@ -79,7 +79,7 @@ For track type differences and best practices, please refer to the following off
 
 **Send to Google Play Console** step does not produce any output. However, you can check the logs to see whether your app has successfully accessed Google Play.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/android-publishflow-publish-google-play-3.png'/>
+<Screenshot url='https://cdn.appcircle.io/docs/assets/android-publishflow-publish-google-play-3_v2.png'/>
 
 ---
 

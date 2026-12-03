@@ -22,7 +22,7 @@ The Publish flow steps that need to be executed before running the **Distribute 
 |------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
 | [**Send to Google Play Console**](/publish-integrations/android-publish-integrations/publish-to-google-play) | The app must be published to Google Play before checking the status of the app version in the Google Play Console. |
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE4602-track1_v2.png'/>
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE4602-track1_v3.png'/>
 
 :::warning
 
@@ -59,7 +59,7 @@ The **Distribute to Track** publish step in Appcircle provides a custom UI that 
 Rollout Percentage slider is only available for `partial` Play Store app Status.
 :::
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE4602-track2.png'/>
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE4602-track2_v2.png'/>
 
 :::tip 
 You can see the Play Store App Status for your tracks on Google Play Console by checking the **Publishing overview** section.

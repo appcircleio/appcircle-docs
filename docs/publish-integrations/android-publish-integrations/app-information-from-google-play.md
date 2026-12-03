@@ -21,7 +21,7 @@ The **App Information from Google Play** step monitors the general status inform
 
 :::
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/android-publishflow-app-info-from-google-play-1.png'/>
+<Screenshot url='https://cdn.appcircle.io/docs/assets/android-publishflow-app-info-from-google-play-1_v2.png'/>
 
 ## Prerequisites
 

@@ -21,7 +21,7 @@ This step uploads all edited metadata information from the [**Metadata Informati
 
 This step operates independently; it does not require any specific prior steps. You can incorporate it anywhere in the Publish Flow according to your workflow.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE5968-google3_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE5968-google3_v3.png' />
 
 ### Input Variables
 

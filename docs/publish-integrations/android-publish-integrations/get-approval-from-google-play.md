@@ -23,7 +23,7 @@ The Publish flow steps that need to be executed before running the **Get Approva
 |------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
 | [**Send to Google Play Console**](/publish-integrations/android-publish-integrations/publish-to-google-play) | The app must be published to Google Play before checking the status of the app version in the Google Play Console. |
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/android-publishflow-approve-from-google-play-0_v2.png'/>
+<Screenshot url='https://cdn.appcircle.io/docs/assets/android-publishflow-approve-from-google-play-0_v3.png'/>
 
 :::warning
 
@@ -66,7 +66,7 @@ Please follow the document to get information about the [Release Lifecycle](http
 
 The **Get Approval from Google Play** step does not produce any output variables. However, the step will succeed or fail, based on whether your application is in the correct status according to the [inputs](#input-variables) you provide.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/android-publishflow-approve-from-google-play-2.png'/>
+<Screenshot url='https://cdn.appcircle.io/docs/assets/android-publishflow-approve-from-google-play-2_v2.png'/>
 
 ---
 
