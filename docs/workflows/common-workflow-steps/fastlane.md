@@ -1,5 +1,6 @@
 ---
-title: Fastlane
+title: Fastlane Workflow Step
+sidebar_label: Fastlane
 description: Appcircle supports Fastlane for build automation as a supplementary feature to Appcircle's own build automation.
 tags: [fastlane, build, automation, workflow, step]
 ---

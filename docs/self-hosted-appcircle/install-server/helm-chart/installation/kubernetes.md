@@ -1,5 +1,6 @@
 ---
-title: Kubernetes
+title: Install with Helm on Kubernetes
+sidebar_label: Kubernetes
 description: Learn how to install and configure self-hosted Appcircle server with Helm chart to Kubernetes
 tags: [self-hosted, helm, installation, configuration, kubernetes]
 sidebar_position: 20
@@ -8,6 +9,8 @@ sidebar_position: 20
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import NeedHelp from '@site/docs/\_need-help.mdx';
+
+# Kubernetes
 
 ## Overview
 

@@ -1,5 +1,6 @@
 ---
-title: iOS Builds
+title: Environment Variables in iOS Builds
+sidebar_label: iOS Builds
 description: Learn how to use environment variables in iOS projects in Appcircle
 tags:
   [

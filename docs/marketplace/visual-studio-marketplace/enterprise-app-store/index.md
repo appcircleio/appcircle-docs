@@ -1,5 +1,5 @@
 ---
-title: Appcircle Enterprise App Store Azure DevOps Pipeline Setup
+title: Enterprise App Store Azure DevOps Extension
 sidebar_label: Enterprise App Store
 description: Overview of Azure DevOps Enterprise Store Extension
 tags:
@@ -16,6 +16,8 @@ sidebar_position: 2
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
+
+# Appcircle Enterprise App Store Azure DevOps Pipeline Setup
 
 <!-- ATTENTION: Documentation at README of this extension's repository
 has table of contents that references to the titles in this document. -->

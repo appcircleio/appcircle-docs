@@ -71,6 +71,9 @@ document.head.appendChild(s);`,
           routeBasePath: "/",
         },
         blog: false,
+        sitemap: {
+          ignorePatterns: ["/search"],
+        },
         theme: {
           customCss: require.resolve("./src/css/custom.css"),
         },

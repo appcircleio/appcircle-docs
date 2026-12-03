@@ -1,5 +1,6 @@
 ---
-title: Reporting
+title: Testing Distribution Reports
+sidebar_label: Reporting
 description: Access download activity reports to monitor application downloads from Testing Distribution.
 tags:
   - reports

@@ -1,5 +1,6 @@
 ---
-title: Updates
+title: Linux Package Updates
+sidebar_label: Updates
 description: Learn how to upgrade self-hosted Appcircle server
 tags: [self-hosted server, update, upgrade]
 sidebar_position: 50

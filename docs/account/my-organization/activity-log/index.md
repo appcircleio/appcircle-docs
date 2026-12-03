@@ -1,5 +1,6 @@
 ---
-title: Activity Log
+title: Organization Activity Log
+sidebar_label: Activity Log
 description: Keep track of your activity logs for your organization.
 tags:
   [

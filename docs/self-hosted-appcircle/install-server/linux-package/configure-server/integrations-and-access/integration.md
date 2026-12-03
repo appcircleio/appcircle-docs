@@ -1,5 +1,6 @@
 ---
-title: Integrations
+title: Email and SSO Integrations
+sidebar_label: Integrations
 description: Learn how to configure email and SSO integrations in Appcircle
 tags: [integrations, email, sso]
 sidebar_position: 2

@@ -1,5 +1,6 @@
 ---
-title: Appcircle Documentation
+title: "Appcircle Documentation: Mobile CI/CD Platform"
+sidebar_label: Appcircle Documentation
 description: Explore Appcircle Documentation, a comprehensive guide for building, testing, and deploying your mobile applications.
 tags: [appcircle, documentation, build, test, deploy]
 sidebar_position: 1
@@ -16,8 +17,9 @@ import BuildIcon from "@site/src/components/ModuleIcons/BuildIcon";
 import DistributeIcon from "@site/src/components/ModuleIcons/DistributeIcon";
 import Head from '@docusaurus/Head';
 
+
 <Head>
-  <title>Appcircle Documentation</title>
+  <title>Appcircle Documentation: Mobile CI/CD Platform</title>
   <meta
     name="description"
     content="Explore Appcircle Documentation, a comprehensive guide for building, testing, and deploying your mobile applications."

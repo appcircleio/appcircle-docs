@@ -1,5 +1,6 @@
 ---
-title: Versioning
+title: App Versioning for Android and iOS
+sidebar_label: Versioning
 description: Understand and manage versioning for Android and iOS applications
 tags: [versioning, android, ios]
 ---

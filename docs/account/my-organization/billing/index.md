@@ -1,5 +1,6 @@
 ---
-title: Billing
+title: Billing and Module Usage
+sidebar_label: Billing
 description:  Monitor your usage of various modules within the Appcircle from the Billing section.
 tags:
   [

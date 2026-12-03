@@ -1,9 +1,12 @@
 ---
-title: Helm Chart
+title: Self-Hosted Appcircle with Helm Chart
+sidebar_label: Helm Chart
 description: Overview of the steps required to install the self-hosted Appcircle on your infrastructure using Helm.
 tags: [self-hosted, helm, installation, configuration]
 sidebar_position: 2
 ---
+
+# Helm Chart
 
 Helm is a package manager for Kubernetes that simplifies the deployment and management of applications using predefined templates called charts. A Helm Chart bundles Kubernetes resources, configurations, and dependencies into a reusable package, making it easier to deploy, upgrade, and manage applications consistently across different environments.
 

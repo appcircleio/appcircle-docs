@@ -1,5 +1,6 @@
 ---
-title: Docker
+title: Linux Package Installation with Docker
+sidebar_label: Docker
 description: Learn how to install Appcircle server on your infrastructure using Docker
 tags: [docker, installation, self-hosted]
 sidebar_position: 30

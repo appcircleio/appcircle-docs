@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /tags/
+Allow: /
 
 Sitemap: https://docs.appcircle.io/sitemap.xml

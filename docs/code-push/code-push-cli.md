@@ -1,5 +1,6 @@
 ---
-title: CodePush CLI
+title: Appcircle CodePush CLI
+sidebar_label: CodePush CLI
 description: Learn how to use Appcircle CodePush CLI and manage your deployments via command line.
 tags: [appcircle codepush cli, cli, codepush cli, deployments, command line]
 sidebar_position: 3

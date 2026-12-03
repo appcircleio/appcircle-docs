@@ -1,9 +1,12 @@
 ---
-title: Installation
+title: Helm Chart Installation Overview
+sidebar_label: Installation
 description: Overview of the steps required to install the self-hosted Appcircle on your infrastructure by Kubernetes or OpenShift.
 tags: [self-hosted, helm, installation]
 sidebar_position: 2
 ---
+
+# Installation
 
 Helm charts can be deployed on Kubernetes and OpenShift clusters using the Helm CLI. The installation process involves adding the Helm repository, configuring values, and deploying the chart using the helm install command.
 

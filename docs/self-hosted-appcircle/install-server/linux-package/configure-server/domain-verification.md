@@ -1,5 +1,5 @@
 ---
-title: Domain Verification for Linux Package Installation
+title: Domain Verification for Linux Package
 sidebar_label: Domain Verification
 description: Learn to configure Domain Verification for Linux package.
 tags: [security, domain, verify]

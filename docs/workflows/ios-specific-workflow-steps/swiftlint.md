@@ -1,5 +1,6 @@
 ---
-title: SwiftLint
+title: SwiftLint Workflow Step
+sidebar_label: SwiftLint
 description: Improve your code with SwiftLint, a tool for identifying programmatic and stylistic errors.
 tags: [ios, build, lint]
 ---
