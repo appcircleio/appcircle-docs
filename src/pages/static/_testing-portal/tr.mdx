@@ -1,0 +1,165 @@
+import Screenshot from '@site/src/components/Screenshot';
+
+Bu rehber, Appcircle Testing Portal üzerinden bir uygulama alan test kullanıcıları içindir. Testing Portal, bir ekibin sizinle paylaştığı uygulama sürümlerini bulup cihazınıza yüklediğiniz sayfadır. Kullanmak için bir Appcircle hesabına ihtiyacınız yoktur.
+
+{/* Başlık ID'leri her dilde aynı kalmalı; böylece linkler ve dil seçici aynı bölüme gider. */}
+
+## Testing Portal'ı Açın {#open-the-portal}
+
+Bir ekip sizinle bir uygulama sürümü paylaştığında, Testing Portal linkini içeren bir e-posta alırsınız. Ekip linki size doğrudan da gönderebilir.
+
+Linki, uygulamayı yüklemek istediğiniz telefon ya da tablette açın. Portal cihazınızı tanır ve yalnızca o cihaza uygun sürümleri listeler: iPhone'da iOS sürümleri, Android cihazda Android sürümleri görünür.
+
+Portal, cihazınızın ya da tarayıcınızın dilinde açılır. İngilizce, Almanca, Fransızca ve Türkçe desteklenir. Diliniz desteklenmiyorsa portal İngilizce açılır. Portal ayrıca cihazınızın açık ya da koyu görünüm ayarını kullanır.
+
+:::tip
+
+Linki bir bilgisayarda açarsanız her sürümün ayrıntılarında **IPA indir** gibi bir indirme linki bulunur. Bu linkle dosyayı indirip başka bir yolla yükleyebilirsiniz.
+
+:::
+
+## Giriş Yapın {#sign-in}
+
+Nasıl giriş yapacağınızı uygulamayı paylaşan ekip belirler. Ekibin ayarlarına göre portal doğrudan açılır ya da şunlardan biriyle giriş yapmanızı ister:
+
+- Ekibin size verdiği kullanıcı adı ve şifre.
+- Şirket hesabınız (SSO).
+- Dizin hesabınız (LDAP).
+
+Ekip size bir kullanıcı adı ve şifre verdiyse bunları girin ve **Giriş yap**'a dokunun.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-signin-tr.png" alt="Kullanıcı adı ve şifre alanlarıyla Testing Portal giriş sayfası" />
+
+:::info
+
+Testing Portal hesapları Appcircle hesaplarından bağımsızdır. Yalnızca sizinle paylaşılan uygulama sürümlerini indirmek için kullanılır.
+
+:::
+
+:::warning
+
+Testing Portal, oturumunuzu açık tutmak için çerezlere ihtiyaç duyar. Giriş yapamıyorsanız tarayıcınızda çerezlere izin verip tekrar deneyin. iPhone'da Safari için **Ayarlar > Uygulamalar > Safari** bölümüne gidin ve **Tüm Çerezleri Engelle** seçeneğini kapatın. Chrome'da **Ayarlar > Gizlilik ve güvenlik** altındaki çerez ayarlarını kontrol edin.
+
+:::
+
+Giriş yaptıktan sonra portalın üst kısmında iki menü görünür. Bu menüler yalnızca portal giriş yapmanızı istediğinde görünür. Ekip uygulamayı portalı doğrudan açan bir linkle paylaştıysa bu menüler gösterilmez.
+
+### Paylaşılan Profiller Arasında Geçiş Yapın {#switch-profiles}
+
+Dağıtım profili, bir ekibin test kullanıcılarıyla paylaştığı uygulama sürümlerinin grubudur. E-posta adresinizle birden fazla profil paylaşıldıysa her linki ayrı ayrı açmadan profiller arasında geçiş yapabilirsiniz:
+
+1. Sol üstteki menü simgesine dokunun. **Paylaşılan profiller** açılır ve e-posta adresinizle paylaşılan profilleri listeler. Görüntülediğiniz profil onay işaretiyle gösterilir.
+2. Geçmek istediğiniz profile dokunun.
+
+Diğer profil farklı bir giriş yöntemi kullanıyorsa portal yeniden giriş yapmanızı ister.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-profiles-tr.png" alt="Testing Portal'da Paylaşılan profiller menüsü" />
+
+### Hesabınızı Yönetin {#account}
+
+**Hesap** bölümünü açmak için sağ üstteki kişi simgesine dokunun. Burada şunlar yer alır:
+
+- **Giriş yöntemi**, **Yayıncı** ve **İletişim:** Nasıl giriş yaptığınız, uygulamayı kimin yayınladığı ve onlara nasıl ulaşabileceğiniz.
+- **Dil** ve **Tema:** Portalın dili ve açık ya da koyu görünümü. **Varsayılan** cihazınızın dilini, **Sistem** cihazınızın görünüm ayarını kullanır.
+- **Koşullar**, **Gizlilik politikası** ve **Yardım:** Yayıncının sağladığı linkler.
+- **Çıkış yap:** Portaldaki oturumunuzu kapatır.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-account-tr.png" alt="Testing Portal'da Hesap bölümü" />
+
+## Sürüm Bulun {#find-a-version}
+
+Portal sizinle paylaşılan sürümleri listeler. Her satırda sürüm numarası, parantez içinde build numarası ve sürümün paylaşıldığı tarih yer alır. Bir sürümün ayrıntılarını görmek için satırına dokunun:
+
+- **Dosya boyutu:** Uygulamanın indirme boyutu.
+- **Bundle ID** (iOS) ya da **Paket adı** (Android): Uygulamanın tanımlayıcısı.
+- **Sertifika tipi:** Uygulamanın nasıl imzalandığı. iOS'ta uygulamanın yalnızca kayıtlı cihazlara mı yüklenebildiğini (örneğin `AdHoc`) ya da kurumsal (enterprise) bir build mi olduğunu gösterir. [iOS'a yükleme](#install-ios) bölümüne bakın.
+- **Sürüm notları:** Bu sürümde nelerin değiştiği. Notların tamamını görmek için **Devamını oku**'ya dokunun.
+- **Etiketler:** Sürümün hangi branch'ten derlendiği gibi bilgiler.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-versions-tr.png" alt="Testing Portal sürüm listesi ve seçilen sürümün ayrıntıları" />
+
+Sizinle çok sayıda sürüm paylaşıldıysa listenin üstündeki araçları kullanın:
+
+- **Arama:** Bir sürüm numarası ya da sürüm notlarından bir kelime yazın.
+- **Versiyon** ve **Tarih:** Listeyi sürüm numarasına ya da paylaşım tarihine göre sıralayın.
+- **Tüm Branch'lar:** Yalnızca bir branch'ten derlenen sürümleri gösterin. Bir branch listede yoksa o sürümler derlenmek yerine Appcircle'a elle yüklenmiştir.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-find-tr.png" alt="Testing Portal'da arama, sıralama ve branch filtresi" />
+
+## Build Yükleyin {#install-a-build}
+
+Sürümü, portalı açtığınız cihaza yükleyin. Her platformun kendi yükleme akışı vardır.
+
+### iOS {#install-ios}
+
+1. Sürümün yanındaki **Yükle**'ye dokunun.
+2. iOS'un gösterdiği yükleme onayını kabul edin.
+3. Ana ekrana gidin. Uygulama simgesi yükleme ilerlemesini gösterir.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-ios-tr.png" alt="Testing Portal'dan bir iOS sürümünü yükleme" />
+
+Uygulama kurumsal (enterprise) bir build ise portal, indirme başlamadan önce bir **Kurulum rehberi** gösterir. iOS, geliştiricisine güvenmediğiniz kurumsal bir uygulamayı açmaz. Bu yüzden yüklemeden sonra şu adımları izleyin:
+
+1. Uygulamayı açın ve **Güvenilmeyen Kurumsal Geliştirici** mesajında **İptal**'e dokunun.
+2. **Ayarlar > Genel > VPN ve Cihaz Yönetimi** bölümüne gidin.
+3. **Kurumsal Uygulama** altında kuruluşun adına dokunun.
+4. **Güven**'e dokunun ve tekrar **Güven** ile onaylayın.
+
+İndirmeyi başlatmak için rehberde **Devam et**'e dokunun.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-enterprise-tr.png" alt="Kurumsal iOS sürümü için kurulum rehberi" />
+
+### Android {#install-android}
+
+1. Sürümün yanındaki **Yükle**'ye dokunun.
+2. İndirme tamamlandığında bildirime dokunun ve **Yükle**'yi seçin.
+
+Android izin isterse tarayıcınızın bilinmeyen kaynaklardan uygulama yüklemesine izin verin. Android, Google Play dışından yüklenen her uygulama için bu izni ister.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-android-tr.png" alt="Testing Portal'dan bir Android sürümünü yükleme" />
+
+## Cihaz Kaydedin {#register-a-device}
+
+`AdHoc` sertifika tipindekiler gibi bazı iOS sürümleri yalnızca ekibin Apple'a kaydettiği cihazlara yüklenebilir. Cihazınız kayıtlı değilse yükleme tamamlanmaz.
+
+Testing Portal cihazları kendisi kaydetmez. Cihazınızın benzersiz tanımlayıcısını (UDID) uygulamayı paylaşan ekibe gönderin:
+
+1. iPhone ya da iPad'inizi bir Mac'e bağlayın ve Finder'ı açın.
+2. Finder kenar çubuğunda cihazınızı seçin.
+3. Cihaz adının altındaki bilgi satırına UDID görünene kadar tıklayın.
+4. UDID'ye sağ tıklayıp kopyalayın ve ekibe gönderin.
+
+Ekip cihazınızı ekler ve cihazınıza yüklenebilen yeni bir sürüm paylaşır.
+
+## Sık Sorulan Sorular {#faq}
+
+### Bir sürüm neden Süresi Doldu olarak işaretli? {#faq-expired}
+
+O sürümün paylaşım süresi bitmiştir, bu yüzden artık yüklenemez. Ekipten sürümü yeniden paylaşmasını isteyin. **Süresi yakında doluyor** olarak işaretli bir sürüm kısa bir süre daha yüklenebilir.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-expired-tr.png" alt="Testing Portal'da süresi dolmuş bir sürüm" />
+
+### Benimle paylaşılan bir sürümü göremiyorum {#faq-missing-build}
+
+- Portalı doğru cihazda açtığınızdan emin olun. Portal yalnızca cihazınızın platformuna uygun sürümleri gösterir.
+- Giriş yaptıysanız daveti alan e-posta adresini kullandığınızdan emin olun.
+- Arama kutusunu temizleyin ve branch filtresini **Tüm Branch'lar** olarak ayarlayın.
+
+Sürüm hâlâ görünmüyorsa, paylaşan ekipten erişiminizi kontrol etmesini isteyin.
+
+### Uygulama iPhone'uma yüklenmiyor {#faq-ios-install}
+
+- `AdHoc` ya da geliştirme (development) sürümlerinde cihazınız kayıtlı olmayabilir. [Cihaz Kaydedin](#register-a-device) bölümüne bakın.
+- Kurumsal bir sürümde, geliştiriciye [iOS'a yükleme](#install-ios) bölümünde anlatıldığı gibi güvenin.
+
+### "Yeniden imzalandı" ne anlama geliyor? {#faq-resigned}
+
+Ekip mevcut bir sürümü, örneğin yeni bir sertifikayla, yeniden imzalamıştır. Etiket, sürümün hangi sürümden oluşturulduğunu gösterir. Diğer sürümler gibi yükleyebilirsiniz.
+
+### Portal lisans limitinin dolduğunu ya da süresinin bittiğini söylüyor {#faq-license}
+
+Uygulamayı paylaşan kuruluş, planının indirme limitine ulaşmıştır. Uygulamayı paylaşan ekiple iletişime geçin.
+
+## Yardım {#need-help}
+
+Erişiminizi ve sürümleri, uygulamayı sizinle paylaşan ekip yönetir. Bir sürüm ya da erişiminizle ilgili sorular için o ekiple iletişime geçin. İndirme sırasında görünen **Yardıma mı ihtiyacınız var?** düğmesi, ekibin belirlediği yardım sayfasını açar.
