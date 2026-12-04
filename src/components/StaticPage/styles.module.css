@@ -3,36 +3,3 @@
   padding-top: 2rem;
   padding-bottom: 3rem;
 }
-
-.switcher {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.link,
-.current {
-  padding: 0.25rem 0.75rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-radius: 999px;
-  font-size: 0.875rem;
-  line-height: 1.5;
-}
-
-.link {
-  color: var(--ifm-font-color-base);
-}
-
-.link:hover {
-  border-color: var(--ifm-color-primary);
-  color: var(--ifm-color-primary);
-  text-decoration: none;
-}
-
-.current {
-  border-color: var(--ifm-color-primary);
-  background: var(--ifm-color-primary);
-  color: var(--ifm-color-white);
-  font-weight: 600;
-}

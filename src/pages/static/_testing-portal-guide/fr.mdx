@@ -1,6 +1,6 @@
 import Screenshot from '@site/src/components/Screenshot';
 
-Ce guide s'adresse aux testeurs qui ont reçu une application via l'Appcircle Testing Portal. Le Testing Portal est la page où vous trouvez les versions d'application qu'une équipe partage avec vous et où vous les installez sur votre appareil. Vous n'avez pas besoin d'un compte Appcircle pour l'utiliser.
+Ce guide s'adresse aux testeurs qui ont reçu une application via le Testing Portal. Le Testing Portal est la page où vous trouvez les versions d'application qu'une équipe partage avec vous et où vous les installez sur votre appareil.
 
 {/* Les ID de titre restent identiques dans toutes les langues afin que les liens et le sélecteur de langue mènent à la même section. */}
 
@@ -10,9 +10,7 @@ Lorsqu'une équipe partage une version d'application avec vous, vous recevez un 
 
 Ouvrez le lien sur le téléphone ou la tablette sur lequel vous voulez installer l'application. Le portail détecte votre appareil et n'affiche que les versions qui lui correspondent : un iPhone affiche les versions iOS, un appareil Android affiche les versions Android.
 
-Le portail s'ouvre dans la langue de votre appareil ou de votre navigateur. Il prend en charge l'anglais, l'allemand, le français et le turc. Si votre langue n'est pas prise en charge, le portail s'ouvre en anglais. Le portail suit aussi l'apparence claire ou sombre de votre appareil.
-
-:::tip
+:::tip[Astuce]
 
 Si vous ouvrez le lien sur un ordinateur, les détails de chaque version contiennent un lien de téléchargement, comme **Télécharger IPA**, pour télécharger le fichier et l'installer autrement.
 
@@ -28,15 +26,9 @@ L'équipe qui partage l'application choisit votre mode de connexion. Selon ses p
 
 Si l'équipe vous a fourni un nom d'utilisateur et un mot de passe, saisissez-les et touchez **Connexion**.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-signin-fr.png" alt="Page de connexion du Testing Portal avec les champs nom d'utilisateur et mot de passe" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-signin-fr_v2.png" alt="Page de connexion du Testing Portal avec les champs nom d'utilisateur et mot de passe" />
 
-:::info
-
-Les comptes du Testing Portal sont indépendants des comptes Appcircle. Ils servent uniquement à télécharger les versions d'application partagées avec vous.
-
-:::
-
-:::warning
+:::warning[Attention]
 
 Le Testing Portal a besoin des cookies pour garder votre session ouverte. Si vous ne parvenez pas à vous connecter, autorisez les cookies dans votre navigateur et réessayez. Pour Safari sur iPhone, allez dans **Réglages > Apps > Safari** et désactivez **Bloquer tous les cookies**. Dans Chrome, vérifiez les paramètres des cookies sous **Paramètres > Confidentialité et sécurité**.
 
@@ -53,7 +45,7 @@ Un profil de distribution est le groupe de versions d'application qu'une équipe
 
 Si l'autre profil utilise une autre méthode de connexion, le portail vous demande de vous reconnecter.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-profiles-fr.png" alt="Menu Profils partagés dans le Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-profiles-fr_v2.png" alt="Menu Profils partagés dans le Testing Portal" />
 
 ### Gérer votre compte {#account}
 
@@ -64,7 +56,7 @@ Touchez l'icône de personne en haut à droite pour ouvrir **Compte**. Vous y tr
 - **Conditions**, **Politique de confidentialité** et **Aide :** des liens fournis par l'éditeur.
 - **Se déconnecter :** vous déconnecte du portail.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-account-fr.png" alt="Volet Compte dans le Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-account-fr_v2.png" alt="Volet Compte dans le Testing Portal" />
 
 ## Trouver une version {#find-a-version}
 
@@ -76,15 +68,15 @@ Le portail liste les versions partagées avec vous. Chaque ligne affiche le num�
 - **Notes de version :** ce qui a changé dans cette version. Touchez **Lire la suite** pour voir les notes complètes.
 - **Étiquettes :** des informations comme la branche à partir de laquelle la version a été générée.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-versions-fr.png" alt="Liste des versions du Testing Portal et détails d'une version sélectionnée" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-versions-fr_v2.png" alt="Liste des versions du Testing Portal et détails d'une version sélectionnée" />
 
 Si de nombreuses versions sont partagées avec vous, utilisez les outils au-dessus de la liste :
 
 - **Recherche :** saisissez un numéro de version ou un mot des notes de version.
 - **Version** et **Date :** triez la liste par numéro de version ou par date de partage.
-- **Toutes les succursales** (filtre de branche) : n'affichez que les versions générées à partir d'une branche. Si une branche n'apparaît pas, ses versions ont été importées manuellement dans Appcircle au lieu d'y être générées.
+- **Toutes les succursales** (filtre de branche) : n'affichez que les versions générées à partir d'une branche. Si une branche n'apparaît pas, ses versions ont été importées manuellement au lieu d'être générées.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-find-fr.png" alt="Recherche, tri et filtre de branche dans le Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-find-fr_v2.png" alt="Recherche, tri et filtre de branche dans le Testing Portal" />
 
 ## Installer un build {#install-a-build}
 
@@ -96,7 +88,7 @@ Installez la version sur l'appareil sur lequel vous avez ouvert le portail. Chaq
 2. Confirmez la demande d'installation affichée par iOS.
 3. Revenez à l'écran d'accueil. L'icône de l'application indique la progression de l'installation.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-ios-fr.png" alt="Installer une version iOS depuis le Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-ios-fr_v2.png" alt="Installer une version iOS depuis le Testing Portal" />
 
 Si l'application est un build d'entreprise, le portail affiche un **Guide d'installation** avant le début du téléchargement. iOS n'ouvre pas une application d'entreprise tant que vous ne faites pas confiance à son développeur. Après l'installation, suivez donc ces étapes :
 
@@ -107,7 +99,7 @@ Si l'application est un build d'entreprise, le portail affiche un **Guide d'inst
 
 Touchez **Continuer** dans le guide pour lancer le téléchargement.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-enterprise-fr.png" alt="Guide d'installation d'une version iOS d'entreprise" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-enterprise-fr_v2.png" alt="Guide d'installation d'une version iOS d'entreprise" />
 
 ### Android {#install-android}
 
@@ -116,7 +108,7 @@ Touchez **Continuer** dans le guide pour lancer le téléchargement.
 
 Si Android demande une autorisation, autorisez votre navigateur à installer des applications de sources inconnues. Android l'exige pour toute application qui n'est pas installée depuis Google Play.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-android-fr.png" alt="Installer une version Android depuis le Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-android-fr_v2.png" alt="Installer une version Android depuis le Testing Portal" />
 
 ## Enregistrer un appareil {#register-a-device}
 
@@ -137,9 +129,9 @@ L'équipe ajoute votre appareil et partage une nouvelle version qui s'installe d
 
 La période de partage de cette version est terminée, vous ne pouvez donc plus l'installer. Demandez à l'équipe de la partager à nouveau. Une version marquée **Expire bientôt** peut encore être installée pendant une courte durée.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-expired-fr.png" alt="Une version expirée dans le Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-expired-fr_v2.png" alt="Une version expirée dans le Testing Portal" />
 
-### Je ne vois pas une version partagée avec moi {#faq-missing-build}
+### Pourquoi ne vois-je pas une version partagée avec moi ? {#faq-missing-build}
 
 - Vérifiez que vous avez ouvert le portail sur le bon appareil. Le portail n'affiche que les versions de la plateforme de votre appareil.
 - Si vous vous êtes connecté, vérifiez que vous avez utilisé l'adresse e-mail qui a reçu l'invitation.
@@ -147,7 +139,7 @@ La période de partage de cette version est terminée, vous ne pouvez donc plus 
 
 Si la version n'apparaît toujours pas, demandez à l'équipe qui l'a partagée de vérifier votre accès.
 
-### L'application ne s'installe pas sur mon iPhone {#faq-ios-install}
+### Pourquoi l'application ne s'installe-t-elle pas sur mon iPhone ? {#faq-ios-install}
 
 - Pour une version `AdHoc` ou de développement, votre appareil n'est peut-être pas enregistré. Consultez [Enregistrer un appareil](#register-a-device).
 - Pour une version d'entreprise, faites confiance au développeur comme décrit dans [Installer sur iOS](#install-ios).
@@ -156,10 +148,10 @@ Si la version n'apparaît toujours pas, demandez à l'équipe qui l'a partagée 
 
 L'équipe a signé à nouveau une version existante, par exemple avec un nouveau certificat. L'indication montre la version d'origine. Installez-la comme n'importe quelle autre version.
 
-### Le portail indique que la limite de licence est atteinte ou expirée {#faq-license}
+### Pourquoi le portail indique-t-il que la limite de licence est atteinte ou expirée ? {#faq-license}
 
 L'organisation qui partage l'application a atteint la limite de téléchargements de son offre. Contactez l'équipe qui a partagé l'application.
 
 ## Besoin d'aide {#need-help}
 
-L'équipe qui a partagé l'application avec vous gère votre accès et les versions. Contactez cette équipe pour toute question sur une version ou sur votre accès. Le bouton **Besoin d'aide ?** qui apparaît pendant un téléchargement ouvre la page d'aide configurée par l'équipe.
+L'équipe qui a partagé l'application avec vous gère votre accès et les versions. Contactez cette équipe pour toute question sur une version ou sur votre accès.

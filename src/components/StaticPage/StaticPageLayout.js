@@ -23,6 +23,9 @@ export default function StaticPageLayout({ title, description, lang, className, 
     <LayoutProvider>
       <PageMetadata title={title} description={description} />
       <Head>
+        {/* The page title without the site name, so the page is not tied to a brand. */}
+        <title>{title}</title>
+        <meta property="og:title" content={title} />
         <html lang={lang} data-static-page="" />
         <meta name="robots" content="noindex, nofollow" />
       </Head>
