@@ -112,16 +112,32 @@ If Android asks for permission, allow your browser to install apps from unknown 
 
 ## Register a Device {#register-a-device}
 
-Some iOS versions, such as the ones with the `AdHoc` certificate type, install only on devices that the team has registered with Apple. If your device is not registered, the install does not finish.
+Some iOS versions install only on devices that the team has registered with Apple. These are the versions signed with an Ad Hoc or Development provisioning profile. If your device is not registered, the install does not finish.
 
-The Testing Portal does not register devices itself. Send the unique identifier of your device (UDID) to the team that shares the app:
+### Register with the Invitation Link {#register-with-invitation}
+
+If the team sends you a device registration invitation, register your device from the Testing Portal:
+
+1. Open the invitation link on the iPhone or iPad that you want to register. Use Safari.
+2. Sign in to the Testing Portal if it asks you to.
+3. Check the device name. The portal fills it in for you, for example "Alex's iPhone", and you can change it.
+4. Tap the button to download the profile. iOS asks whether to allow the website to download a configuration profile. Tap **Allow**. iOS then shows a "Profile Downloaded" message.
+5. Open **Settings** and tap **Profile Downloaded**. You can also go to **Settings > General > VPN & Device Management**.
+6. Tap **Install** and enter your device passcode.
+7. Safari opens the Testing Portal again and shows that your device is registered.
+
+The profile is temporary. It reads the unique identifier of your device (UDID) and device details such as the model, iOS version, and serial number, and sends them to the team.
+
+### Send Your UDID Manually {#send-udid}
+
+If you do not have an invitation link, send your UDID to the team that shares the app:
 
 1. Connect your iPhone or iPad to a Mac and open Finder.
 2. Select your device in the Finder sidebar.
 3. Click the line of device information under the device name until the UDID appears.
 4. Right-click the UDID, copy it, and send it to the team.
 
-The team adds your device and shares a new version that installs on it.
+After the team adds your device, they share a new version that installs on it. A version that was shared before your device was registered does not install on it.
 
 ## Frequently Asked Questions {#faq}
 
@@ -141,7 +157,7 @@ If the version is still missing, ask the team that shared it to check your acces
 
 ### Why does the app not install on my iPhone? {#faq-ios-install}
 
-- For an `AdHoc` or development version, your device may not be registered. See [Register a Device](#register-a-device).
+- For a version signed with an Ad Hoc or Development provisioning profile, your device may not be registered. See [Register a Device](#register-a-device).
 - For an enterprise version, trust the developer as described in [Install on iOS](#install-ios).
 
 ### What does "Re-signed from" mean? {#faq-resigned}

@@ -112,16 +112,32 @@ Android izin isterse tarayıcınızın bilinmeyen kaynaklardan uygulama yükleme
 
 ## Cihaz Kaydedin {#register-a-device}
 
-`AdHoc` sertifika tipindekiler gibi bazı iOS sürümleri yalnızca ekibin Apple'a kaydettiği cihazlara yüklenebilir. Cihazınız kayıtlı değilse yükleme tamamlanmaz.
+Bazı iOS sürümleri yalnızca ekibin Apple'a kaydettiği cihazlara yüklenebilir. Bunlar Ad Hoc ya da Development provisioning profile ile imzalanan sürümlerdir. Cihazınız kayıtlı değilse yükleme tamamlanmaz.
 
-Testing Portal cihazları kendisi kaydetmez. Cihazınızın benzersiz tanımlayıcısını (UDID) uygulamayı paylaşan ekibe gönderin:
+### Davet Linkiyle Kaydedin {#register-with-invitation}
+
+Ekip size bir cihaz kayıt daveti gönderirse cihazınızı Testing Portal üzerinden kaydedin:
+
+1. Davet linkini kaydetmek istediğiniz iPhone ya da iPad'de açın. Safari kullanın.
+2. Testing Portal giriş yapmanızı isterse giriş yapın.
+3. Cihaz adını kontrol edin. Portal adı sizin için doldurur, örneğin "Alex's iPhone". Adı değiştirebilirsiniz.
+4. Profili indirmek için düğmeye dokunun. iOS, web sitesinin bir yapılandırma profili indirmesine izin verip vermediğinizi sorar. **İzin Ver**'e dokunun. Ardından iOS "Profil İndirildi" mesajını gösterir.
+5. **Ayarlar**'ı açın ve **Profil İndirildi**'ye dokunun. **Ayarlar > Genel > VPN ve Cihaz Yönetimi** bölümüne de gidebilirsiniz.
+6. **Yükle**'ye dokunun ve cihazınızın parolasını girin.
+7. Safari, Testing Portal'ı yeniden açar ve cihazınızın kaydedildiğini gösterir.
+
+Profil geçicidir. Cihazınızın benzersiz tanımlayıcısını (UDID) ve model, iOS sürümü, seri numarası gibi cihaz bilgilerini okur ve ekibe gönderir.
+
+### UDID'nizi Elle Gönderin {#send-udid}
+
+Davet linkiniz yoksa UDID'nizi uygulamayı paylaşan ekibe gönderin:
 
 1. iPhone ya da iPad'inizi bir Mac'e bağlayın ve Finder'ı açın.
 2. Finder kenar çubuğunda cihazınızı seçin.
 3. Cihaz adının altındaki bilgi satırına UDID görünene kadar tıklayın.
 4. UDID'ye sağ tıklayıp kopyalayın ve ekibe gönderin.
 
-Ekip cihazınızı ekler ve cihazınıza yüklenebilen yeni bir sürüm paylaşır.
+Ekip cihazınızı ekledikten sonra cihazınıza yüklenebilen yeni bir sürüm paylaşır. Cihazınız kaydedilmeden önce paylaşılan bir sürüm cihazınıza yüklenmez.
 
 ## Sık Sorulan Sorular {#faq}
 
@@ -141,7 +157,7 @@ Sürüm hâlâ görünmüyorsa, paylaşan ekipten erişiminizi kontrol etmesini 
 
 ### Uygulama iPhone'uma neden yüklenmiyor? {#faq-ios-install}
 
-- `AdHoc` ya da geliştirme (development) sürümlerinde cihazınız kayıtlı olmayabilir. [Cihaz Kaydedin](#register-a-device) bölümüne bakın.
+- Ad Hoc ya da Development provisioning profile ile imzalanan sürümlerde cihazınız kayıtlı olmayabilir. [Cihaz Kaydedin](#register-a-device) bölümüne bakın.
 - Kurumsal bir sürümde, geliştiriciye [iOS'a yükleme](#install-ios) bölümünde anlatıldığı gibi güvenin.
 
 ### "Yeniden imzalandı" ne anlama geliyor? {#faq-resigned}

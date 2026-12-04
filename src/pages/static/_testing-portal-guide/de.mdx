@@ -112,16 +112,32 @@ Wenn Android nach einer Berechtigung fragt, erlauben Sie Ihrem Browser, Apps aus
 
 ## Gerät registrieren {#register-a-device}
 
-Manche iOS-Versionen, etwa mit dem Zertifikatstyp `AdHoc`, lassen sich nur auf Geräten installieren, die das Team bei Apple registriert hat. Ist Ihr Gerät nicht registriert, wird die Installation nicht abgeschlossen.
+Manche iOS-Versionen lassen sich nur auf Geräten installieren, die das Team bei Apple registriert hat. Das sind Versionen, die mit einem Ad-hoc- oder Development-Provisioning-Profil signiert sind. Ist Ihr Gerät nicht registriert, wird die Installation nicht abgeschlossen.
 
-Das Testing Portal registriert Geräte nicht selbst. Senden Sie die eindeutige Kennung Ihres Geräts (UDID) an das Team, das die App teilt:
+### Mit dem Einladungslink registrieren {#register-with-invitation}
+
+Wenn das Team Ihnen eine Einladung zur Geräteregistrierung sendet, registrieren Sie Ihr Gerät über das Testing Portal:
+
+1. Öffnen Sie den Einladungslink auf dem iPhone oder iPad, das Sie registrieren möchten. Verwenden Sie Safari.
+2. Melden Sie sich beim Testing Portal an, wenn Sie dazu aufgefordert werden.
+3. Prüfen Sie den Gerätenamen. Das Portal füllt ihn für Sie aus, zum Beispiel „Alex's iPhone“, und Sie können ihn ändern.
+4. Tippen Sie auf die Schaltfläche, um das Profil zu laden. iOS fragt, ob die Website ein Konfigurationsprofil laden darf. Tippen Sie auf **Erlauben**. Danach zeigt iOS die Meldung „Profil geladen“ an.
+5. Öffnen Sie **Einstellungen** und tippen Sie auf **Profil geladen**. Sie können auch **Einstellungen > Allgemein > VPN und Geräteverwaltung** öffnen.
+6. Tippen Sie auf **Installieren** und geben Sie den Code Ihres Geräts ein.
+7. Safari öffnet das Testing Portal erneut und zeigt an, dass Ihr Gerät registriert ist.
+
+Das Profil ist vorübergehend. Es liest die eindeutige Kennung Ihres Geräts (UDID) und Geräteinformationen wie Modell, iOS-Version und Seriennummer aus und sendet sie an das Team.
+
+### UDID manuell senden {#send-udid}
+
+Wenn Sie keinen Einladungslink haben, senden Sie Ihre UDID an das Team, das die App teilt:
 
 1. Verbinden Sie Ihr iPhone oder iPad mit einem Mac und öffnen Sie den Finder.
 2. Wählen Sie Ihr Gerät in der Finder-Seitenleiste aus.
 3. Klicken Sie auf die Informationszeile unter dem Gerätenamen, bis die UDID erscheint.
 4. Klicken Sie mit der rechten Maustaste auf die UDID, kopieren Sie sie und senden Sie sie an das Team.
 
-Das Team fügt Ihr Gerät hinzu und teilt eine neue Version, die sich darauf installieren lässt.
+Nachdem das Team Ihr Gerät hinzugefügt hat, teilt es eine neue Version, die sich darauf installieren lässt. Eine Version, die vor der Registrierung Ihres Geräts geteilt wurde, lässt sich darauf nicht installieren.
 
 ## Häufig gestellte Fragen {#faq}
 
@@ -141,7 +157,7 @@ Fehlt die Version weiterhin, bitten Sie das Team, das sie geteilt hat, Ihren Zug
 
 ### Warum lässt sich die App nicht auf meinem iPhone installieren? {#faq-ios-install}
 
-- Bei einer `AdHoc`- oder Development-Version ist Ihr Gerät möglicherweise nicht registriert. Siehe [Gerät registrieren](#register-a-device).
+- Bei einer Version, die mit einem Ad-hoc- oder Development-Provisioning-Profil signiert ist, ist Ihr Gerät möglicherweise nicht registriert. Siehe [Gerät registrieren](#register-a-device).
 - Bei einer Enterprise-Version vertrauen Sie dem Entwickler wie unter [Unter iOS installieren](#install-ios) beschrieben.
 
 ### Was bedeutet „Neu signiert von“? {#faq-resigned}

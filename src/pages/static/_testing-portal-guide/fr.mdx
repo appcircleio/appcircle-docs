@@ -112,16 +112,32 @@ Si Android demande une autorisation, autorisez votre navigateur à installer des
 
 ## Enregistrer un appareil {#register-a-device}
 
-Certaines versions iOS, comme celles dont le type de certificat est `AdHoc`, ne s'installent que sur les appareils que l'équipe a enregistrés auprès d'Apple. Si votre appareil n'est pas enregistré, l'installation n'aboutit pas.
+Certaines versions iOS ne s'installent que sur les appareils que l'équipe a enregistrés auprès d'Apple. Il s'agit des versions signées avec un profil de provisionnement Ad Hoc ou Development. Si votre appareil n'est pas enregistré, l'installation n'aboutit pas.
 
-Le Testing Portal n'enregistre pas lui-même les appareils. Envoyez l'identifiant unique de votre appareil (UDID) à l'équipe qui partage l'application :
+### S'enregistrer avec le lien d'invitation {#register-with-invitation}
+
+Si l'équipe vous envoie une invitation à enregistrer votre appareil, enregistrez-le depuis le Testing Portal :
+
+1. Ouvrez le lien d'invitation sur l'iPhone ou l'iPad que vous souhaitez enregistrer. Utilisez Safari.
+2. Connectez-vous au Testing Portal s'il vous le demande.
+3. Vérifiez le nom de l'appareil. Le portail le remplit pour vous, par exemple « Alex's iPhone », et vous pouvez le modifier.
+4. Touchez le bouton pour télécharger le profil. iOS vous demande si vous autorisez le site web à télécharger un profil de configuration. Touchez **Autoriser**. iOS affiche ensuite le message « Profil téléchargé ».
+5. Ouvrez **Réglages** et touchez **Profil téléchargé**. Vous pouvez aussi aller dans **Réglages > Général > VPN et gestion de l'appareil**.
+6. Touchez **Installer** et saisissez le code de votre appareil.
+7. Safari rouvre le Testing Portal et indique que votre appareil est enregistré.
+
+Le profil est temporaire. Il lit l'identifiant unique de votre appareil (UDID) et des informations sur l'appareil comme le modèle, la version d'iOS et le numéro de série, puis les envoie à l'équipe.
+
+### Envoyer votre UDID manuellement {#send-udid}
+
+Si vous n'avez pas de lien d'invitation, envoyez votre UDID à l'équipe qui partage l'application :
 
 1. Connectez votre iPhone ou iPad à un Mac et ouvrez le Finder.
 2. Sélectionnez votre appareil dans la barre latérale du Finder.
 3. Cliquez sur la ligne d'informations sous le nom de l'appareil jusqu'à ce que l'UDID apparaisse.
 4. Faites un clic droit sur l'UDID, copiez-le et envoyez-le à l'équipe.
 
-L'équipe ajoute votre appareil et partage une nouvelle version qui s'installe dessus.
+Une fois votre appareil ajouté, l'équipe partage une nouvelle version qui s'installe dessus. Une version partagée avant l'enregistrement de votre appareil ne s'y installe pas.
 
 ## Questions fréquentes {#faq}
 
@@ -141,7 +157,7 @@ Si la version n'apparaît toujours pas, demandez à l'équipe qui l'a partagée 
 
 ### Pourquoi l'application ne s'installe-t-elle pas sur mon iPhone ? {#faq-ios-install}
 
-- Pour une version `AdHoc` ou de développement, votre appareil n'est peut-être pas enregistré. Consultez [Enregistrer un appareil](#register-a-device).
+- Pour une version signée avec un profil de provisionnement Ad Hoc ou Development, votre appareil n'est peut-être pas enregistré. Consultez [Enregistrer un appareil](#register-a-device).
 - Pour une version d'entreprise, faites confiance au développeur comme décrit dans [Installer sur iOS](#install-ios).
 
 ### Que signifie « Re-signé depuis » ? {#faq-resigned}
