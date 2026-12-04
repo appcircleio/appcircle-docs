@@ -1,0 +1,120 @@
+import Screenshot from '@site/src/components/Screenshot';
+
+This guide is for testers who install Android apps from the Testing Portal. The Testing Portal is the page where you find the app versions that a team shares with you and install them on your Android phone or tablet.
+
+If you test on an iPhone or iPad, see the [Testing Portal guide for iOS](/static/testing-portal-guide/ios?lang=en).
+
+{/* Keep the heading IDs identical in every language so that links land on the same section in every language. */}
+
+## Open the Testing Portal {#open-the-portal}
+
+When a team shares an app version with you, you receive an email with a link to the Testing Portal. A team can also send you the link directly.
+
+Open the link on the Android phone or tablet where you want to install the app. The portal detects your device and lists only the Android versions.
+
+:::tip
+
+If you open the link on a computer, the details of each version include a download link, so that you can download the APK file and install it another way.
+
+:::
+
+## Sign In {#sign-in}
+
+The team that shares the app decides how you sign in. Depending on its settings, the portal opens directly, or asks you to sign in with:
+
+- A username and password that the team gives you.
+- Your company account (SSO).
+- Your directory account (LDAP).
+
+If the team gave you a username and password, enter them and tap **Log in**.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-signin-en.png" alt="Testing Portal sign-in page with username and password fields" />
+
+:::warning
+
+The Testing Portal needs cookies to keep you signed in. If you cannot sign in, allow cookies in your browser and try again. In Chrome, check the cookie settings under **Settings > Privacy and security**.
+
+:::
+
+After you sign in, two menus appear at the top of the portal. They appear only when the portal asks you to sign in. If the team shares the app with a link that opens the portal directly, these menus are not shown.
+
+### Switch Between Shared Profiles {#switch-profiles}
+
+A distribution profile is the group of app versions that a team shares with its testers. If more than one profile is shared with your email address, you can move between them without opening each link:
+
+1. Tap the menu icon at the top left. **Shared profiles** opens and lists the profiles that are shared with your email address. A check mark shows the profile you are viewing.
+2. Tap a profile to switch to it.
+
+If the other profile uses a different sign-in method, the portal asks you to sign in again.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-profiles-en.png" alt="Shared profiles menu in the Testing Portal" />
+
+### Manage Your Account {#account}
+
+Tap the person icon at the top right to open **Account**. It shows:
+
+- **Login method**, **Publisher**, and **Contact:** how you signed in, who publishes the app, and how to reach them.
+- **Language** and **Theme:** the portal language and its light or dark look. **Default** follows your device language, and **System** follows your device appearance.
+- **Terms**, **Privacy policy**, and **Help:** links that the publisher provides.
+- **Log out:** signs you out of the portal.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-account-en.png" alt="Account sheet in the Testing Portal" />
+
+## Find a Version {#find-a-version}
+
+The portal lists the versions that are shared with you. Each row shows the version number, the build number in parentheses, and the date the version was shared. Tap a row to see the details of that version:
+
+- **File size:** the download size of the app.
+- **Package name:** the identifier of the app.
+- **Certificate type:** the certificate that the app is signed with.
+- **Release notes:** what changed in this version. Tap **Read more** to see the full notes.
+- **Tags:** labels such as the branch the version was built from.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-versions-en.png" alt="Testing Portal version list and the details of a selected version" />
+
+When many versions are shared with you, use the tools above the list:
+
+- **Search:** type a version number or a word from the release notes.
+- **Version** and **Date:** sort the list by version number or by the date the version was shared.
+- **All Branches:** show only the versions built from one branch. If a branch is missing, its versions were uploaded manually instead of being built.
+
+## Install a Build {#install-android}
+
+1. Tap **Install** next to the version.
+2. When the download finishes, tap the notification and select **Install**.
+
+If Android asks for permission, allow your browser to install apps from unknown sources. Android asks for this permission for every app that is not installed from Google Play.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-install-android-en.png" alt="Installing an Android version from the Testing Portal" />
+
+## Frequently Asked Questions {#faq}
+
+### Why is a version marked Expired? {#faq-expired}
+
+The sharing period of that version has ended, so you can no longer install it. Ask the team to share it again. A version marked **Expires soon** can still be installed for a short time.
+
+### Why can I not see a version that was shared with me? {#faq-missing-build}
+
+- Make sure that you opened the portal on your Android device. On an iPhone or iPad, the portal shows only the iOS versions.
+- If you signed in, make sure that you used the email address that received the invitation.
+- Clear the search box and set the branch filter to **All Branches**.
+
+If the version is still missing, ask the team that shared it to check your access.
+
+### Why does the app not install on my Android device? {#faq-android-install}
+
+- Allow your browser to install apps from unknown sources. See [Install a Build](#install-android).
+- If the app is already installed and the new version is signed with a different certificate, uninstall the app and install the new version again.
+- Android does not install a version over a newer version of the same app. Uninstall the app first.
+
+### What does "Re-signed from" mean? {#faq-resigned}
+
+The team signed an existing version again, for example with a new certificate. The label shows the version it was created from. Install it in the same way as any other version.
+
+### Why does the portal say that the license limit is full or has expired? {#faq-license}
+
+The organization that shares the app has reached the download limit of its plan. Contact the team that shared the app.
+
+## Need Help {#need-help}
+
+The team that shared the app with you manages your access and the versions. Contact that team for questions about a version or your access.

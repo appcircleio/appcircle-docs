@@ -1,6 +1,8 @@
 import Screenshot from '@site/src/components/Screenshot';
 
-Diese Anleitung richtet sich an Tester, die eine App über das Testing Portal erhalten haben. Im Testing Portal finden Sie die App-Versionen, die ein Team mit Ihnen teilt, und installieren sie auf Ihrem Gerät.
+Diese Anleitung richtet sich an Tester, die iOS-Apps über das Testing Portal installieren. Im Testing Portal finden Sie die App-Versionen, die ein Team mit Ihnen teilt, und installieren sie auf Ihrem iPhone oder iPad.
+
+Wenn Sie auf einem Android-Gerät testen, lesen Sie die [Testing Portal-Anleitung für Android](/static/testing-portal-guide/android?lang=de).
 
 {/* Die Überschriften-IDs bleiben in allen Sprachen gleich, damit Links und die Sprachauswahl zum selben Abschnitt führen. */}
 
@@ -8,7 +10,7 @@ Diese Anleitung richtet sich an Tester, die eine App über das Testing Portal er
 
 Wenn ein Team eine App-Version mit Ihnen teilt, erhalten Sie eine E-Mail mit einem Link zum Testing Portal. Das Team kann Ihnen den Link auch direkt senden.
 
-Öffnen Sie den Link auf dem Smartphone oder Tablet, auf dem Sie die App installieren möchten. Das Portal erkennt Ihr Gerät und zeigt nur die passenden Versionen: auf einem iPhone die iOS-Versionen, auf einem Android-Gerät die Android-Versionen.
+Öffnen Sie den Link auf dem iPhone oder iPad, auf dem Sie die App installieren möchten. Das Portal erkennt Ihr Gerät und zeigt nur die iOS-Versionen.
 
 :::tip[Tipp]
 
@@ -26,11 +28,11 @@ Das Team, das die App teilt, legt fest, wie Sie sich anmelden. Je nach Einstellu
 
 Wenn Sie vom Team einen Benutzernamen und ein Passwort erhalten haben, geben Sie diese ein und tippen Sie auf **Anmelden**.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-signin-de_v2.png" alt="Anmeldeseite des Testing Portal mit Feldern für Benutzername und Passwort" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-signin-de.png" alt="Anmeldeseite des Testing Portal mit Feldern für Benutzername und Passwort" />
 
 :::warning[Warnung]
 
-Das Testing Portal benötigt Cookies, damit Sie angemeldet bleiben. Wenn die Anmeldung nicht funktioniert, erlauben Sie Cookies in Ihrem Browser und versuchen Sie es erneut. Für Safari auf dem iPhone öffnen Sie **Einstellungen > Apps > Safari** und deaktivieren **Alle Cookies blockieren**. In Chrome prüfen Sie die Cookie-Einstellungen unter **Einstellungen > Datenschutz und Sicherheit**.
+Das Testing Portal benötigt Cookies, damit Sie angemeldet bleiben. Wenn die Anmeldung nicht funktioniert, erlauben Sie Cookies in Ihrem Browser und versuchen Sie es erneut. Für Safari öffnen Sie **Einstellungen > Apps > Safari** und deaktivieren **Alle Cookies blockieren**.
 
 :::
 
@@ -45,7 +47,7 @@ Ein Verteilungsprofil ist die Gruppe von App-Versionen, die ein Team mit seinen 
 
 Verwendet das andere Profil eine andere Anmeldemethode, fordert das Portal Sie erneut zur Anmeldung auf.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-profiles-de_v2.png" alt="Menü Geteilte Profile im Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-profiles-de.png" alt="Menü Geteilte Profile im Testing Portal" />
 
 ### Konto verwalten {#account}
 
@@ -56,19 +58,19 @@ Tippen Sie oben rechts auf das Personensymbol, um **Konto** zu öffnen. Dort fin
 - **Bedingungen**, **Datenschutz** und **Hilfe:** Links, die der Herausgeber bereitstellt.
 - **Abmelden:** meldet Sie vom Portal ab.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-account-de_v2.png" alt="Kontobereich im Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-account-de.png" alt="Kontobereich im Testing Portal" />
 
 ## Version finden {#find-a-version}
 
 Das Portal listet die Versionen, die mit Ihnen geteilt wurden. Jede Zeile zeigt die Versionsnummer, die Build-Nummer in Klammern und das Datum, an dem die Version geteilt wurde. Tippen Sie auf eine Zeile, um die Details der Version zu sehen:
 
 - **Dateigröße:** die Downloadgröße der App.
-- **Bundle ID** (iOS) oder **Paketname** (Android): die Kennung der App.
-- **Zertifikatstyp:** wie die App signiert ist. Unter iOS sehen Sie daran, ob sich die App nur auf registrierten Geräten installieren lässt (zum Beispiel `AdHoc`) oder ob es sich um einen Enterprise-Build handelt. Siehe [Unter iOS installieren](#install-ios).
+- **Bundle ID:** die Kennung der App.
+- **Zertifikatstyp:** wie die App signiert ist. Daran sehen Sie, ob sich die App nur auf registrierten Geräten installieren lässt (zum Beispiel `AdHoc`) oder ob es sich um einen Enterprise-Build handelt. Siehe [Build installieren](#install-ios).
 - **Versionshinweise:** was sich in dieser Version geändert hat. Tippen Sie auf **Mehr lesen**, um die vollständigen Hinweise zu sehen.
 - **Tags:** Angaben wie der Branch, aus dem die Version erstellt wurde.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-versions-de_v2.png" alt="Versionsliste im Testing Portal und Details einer ausgewählten Version" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-versions-de.png" alt="Versionsliste im Testing Portal und Details einer ausgewählten Version" />
 
 Wenn viele Versionen mit Ihnen geteilt wurden, nutzen Sie die Werkzeuge über der Liste:
 
@@ -76,19 +78,15 @@ Wenn viele Versionen mit Ihnen geteilt wurden, nutzen Sie die Werkzeuge über de
 - **Version** und **Datum:** Sortieren Sie die Liste nach Versionsnummer oder nach dem Datum, an dem die Version geteilt wurde.
 - **Alle Filialen** (Branch-Filter): Zeigen Sie nur die Versionen eines Branches an. Fehlt ein Branch, wurden seine Versionen manuell hochgeladen und nicht erstellt.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-find-de_v2.png" alt="Suche, Sortierung und Branch-Filter im Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-find-de.png" alt="Suche, Sortierung und Branch-Filter im Testing Portal" />
 
-## Build installieren {#install-a-build}
-
-Installieren Sie die Version auf dem Gerät, auf dem Sie das Portal geöffnet haben. Jede Plattform hat ihren eigenen Installationsablauf.
-
-### iOS {#install-ios}
+## Build installieren {#install-ios}
 
 1. Tippen Sie neben der Version auf **Installieren**.
 2. Bestätigen Sie die Installationsabfrage von iOS.
 3. Wechseln Sie zum Home-Bildschirm. Das App-Symbol zeigt den Fortschritt der Installation.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-ios-de_v2.png" alt="Eine iOS-Version aus dem Testing Portal installieren" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-install-ios-de.png" alt="Eine iOS-Version aus dem Testing Portal installieren" />
 
 Ist die App ein Enterprise-Build, zeigt das Portal vor dem Download eine **Installationsanleitung**. iOS öffnet eine Enterprise-App erst, wenn Sie ihrem Entwickler vertrauen. Führen Sie daher nach der Installation diese Schritte aus:
 
@@ -99,16 +97,7 @@ Ist die App ein Enterprise-Build, zeigt das Portal vor dem Download eine **Insta
 
 Tippen Sie in der Anleitung auf **Fortfahren**, um den Download zu starten.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-enterprise-de_v2.png" alt="Installationsanleitung für eine Enterprise-Version unter iOS" />
-
-### Android {#install-android}
-
-1. Tippen Sie neben der Version auf **Installieren**.
-2. Tippen Sie nach dem Download auf die Benachrichtigung und wählen Sie **Installieren**.
-
-Wenn Android nach einer Berechtigung fragt, erlauben Sie Ihrem Browser, Apps aus unbekannten Quellen zu installieren. Android verlangt das für jede App, die nicht aus Google Play installiert wird.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-android-de_v2.png" alt="Eine Android-Version aus dem Testing Portal installieren" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-enterprise-de.png" alt="Installationsanleitung für eine Enterprise-Version unter iOS" />
 
 ## Gerät registrieren {#register-a-device}
 
@@ -145,11 +134,11 @@ Nachdem das Team Ihr Gerät hinzugefügt hat, teilt es eine neue Version, die si
 
 Der Freigabezeitraum dieser Version ist abgelaufen, daher können Sie sie nicht mehr installieren. Bitten Sie das Team, sie erneut zu teilen. Eine Version mit **Läuft bald ab** lässt sich noch kurze Zeit installieren.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-expired-de_v2.png" alt="Eine abgelaufene Version im Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-expired-de.png" alt="Eine abgelaufene Version im Testing Portal" />
 
 ### Warum sehe ich eine geteilte Version nicht? {#faq-missing-build}
 
-- Stellen Sie sicher, dass Sie das Portal auf dem richtigen Gerät geöffnet haben. Das Portal zeigt nur die Versionen für die Plattform Ihres Geräts.
+- Stellen Sie sicher, dass Sie das Portal auf Ihrem iPhone oder iPad geöffnet haben. Auf einem Android-Gerät zeigt das Portal nur die Android-Versionen.
 - Wenn Sie sich angemeldet haben, prüfen Sie, ob Sie die E-Mail-Adresse verwendet haben, an die die Einladung ging.
 - Leeren Sie das Suchfeld und setzen Sie den Branch-Filter auf **Alle Filialen**.
 
@@ -158,7 +147,7 @@ Fehlt die Version weiterhin, bitten Sie das Team, das sie geteilt hat, Ihren Zug
 ### Warum lässt sich die App nicht auf meinem iPhone installieren? {#faq-ios-install}
 
 - Bei einer Version, die mit einem Ad-hoc- oder Development-Provisioning-Profil signiert ist, ist Ihr Gerät möglicherweise nicht registriert. Siehe [Gerät registrieren](#register-a-device).
-- Bei einer Enterprise-Version vertrauen Sie dem Entwickler wie unter [Unter iOS installieren](#install-ios) beschrieben.
+- Bei einer Enterprise-Version vertrauen Sie dem Entwickler wie unter [Build installieren](#install-ios) beschrieben.
 
 ### Was bedeutet „Neu signiert von“? {#faq-resigned}
 

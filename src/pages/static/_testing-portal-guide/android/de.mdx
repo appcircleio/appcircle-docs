@@ -1,0 +1,120 @@
+import Screenshot from '@site/src/components/Screenshot';
+
+Diese Anleitung richtet sich an Tester, die Android-Apps über das Testing Portal installieren. Im Testing Portal finden Sie die App-Versionen, die ein Team mit Ihnen teilt, und installieren sie auf Ihrem Android-Smartphone oder -Tablet.
+
+Wenn Sie auf einem iPhone oder iPad testen, lesen Sie die [Testing Portal-Anleitung für iOS](/static/testing-portal-guide/ios?lang=de).
+
+{/* Die Überschriften-IDs bleiben in allen Sprachen gleich, damit Links und die Sprachauswahl zum selben Abschnitt führen. */}
+
+## Testing Portal öffnen {#open-the-portal}
+
+Wenn ein Team eine App-Version mit Ihnen teilt, erhalten Sie eine E-Mail mit einem Link zum Testing Portal. Das Team kann Ihnen den Link auch direkt senden.
+
+Öffnen Sie den Link auf dem Android-Smartphone oder -Tablet, auf dem Sie die App installieren möchten. Das Portal erkennt Ihr Gerät und zeigt nur die Android-Versionen.
+
+:::tip[Tipp]
+
+Wenn Sie den Link auf einem Computer öffnen, enthalten die Details jeder Version einen Download-Link. Damit können Sie die APK-Datei herunterladen und auf anderem Weg installieren.
+
+:::
+
+## Anmelden {#sign-in}
+
+Das Team, das die App teilt, legt fest, wie Sie sich anmelden. Je nach Einstellung öffnet sich das Portal direkt oder fragt nach einer dieser Anmeldungen:
+
+- Benutzername und Passwort, die Sie vom Team erhalten.
+- Ihr Firmenkonto (SSO).
+- Ihr Verzeichniskonto (LDAP).
+
+Wenn Sie vom Team einen Benutzernamen und ein Passwort erhalten haben, geben Sie diese ein und tippen Sie auf **Anmelden**.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-signin-de.png" alt="Anmeldeseite des Testing Portal mit Feldern für Benutzername und Passwort" />
+
+:::warning[Warnung]
+
+Das Testing Portal benötigt Cookies, damit Sie angemeldet bleiben. Wenn die Anmeldung nicht funktioniert, erlauben Sie Cookies in Ihrem Browser und versuchen Sie es erneut. In Chrome prüfen Sie die Cookie-Einstellungen unter **Einstellungen > Datenschutz und Sicherheit**.
+
+:::
+
+Nach der Anmeldung erscheinen oben im Portal zwei Menüs. Sie erscheinen nur, wenn das Portal Sie zur Anmeldung auffordert. Teilt das Team die App über einen Link, der das Portal direkt öffnet, werden diese Menüs nicht angezeigt.
+
+### Zwischen geteilten Profilen wechseln {#switch-profiles}
+
+Ein Verteilungsprofil ist die Gruppe von App-Versionen, die ein Team mit seinen Testern teilt. Wurden mehrere Profile mit Ihrer E-Mail-Adresse geteilt, können Sie zwischen ihnen wechseln, ohne jeden Link einzeln zu öffnen:
+
+1. Tippen Sie oben links auf das Menüsymbol. **Geteilte Profile** öffnet sich und listet die Profile, die mit Ihrer E-Mail-Adresse geteilt wurden. Ein Häkchen markiert das Profil, das Sie gerade ansehen.
+2. Tippen Sie auf ein Profil, um dorthin zu wechseln.
+
+Verwendet das andere Profil eine andere Anmeldemethode, fordert das Portal Sie erneut zur Anmeldung auf.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-profiles-de.png" alt="Menü Geteilte Profile im Testing Portal" />
+
+### Konto verwalten {#account}
+
+Tippen Sie oben rechts auf das Personensymbol, um **Konto** zu öffnen. Dort finden Sie:
+
+- **Anmeldemethode**, **Herausgeber** und **Kontakt:** wie Sie sich angemeldet haben, wer die App veröffentlicht und wie Sie ihn erreichen.
+- **Sprache** und **Design:** die Sprache des Portals und sein helles oder dunkles Erscheinungsbild. **Standard** übernimmt die Sprache Ihres Geräts, **System** das Erscheinungsbild Ihres Geräts.
+- **Bedingungen**, **Datenschutz** und **Hilfe:** Links, die der Herausgeber bereitstellt.
+- **Abmelden:** meldet Sie vom Portal ab.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-account-de.png" alt="Kontobereich im Testing Portal" />
+
+## Version finden {#find-a-version}
+
+Das Portal listet die Versionen, die mit Ihnen geteilt wurden. Jede Zeile zeigt die Versionsnummer, die Build-Nummer in Klammern und das Datum, an dem die Version geteilt wurde. Tippen Sie auf eine Zeile, um die Details der Version zu sehen:
+
+- **Dateigröße:** die Downloadgröße der App.
+- **Paketname:** die Kennung der App.
+- **Zertifikatstyp:** das Zertifikat, mit dem die App signiert ist.
+- **Versionshinweise:** was sich in dieser Version geändert hat. Tippen Sie auf **Mehr lesen**, um die vollständigen Hinweise zu sehen.
+- **Tags:** Angaben wie der Branch, aus dem die Version erstellt wurde.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-versions-de.png" alt="Versionsliste im Testing Portal und Details einer ausgewählten Version" />
+
+Wenn viele Versionen mit Ihnen geteilt wurden, nutzen Sie die Werkzeuge über der Liste:
+
+- **Suche:** Geben Sie eine Versionsnummer oder ein Wort aus den Versionshinweisen ein.
+- **Version** und **Datum:** Sortieren Sie die Liste nach Versionsnummer oder nach dem Datum, an dem die Version geteilt wurde.
+- **Alle Filialen** (Branch-Filter): Zeigen Sie nur die Versionen eines Branches an. Fehlt ein Branch, wurden seine Versionen manuell hochgeladen und nicht erstellt.
+
+## Build installieren {#install-android}
+
+1. Tippen Sie neben der Version auf **Installieren**.
+2. Tippen Sie nach dem Download auf die Benachrichtigung und wählen Sie **Installieren**.
+
+Wenn Android nach einer Berechtigung fragt, erlauben Sie Ihrem Browser, Apps aus unbekannten Quellen zu installieren. Android verlangt das für jede App, die nicht aus Google Play installiert wird.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-install-android-de.png" alt="Eine Android-Version aus dem Testing Portal installieren" />
+
+## Häufig gestellte Fragen {#faq}
+
+### Warum ist eine Version als Abgelaufen markiert? {#faq-expired}
+
+Der Freigabezeitraum dieser Version ist abgelaufen, daher können Sie sie nicht mehr installieren. Bitten Sie das Team, sie erneut zu teilen. Eine Version mit **Läuft bald ab** lässt sich noch kurze Zeit installieren.
+
+### Warum sehe ich eine geteilte Version nicht? {#faq-missing-build}
+
+- Stellen Sie sicher, dass Sie das Portal auf Ihrem Android-Gerät geöffnet haben. Auf einem iPhone oder iPad zeigt das Portal nur die iOS-Versionen.
+- Wenn Sie sich angemeldet haben, prüfen Sie, ob Sie die E-Mail-Adresse verwendet haben, an die die Einladung ging.
+- Leeren Sie das Suchfeld und setzen Sie den Branch-Filter auf **Alle Filialen**.
+
+Fehlt die Version weiterhin, bitten Sie das Team, das sie geteilt hat, Ihren Zugriff zu prüfen.
+
+### Warum lässt sich die App nicht auf meinem Android-Gerät installieren? {#faq-android-install}
+
+- Erlauben Sie Ihrem Browser, Apps aus unbekannten Quellen zu installieren. Siehe [Build installieren](#install-android).
+- Wenn die App bereits installiert ist und die neue Version mit einem anderen Zertifikat signiert ist, deinstallieren Sie die App und installieren Sie die neue Version erneut.
+- Android installiert keine Version über eine neuere Version derselben App. Deinstallieren Sie die App zuerst.
+
+### Was bedeutet „Neu signiert von“? {#faq-resigned}
+
+Das Team hat eine vorhandene Version erneut signiert, zum Beispiel mit einem neuen Zertifikat. Die Angabe zeigt, aus welcher Version sie erstellt wurde. Sie installieren sie wie jede andere Version.
+
+### Warum meldet das Portal, dass das Lizenzlimit erreicht oder abgelaufen ist? {#faq-license}
+
+Die Organisation, die die App teilt, hat das Download-Limit ihres Plans erreicht. Wenden Sie sich an das Team, das die App geteilt hat.
+
+## Hilfe {#need-help}
+
+Das Team, das die App mit Ihnen geteilt hat, verwaltet Ihren Zugriff und die Versionen. Wenden Sie sich bei Fragen zu einer Version oder zu Ihrem Zugriff an dieses Team.

@@ -1,6 +1,8 @@
 import Screenshot from '@site/src/components/Screenshot';
 
-This guide is for testers who received an app through the Testing Portal. The Testing Portal is the page where you find the app versions that a team shares with you and install them on your device.
+This guide is for testers who install iOS apps from the Testing Portal. The Testing Portal is the page where you find the app versions that a team shares with you and install them on your iPhone or iPad.
+
+If you test on an Android device, see the [Testing Portal guide for Android](/static/testing-portal-guide/android?lang=en).
 
 {/* Keep the heading IDs identical in every language so that links land on the same section in every language. */}
 
@@ -8,7 +10,7 @@ This guide is for testers who received an app through the Testing Portal. The Te
 
 When a team shares an app version with you, you receive an email with a link to the Testing Portal. A team can also send you the link directly.
 
-Open the link on the phone or tablet where you want to install the app. The portal detects your device and lists only the versions for it: an iPhone shows the iOS versions, and an Android device shows the Android versions.
+Open the link on the iPhone or iPad where you want to install the app. The portal detects your device and lists only the iOS versions.
 
 :::tip
 
@@ -26,11 +28,11 @@ The team that shares the app decides how you sign in. Depending on its settings,
 
 If the team gave you a username and password, enter them and tap **Log in**.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-signin-en_v2.png" alt="Testing Portal sign-in page with username and password fields" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-signin-en.png" alt="Testing Portal sign-in page with username and password fields" />
 
 :::warning
 
-The Testing Portal needs cookies to keep you signed in. If you cannot sign in, allow cookies in your browser and try again. In Safari on iPhone, go to **Settings > Apps > Safari** and turn off **Block All Cookies**. In Chrome, check the cookie settings under **Settings > Privacy and security**.
+The Testing Portal needs cookies to keep you signed in. If you cannot sign in, allow cookies in your browser and try again. In Safari, go to **Settings > Apps > Safari** and turn off **Block All Cookies**.
 
 :::
 
@@ -45,7 +47,7 @@ A distribution profile is the group of app versions that a team shares with its 
 
 If the other profile uses a different sign-in method, the portal asks you to sign in again.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-profiles-en_v2.png" alt="Shared profiles menu in the Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-profiles-en.png" alt="Shared profiles menu in the Testing Portal" />
 
 ### Manage Your Account {#account}
 
@@ -56,19 +58,19 @@ Tap the person icon at the top right to open **Account**. It shows:
 - **Terms**, **Privacy policy**, and **Help:** links that the publisher provides.
 - **Log out:** signs you out of the portal.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-account-en_v2.png" alt="Account sheet in the Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-account-en.png" alt="Account sheet in the Testing Portal" />
 
 ## Find a Version {#find-a-version}
 
 The portal lists the versions that are shared with you. Each row shows the version number, the build number in parentheses, and the date the version was shared. Tap a row to see the details of that version:
 
 - **File size:** the download size of the app.
-- **Bundle ID** (iOS) or **Package name** (Android): the identifier of the app.
-- **Certificate type:** how the app is signed. On iOS, it tells you whether the app installs on registered devices only (for example, `AdHoc`) or is an enterprise build. See [Install on iOS](#install-ios).
+- **Bundle ID:** the identifier of the app.
+- **Certificate type:** how the app is signed. It tells you whether the app installs on registered devices only (for example, `AdHoc`) or is an enterprise build. See [Install a Build](#install-ios).
 - **Release notes:** what changed in this version. Tap **Read more** to see the full notes.
 - **Tags:** labels such as the branch the version was built from.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-versions-en_v2.png" alt="Testing Portal version list and the details of a selected version" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-versions-en.png" alt="Testing Portal version list and the details of a selected version" />
 
 When many versions are shared with you, use the tools above the list:
 
@@ -76,19 +78,15 @@ When many versions are shared with you, use the tools above the list:
 - **Version** and **Date:** sort the list by version number or by the date the version was shared.
 - **All Branches:** show only the versions built from one branch. If a branch is missing, its versions were uploaded manually instead of being built.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-find-en_v2.png" alt="Search, sort, and branch filter in the Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-find-en.png" alt="Search, sort, and branch filter in the Testing Portal" />
 
-## Install a Build {#install-a-build}
-
-Install the version on the device where you opened the portal. Each platform has its own install flow.
-
-### iOS {#install-ios}
+## Install a Build {#install-ios}
 
 1. Tap **Install** next to the version.
 2. Confirm the install prompt that iOS shows.
 3. Go to the Home Screen. The app icon shows the install progress.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-ios-en_v2.png" alt="Installing an iOS version from the Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-install-ios-en.png" alt="Installing an iOS version from the Testing Portal" />
 
 If the app is an enterprise build, the portal shows an **Installation guide** before the download starts. iOS does not open an enterprise app until you trust its developer, so follow these steps after the install:
 
@@ -99,16 +97,7 @@ If the app is an enterprise build, the portal shows an **Installation guide** be
 
 Tap **Proceed** in the guide to start the download.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-enterprise-en_v2.png" alt="Installation guide for an enterprise iOS version" />
-
-### Android {#install-android}
-
-1. Tap **Install** next to the version.
-2. When the download finishes, tap the notification and select **Install**.
-
-If Android asks for permission, allow your browser to install apps from unknown sources. Android asks for this permission for every app that is not installed from Google Play.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-install-android-en_v2.png" alt="Installing an Android version from the Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-enterprise-en.png" alt="Installation guide for an enterprise iOS version" />
 
 ## Register a Device {#register-a-device}
 
@@ -145,11 +134,11 @@ After the team adds your device, they share a new version that installs on it. A
 
 The sharing period of that version has ended, so you can no longer install it. Ask the team to share it again. A version marked **Expires soon** can still be installed for a short time.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-expired-en_v2.png" alt="An expired version in the Testing Portal" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-expired-en.png" alt="An expired version in the Testing Portal" />
 
 ### Why can I not see a version that was shared with me? {#faq-missing-build}
 
-- Make sure that you opened the portal on the right device. The portal shows only the versions for the platform of your device.
+- Make sure that you opened the portal on your iPhone or iPad. On an Android device, the portal shows only the Android versions.
 - If you signed in, make sure that you used the email address that received the invitation.
 - Clear the search box and set the branch filter to **All Branches**.
 
@@ -158,7 +147,7 @@ If the version is still missing, ask the team that shared it to check your acces
 ### Why does the app not install on my iPhone? {#faq-ios-install}
 
 - For a version signed with an Ad Hoc or Development provisioning profile, your device may not be registered. See [Register a Device](#register-a-device).
-- For an enterprise version, trust the developer as described in [Install on iOS](#install-ios).
+- For an enterprise version, trust the developer as described in [Install a Build](#install-ios).
 
 ### What does "Re-signed from" mean? {#faq-resigned}
 
