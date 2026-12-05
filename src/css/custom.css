@@ -1169,3 +1169,14 @@ h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
 h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover, h6 a:hover {
   text-decoration: underline;
 }
+
+/* Standalone pages under /static (src/components/StaticPage). Hide the Docs AI
+   chat widget, and hide the content while the page switches from the English
+   HTML to the reader's language (see pendingLanguageScript). */
+html[data-static-page] #context7-widget {
+  display: none !important;
+}
+
+html[data-static-pending] [data-static-content] {
+  visibility: hidden;
+}

@@ -1,0 +1,178 @@
+import Screenshot from '@site/src/components/Screenshot';
+
+Ce guide s'adresse aux testeurs qui installent des applications iOS depuis le Testing Portal. Le Testing Portal est la page où vous trouvez les versions d'application qu'une équipe partage avec vous et où vous les installez sur votre iPhone ou iPad.
+
+Si vous testez sur un appareil Android, consultez le [guide du Testing Portal pour Android](/static/testing-portal-guide?platform=android&lang=fr).
+
+{/* Les ID de titre restent identiques dans toutes les langues afin que les liens et le sélecteur de langue mènent à la même section. */}
+
+## 1. Ouvrir le Testing Portal {#open-the-portal}
+
+Lorsqu'une équipe partage une version d'application avec vous, vous recevez un e-mail contenant un lien vers le Testing Portal. L'équipe peut aussi vous envoyer le lien directement.
+
+Ouvrez le lien sur l'iPhone ou l'iPad sur lequel vous voulez installer l'application. Le portail détecte votre appareil et n'affiche que les versions iOS.
+
+:::tip[Astuce]
+
+Si vous ouvrez le lien sur un ordinateur, les détails de chaque version contiennent un lien de téléchargement, comme **Télécharger IPA**, pour télécharger le fichier et l'installer autrement.
+
+:::
+
+## 2. Se connecter {#sign-in}
+
+L'équipe qui partage l'application choisit votre mode de connexion. Selon ses paramètres, le portail s'ouvre directement ou vous demande de vous connecter avec :
+
+- Un nom d'utilisateur et un mot de passe fournis par l'équipe.
+- Votre compte d'entreprise (SSO).
+- Votre compte d'annuaire (LDAP).
+
+Si l'équipe vous a fourni un nom d'utilisateur et un mot de passe, saisissez-les et touchez **Connexion**.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-signin-fr.png" alt="Page de connexion du Testing Portal avec les champs nom d'utilisateur et mot de passe" />
+
+:::warning[Attention]
+
+Le Testing Portal a besoin des cookies pour garder votre session ouverte. Si vous ne parvenez pas à vous connecter, autorisez les cookies dans votre navigateur et réessayez. Pour Safari, allez dans **Réglages > Apps > Safari** et désactivez **Bloquer tous les cookies**.
+
+:::
+
+## 3. Installer un build {#install-a-build}
+
+### 3.1 Trouver une version {#find-a-version}
+
+Le portail liste les versions partagées avec vous. Chaque ligne affiche le numéro de version, le numéro de build entre parenthèses et la date de partage de la version. Touchez une ligne pour voir les détails de la version :
+
+- **Taille du fichier :** la taille de téléchargement de l'application.
+- **Bundle ID :** l'identifiant de l'application.
+- **Type de certificat :** la façon dont l'application est signée. Il indique si l'application ne s'installe que sur les appareils enregistrés (par exemple `AdHoc`) ou s'il s'agit d'un build d'entreprise. Consultez [3.2 Installer l'application](#install-the-app) et [4. Enregistrer votre appareil](#register-a-device).
+- **Notes de version :** ce qui a changé dans cette version. Touchez **Lire la suite** pour voir les notes complètes.
+- **Étiquettes :** des informations comme la branche à partir de laquelle la version a été générée.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-versions-fr.png" alt="Liste des versions du Testing Portal et détails d'une version sélectionnée" />
+
+Si de nombreuses versions sont partagées avec vous, utilisez les outils au-dessus de la liste :
+
+- **Recherche :** saisissez un numéro de version ou un mot des notes de version.
+- **Version** et **Date :** triez la liste par numéro de version ou par date de partage.
+- **Toutes les succursales** (filtre de branche) : n'affichez que les versions générées à partir d'une branche. Si une branche n'apparaît pas, ses versions ont été importées manuellement au lieu d'être générées.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-find-fr.png" alt="Recherche, tri et filtre de branche dans le Testing Portal" />
+
+### 3.2 Installer l'application {#install-the-app}
+
+1. Touchez **Installer** à côté de la version.
+2. Confirmez la demande d'installation affichée par iOS.
+3. Revenez à l'écran d'accueil. L'icône de l'application indique la progression de l'installation.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-install-ios-fr.png" alt="Installer une version iOS depuis le Testing Portal" />
+
+Si l'application est un build d'entreprise, le portail affiche un **Guide d'installation** avant le début du téléchargement. iOS n'ouvre pas une application d'entreprise tant que vous ne faites pas confiance à son développeur. Après l'installation, suivez donc ces étapes :
+
+1. Ouvrez l'application et touchez **Annuler** sur le message **Développeur d'entreprise non approuvé**.
+2. Allez dans **Réglages > Général > VPN et gestion de l'appareil**.
+3. Sous **App d'entreprise**, touchez le nom de l'organisation.
+4. Touchez **Faire confiance**, puis confirmez avec **Faire confiance**.
+
+Touchez **Continuer** dans le guide pour lancer le téléchargement.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-enterprise-fr.png" alt="Guide d'installation d'une version iOS d'entreprise" />
+
+## 4. Enregistrer votre appareil {#register-a-device}
+
+Certaines versions iOS ne s'installent que sur les appareils que l'équipe a enregistrés auprès d'Apple. Il s'agit des versions signées avec un profil de provisionnement Ad Hoc ou Development. Si votre appareil n'est pas enregistré, l'installation n'aboutit pas.
+
+### 4.1 S'enregistrer avec le lien d'invitation {#register-with-invitation}
+
+Si l'équipe vous envoie une invitation à enregistrer votre appareil, enregistrez-le depuis le Testing Portal :
+
+1. Ouvrez le lien d'invitation sur l'iPhone ou l'iPad que vous souhaitez enregistrer. Utilisez Safari.
+2. Connectez-vous au Testing Portal s'il vous le demande.
+3. Vérifiez le nom de l'appareil. Le portail le remplit pour vous, par exemple « Alex's iPhone », et vous pouvez le modifier.
+4. Touchez le bouton pour télécharger le profil. iOS vous demande si vous autorisez le site web à télécharger un profil de configuration. Touchez **Autoriser**. iOS affiche ensuite le message « Profil téléchargé ».
+5. Ouvrez **Réglages** et touchez **Profil téléchargé**. Vous pouvez aussi aller dans **Réglages > Général > VPN et gestion de l'appareil**.
+6. Touchez **Installer** et saisissez le code de votre appareil.
+7. Safari rouvre le Testing Portal et indique que votre appareil est enregistré.
+
+Le profil est temporaire. Il lit l'identifiant unique de votre appareil (UDID) et des informations sur l'appareil comme le modèle, la version d'iOS et le numéro de série, puis les envoie à l'équipe.
+
+### 4.2 Envoyer votre UDID manuellement {#send-udid}
+
+Si vous n'avez pas de lien d'invitation, envoyez votre UDID à l'équipe qui partage l'application :
+
+1. Connectez votre iPhone ou iPad à un Mac et ouvrez le Finder.
+2. Sélectionnez votre appareil dans la barre latérale du Finder.
+3. Cliquez sur la ligne d'informations sous le nom de l'appareil jusqu'à ce que l'UDID apparaisse.
+4. Faites un clic droit sur l'UDID, copiez-le et envoyez-le à l'équipe.
+
+Une fois votre appareil ajouté, l'équipe partage une nouvelle version qui s'installe dessus. Une version partagée avant l'enregistrement de votre appareil ne s'y installe pas.
+
+## 5. Utiliser les menus du portail {#portal-menus}
+
+Si le portail vous demande de vous connecter, deux menus apparaissent en haut du portail après la connexion. Si l'équipe partage l'application avec un lien qui ouvre directement le portail, ces menus ne s'affichent pas.
+
+### 5.1 Passer d'un profil partagé à l'autre {#switch-profiles}
+
+Un profil de distribution est le groupe de versions d'application qu'une équipe partage avec ses testeurs. Si plusieurs profils sont partagés avec votre adresse e-mail, vous pouvez passer de l'un à l'autre sans ouvrir chaque lien :
+
+1. Touchez l'icône de menu en haut à gauche. **Profils partagés** s'ouvre et liste les profils partagés avec votre adresse e-mail. Une coche indique le profil que vous consultez.
+2. Touchez un profil pour y accéder.
+
+Si l'autre profil utilise une autre méthode de connexion, le portail vous demande de vous reconnecter.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-profiles-fr.png" alt="Menu Profils partagés dans le Testing Portal" />
+
+### 5.2 Gérer votre compte {#account}
+
+Touchez l'icône de personne en haut à droite pour ouvrir **Compte**. Vous y trouvez :
+
+- **Méthode de connexion**, **Éditeur** et **Contact :** votre mode de connexion, l'éditeur de l'application et le moyen de le contacter.
+- **Langue** et **Thème :** la langue du portail et son apparence claire ou sombre. **Par défaut** suit la langue de votre appareil et **Système** suit l'apparence de votre appareil.
+- **Conditions**, **Politique de confidentialité** et **Aide :** des liens fournis par l'éditeur.
+- **Se déconnecter :** vous déconnecte du portail.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-account-fr.png" alt="Volet Compte dans le Testing Portal" />
+
+## 6. Questions fréquentes {#faq}
+
+### 6.1 Pourquoi le portail me demande-t-il de suivre le lien de partage de l'application ? {#faq-share-link}
+
+Vous avez ouvert l'adresse du portail sans lien de partage. Le portail a besoin du lien que l'équipe vous a envoyé, car ce lien indique au portail quel profil ouvrir. Ouvrez le lien de votre e-mail d'invitation ou le lien que l'équipe a partagé avec vous.
+
+### 6.2 Pourquoi le portail affiche-t-il « Not Found » ? {#faq-not-found}
+
+Le portail affiche **Not Found** avec le message « App binary is not available » lorsque la version ou le profil n'est plus disponible. Par exemple, l'équipe a supprimé la version ou le profil, ou a retiré votre accès. Contactez l'équipe qui a partagé l'application.
+
+### 6.3 Pourquoi une version est-elle marquée Expiré ? {#faq-expired}
+
+La période de partage de cette version est terminée, vous ne pouvez donc plus l'installer. Demandez à l'équipe de la partager à nouveau. Une version marquée **Expire bientôt** peut encore être installée pendant une courte durée.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-expired-fr.png" alt="Une version expirée dans le Testing Portal" />
+
+### 6.4 Pourquoi ne vois-je pas une version partagée avec moi ? {#faq-missing-build}
+
+- Vérifiez que vous avez ouvert le portail sur votre iPhone ou iPad. Sur un appareil Android, le portail n'affiche que les versions Android.
+- Si vous vous êtes connecté, vérifiez que vous avez utilisé l'adresse e-mail qui a reçu l'invitation.
+- Videz le champ de recherche et réglez le filtre de branche sur **Toutes les succursales**.
+
+Si la version n'apparaît toujours pas, demandez à l'équipe qui l'a partagée de vérifier votre accès.
+
+### 6.5 Pourquoi l'application ne s'installe-t-elle pas sur mon iPhone ? {#faq-ios-install}
+
+- Pour une version signée avec un profil de provisionnement Ad Hoc ou Development, votre appareil n'est peut-être pas enregistré. Consultez [4. Enregistrer votre appareil](#register-a-device).
+- Pour une version d'entreprise, faites confiance au développeur comme décrit dans [3.2 Installer l'application](#install-the-app).
+
+### 6.6 Pourquoi le portail indique-t-il que mon invitation à enregistrer l'appareil est introuvable ? {#faq-invitation-not-found}
+
+L'invitation a été supprimée ou a expiré, ou le lien est incomplet. Demandez à l'équipe un nouveau lien d'invitation.
+
+### 6.7 Que signifie « Re-signé depuis » ? {#faq-resigned}
+
+L'équipe a signé à nouveau une version existante, par exemple avec un nouveau certificat. L'indication montre la version d'origine. Installez-la comme n'importe quelle autre version.
+
+### 6.8 Pourquoi le portail indique-t-il que la limite de licence est atteinte ou expirée ? {#faq-license}
+
+L'organisation qui partage l'application a atteint la limite de téléchargements de son offre. Contactez l'équipe qui a partagé l'application.
+
+## 7. Besoin d'aide {#need-help}
+
+L'équipe qui a partagé l'application avec vous gère votre accès et les versions. Contactez cette équipe pour toute question sur une version ou sur votre accès.

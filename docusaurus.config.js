@@ -28,7 +28,9 @@ const config = {
     {
       tagName: "script",
       attributes: {},
-      innerHTML: `var s = document.createElement("script");
+      // Not loaded on the standalone pages under /static.
+      innerHTML: `if (!location.pathname.startsWith("/static/")) {
+var s = document.createElement("script");
 s.src = "https://context7.com/widget.js";
 s.async = true;
 s.dataset.library = "/websites/appcircle_io";
@@ -53,7 +55,8 @@ Element.prototype.attachShadow = function (init) {
   }
   return root;
 };
-document.head.appendChild(s);`,
+document.head.appendChild(s);
+}`,
     },
   ],
 
@@ -72,7 +75,8 @@ document.head.appendChild(s);`,
         },
         blog: false,
         sitemap: {
-          ignorePatterns: ["/search"],
+          // Pages under /static are reachable only by URL (src/components/StaticPage).
+          ignorePatterns: ["/search", "/static/**"],
         },
         theme: {
           customCss: require.resolve("./src/css/custom.css"),
