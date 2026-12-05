@@ -65,3 +65,9 @@ The **MobSF Binary Scan** step runs a full [MobSF](https://github.com/MobSF/Mobi
 - Reports what actually ships: the manifest and permissions, the signing certificate, hardcoded secrets, binary protections, the network security configuration and the trackers in the app.
 - Breaks the Publish flow on a finding at the level you choose, or on a security score below the minimum you set, so the binary is never submitted.
 - Needs no configuration to find the app file, and writes a JSON report into the publish artifacts.
+
+## [Check Network Access](/publish-integrations/common-publish-integrations/check-network-access)
+
+- Checks that the Appcircle runner can reach the App Store, Google Play and Huawei AppGallery endpoints used during publish.
+- Helps diagnose proxy and firewall blocks with curl-level diagnostics for any endpoint that is not reachable.
+- Ends with a summary table and fails the step if an enabled endpoint is not reachable.
