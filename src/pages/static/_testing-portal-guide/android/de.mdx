@@ -2,11 +2,11 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Diese Anleitung richtet sich an Tester, die Android-Apps über das Testing Portal installieren. Im Testing Portal finden Sie die App-Versionen, die ein Team mit Ihnen teilt, und installieren sie auf Ihrem Android-Smartphone oder -Tablet.
 
-Wenn Sie auf einem iPhone oder iPad testen, lesen Sie die [Testing Portal-Anleitung für iOS](/static/testing-portal-guide/ios?lang=de).
+Wenn Sie auf einem iPhone oder iPad testen, lesen Sie die [Testing Portal-Anleitung für iOS](/static/testing-portal-guide?platform=ios&lang=de).
 
 {/* Die Überschriften-IDs bleiben in allen Sprachen gleich, damit Links und die Sprachauswahl zum selben Abschnitt führen. */}
 
-## Testing Portal öffnen {#open-the-portal}
+## 1. Testing Portal öffnen {#open-the-portal}
 
 Wenn ein Team eine App-Version mit Ihnen teilt, erhalten Sie eine E-Mail mit einem Link zum Testing Portal. Das Team kann Ihnen den Link auch direkt senden.
 
@@ -18,7 +18,7 @@ Wenn Sie den Link auf einem Computer öffnen, enthalten die Details jeder Versio
 
 :::
 
-## Anmelden {#sign-in}
+## 2. Anmelden {#sign-in}
 
 Das Team, das die App teilt, legt fest, wie Sie sich anmelden. Je nach Einstellung öffnet sich das Portal direkt oder fragt nach einer dieser Anmeldungen:
 
@@ -36,31 +36,9 @@ Das Testing Portal benötigt Cookies, damit Sie angemeldet bleiben. Wenn die Anm
 
 :::
 
-Nach der Anmeldung erscheinen oben im Portal zwei Menüs. Sie erscheinen nur, wenn das Portal Sie zur Anmeldung auffordert. Teilt das Team die App über einen Link, der das Portal direkt öffnet, werden diese Menüs nicht angezeigt.
+## 3. Build installieren {#install-a-build}
 
-### Zwischen geteilten Profilen wechseln {#switch-profiles}
-
-Ein Verteilungsprofil ist die Gruppe von App-Versionen, die ein Team mit seinen Testern teilt. Wurden mehrere Profile mit Ihrer E-Mail-Adresse geteilt, können Sie zwischen ihnen wechseln, ohne jeden Link einzeln zu öffnen:
-
-1. Tippen Sie oben links auf das Menüsymbol. **Geteilte Profile** öffnet sich und listet die Profile, die mit Ihrer E-Mail-Adresse geteilt wurden. Ein Häkchen markiert das Profil, das Sie gerade ansehen.
-2. Tippen Sie auf ein Profil, um dorthin zu wechseln.
-
-Verwendet das andere Profil eine andere Anmeldemethode, fordert das Portal Sie erneut zur Anmeldung auf.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-profiles-de.png" alt="Menü Geteilte Profile im Testing Portal" />
-
-### Konto verwalten {#account}
-
-Tippen Sie oben rechts auf das Personensymbol, um **Konto** zu öffnen. Dort finden Sie:
-
-- **Anmeldemethode**, **Herausgeber** und **Kontakt:** wie Sie sich angemeldet haben, wer die App veröffentlicht und wie Sie ihn erreichen.
-- **Sprache** und **Design:** die Sprache des Portals und sein helles oder dunkles Erscheinungsbild. **Standard** übernimmt die Sprache Ihres Geräts, **System** das Erscheinungsbild Ihres Geräts.
-- **Bedingungen**, **Datenschutz** und **Hilfe:** Links, die der Herausgeber bereitstellt.
-- **Abmelden:** meldet Sie vom Portal ab.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-account-de.png" alt="Kontobereich im Testing Portal" />
-
-## Version finden {#find-a-version}
+### 3.1 Version finden {#find-a-version}
 
 Das Portal listet die Versionen, die mit Ihnen geteilt wurden. Jede Zeile zeigt die Versionsnummer, die Build-Nummer in Klammern und das Datum, an dem die Version geteilt wurde. Tippen Sie auf eine Zeile, um die Details der Version zu sehen:
 
@@ -78,7 +56,7 @@ Wenn viele Versionen mit Ihnen geteilt wurden, nutzen Sie die Werkzeuge über de
 - **Version** und **Datum:** Sortieren Sie die Liste nach Versionsnummer oder nach dem Datum, an dem die Version geteilt wurde.
 - **Alle Filialen** (Branch-Filter): Zeigen Sie nur die Versionen eines Branches an. Fehlt ein Branch, wurden seine Versionen manuell hochgeladen und nicht erstellt.
 
-## Build installieren {#install-android}
+### 3.2 App installieren {#install-the-app}
 
 1. Tippen Sie neben der Version auf **Installieren**.
 2. Tippen Sie nach dem Download auf die Benachrichtigung und wählen Sie **Installieren**.
@@ -87,13 +65,49 @@ Wenn Android nach einer Berechtigung fragt, erlauben Sie Ihrem Browser, Apps aus
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-install-android-de.png" alt="Eine Android-Version aus dem Testing Portal installieren" />
 
-## Häufig gestellte Fragen {#faq}
+## 4. Portalmenüs verwenden {#portal-menus}
 
-### Warum ist eine Version als Abgelaufen markiert? {#faq-expired}
+Wenn das Portal Sie zur Anmeldung auffordert, erscheinen nach der Anmeldung oben im Portal zwei Menüs. Wenn das Team die App mit einem Link teilt, der das Portal direkt öffnet, werden diese Menüs nicht angezeigt.
+
+### 4.1 Zwischen geteilten Profilen wechseln {#switch-profiles}
+
+Ein Verteilungsprofil ist die Gruppe von App-Versionen, die ein Team mit seinen Testern teilt. Wurden mehrere Profile mit Ihrer E-Mail-Adresse geteilt, können Sie zwischen ihnen wechseln, ohne jeden Link einzeln zu öffnen:
+
+1. Tippen Sie oben links auf das Menüsymbol. **Geteilte Profile** öffnet sich und listet die Profile, die mit Ihrer E-Mail-Adresse geteilt wurden. Ein Häkchen markiert das Profil, das Sie gerade ansehen.
+2. Tippen Sie auf ein Profil, um dorthin zu wechseln.
+
+Verwendet das andere Profil eine andere Anmeldemethode, fordert das Portal Sie erneut zur Anmeldung auf.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-profiles-de.png" alt="Menü Geteilte Profile im Testing Portal" />
+
+### 4.2 Konto verwalten {#account}
+
+Tippen Sie oben rechts auf das Personensymbol, um **Konto** zu öffnen. Dort finden Sie:
+
+- **Anmeldemethode**, **Herausgeber** und **Kontakt:** wie Sie sich angemeldet haben, wer die App veröffentlicht und wie Sie ihn erreichen.
+- **Sprache** und **Design:** die Sprache des Portals und sein helles oder dunkles Erscheinungsbild. **Standard** übernimmt die Sprache Ihres Geräts, **System** das Erscheinungsbild Ihres Geräts.
+- **Bedingungen**, **Datenschutz** und **Hilfe:** Links, die der Herausgeber bereitstellt.
+- **Abmelden:** meldet Sie vom Portal ab.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-account-de.png" alt="Kontobereich im Testing Portal" />
+
+## 5. Häufig gestellte Fragen {#faq}
+
+### 5.1 Warum fordert mich das Portal auf, dem Freigabelink der App zu folgen? {#faq-share-link}
+
+Sie haben die Portaladresse ohne Freigabelink geöffnet. Das Portal benötigt den Link, den das Team Ihnen gesendet hat, denn der Link legt fest, welches Profil das Portal öffnet. Öffnen Sie den Link aus Ihrer Einladungs-E-Mail oder den Link, den das Team mit Ihnen geteilt hat.
+
+### 5.2 Warum zeigt das Portal „Not Found“ an? {#faq-not-found}
+
+Das Portal zeigt **Not Found** mit der Meldung „App binary is not available“ an, wenn die Version oder das Profil nicht mehr verfügbar ist. Zum Beispiel hat das Team die Version oder das Profil gelöscht oder Ihren Zugriff entfernt. Wenden Sie sich an das Team, das die App geteilt hat.
+
+### 5.3 Warum ist eine Version als Abgelaufen markiert? {#faq-expired}
 
 Der Freigabezeitraum dieser Version ist abgelaufen, daher können Sie sie nicht mehr installieren. Bitten Sie das Team, sie erneut zu teilen. Eine Version mit **Läuft bald ab** lässt sich noch kurze Zeit installieren.
 
-### Warum sehe ich eine geteilte Version nicht? {#faq-missing-build}
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-expired-de.png" alt="Eine abgelaufene Version im Testing Portal" />
+
+### 5.4 Warum sehe ich eine geteilte Version nicht? {#faq-missing-build}
 
 - Stellen Sie sicher, dass Sie das Portal auf Ihrem Android-Gerät geöffnet haben. Auf einem iPhone oder iPad zeigt das Portal nur die iOS-Versionen.
 - Wenn Sie sich angemeldet haben, prüfen Sie, ob Sie die E-Mail-Adresse verwendet haben, an die die Einladung ging.
@@ -101,20 +115,20 @@ Der Freigabezeitraum dieser Version ist abgelaufen, daher können Sie sie nicht 
 
 Fehlt die Version weiterhin, bitten Sie das Team, das sie geteilt hat, Ihren Zugriff zu prüfen.
 
-### Warum lässt sich die App nicht auf meinem Android-Gerät installieren? {#faq-android-install}
+### 5.5 Warum lässt sich die App nicht auf meinem Android-Gerät installieren? {#faq-android-install}
 
-- Erlauben Sie Ihrem Browser, Apps aus unbekannten Quellen zu installieren. Siehe [Build installieren](#install-android).
+- Erlauben Sie Ihrem Browser, Apps aus unbekannten Quellen zu installieren. Siehe [3.2 App installieren](#install-the-app).
 - Wenn die App bereits installiert ist und die neue Version mit einem anderen Zertifikat signiert ist, deinstallieren Sie die App und installieren Sie die neue Version erneut.
 - Android installiert keine Version über eine neuere Version derselben App. Deinstallieren Sie die App zuerst.
 
-### Was bedeutet „Neu signiert von“? {#faq-resigned}
+### 5.6 Was bedeutet „Neu signiert von“? {#faq-resigned}
 
 Das Team hat eine vorhandene Version erneut signiert, zum Beispiel mit einem neuen Zertifikat. Die Angabe zeigt, aus welcher Version sie erstellt wurde. Sie installieren sie wie jede andere Version.
 
-### Warum meldet das Portal, dass das Lizenzlimit erreicht oder abgelaufen ist? {#faq-license}
+### 5.7 Warum meldet das Portal, dass das Lizenzlimit erreicht oder abgelaufen ist? {#faq-license}
 
 Die Organisation, die die App teilt, hat das Download-Limit ihres Plans erreicht. Wenden Sie sich an das Team, das die App geteilt hat.
 
-## Hilfe {#need-help}
+## 6. Hilfe {#need-help}
 
 Das Team, das die App mit Ihnen geteilt hat, verwaltet Ihren Zugriff und die Versionen. Wenden Sie sich bei Fragen zu einer Version oder zu Ihrem Zugriff an dieses Team.

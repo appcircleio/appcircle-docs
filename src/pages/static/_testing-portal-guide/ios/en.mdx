@@ -2,11 +2,11 @@ import Screenshot from '@site/src/components/Screenshot';
 
 This guide is for testers who install iOS apps from the Testing Portal. The Testing Portal is the page where you find the app versions that a team shares with you and install them on your iPhone or iPad.
 
-If you test on an Android device, see the [Testing Portal guide for Android](/static/testing-portal-guide/android?lang=en).
+If you test on an Android device, see the [Testing Portal guide for Android](/static/testing-portal-guide?platform=android&lang=en).
 
 {/* Keep the heading IDs identical in every language so that links land on the same section in every language. */}
 
-## Open the Testing Portal {#open-the-portal}
+## 1. Open the Testing Portal {#open-the-portal}
 
 When a team shares an app version with you, you receive an email with a link to the Testing Portal. A team can also send you the link directly.
 
@@ -18,7 +18,7 @@ If you open the link on a computer, the details of each version include a downlo
 
 :::
 
-## Sign In {#sign-in}
+## 2. Sign In {#sign-in}
 
 The team that shares the app decides how you sign in. Depending on its settings, the portal opens directly, or asks you to sign in with:
 
@@ -36,37 +36,15 @@ The Testing Portal needs cookies to keep you signed in. If you cannot sign in, a
 
 :::
 
-After you sign in, two menus appear at the top of the portal. They appear only when the portal asks you to sign in. If the team shares the app with a link that opens the portal directly, these menus are not shown.
+## 3. Install a Build {#install-a-build}
 
-### Switch Between Shared Profiles {#switch-profiles}
-
-A distribution profile is the group of app versions that a team shares with its testers. If more than one profile is shared with your email address, you can move between them without opening each link:
-
-1. Tap the menu icon at the top left. **Shared profiles** opens and lists the profiles that are shared with your email address. A check mark shows the profile you are viewing.
-2. Tap a profile to switch to it.
-
-If the other profile uses a different sign-in method, the portal asks you to sign in again.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-profiles-en.png" alt="Shared profiles menu in the Testing Portal" />
-
-### Manage Your Account {#account}
-
-Tap the person icon at the top right to open **Account**. It shows:
-
-- **Login method**, **Publisher**, and **Contact:** how you signed in, who publishes the app, and how to reach them.
-- **Language** and **Theme:** the portal language and its light or dark look. **Default** follows your device language, and **System** follows your device appearance.
-- **Terms**, **Privacy policy**, and **Help:** links that the publisher provides.
-- **Log out:** signs you out of the portal.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-account-en.png" alt="Account sheet in the Testing Portal" />
-
-## Find a Version {#find-a-version}
+### 3.1 Find a Version {#find-a-version}
 
 The portal lists the versions that are shared with you. Each row shows the version number, the build number in parentheses, and the date the version was shared. Tap a row to see the details of that version:
 
 - **File size:** the download size of the app.
 - **Bundle ID:** the identifier of the app.
-- **Certificate type:** how the app is signed. It tells you whether the app installs on registered devices only (for example, `AdHoc`) or is an enterprise build. See [Install a Build](#install-ios).
+- **Certificate type:** how the app is signed. It tells you whether the app installs on registered devices only (for example, `AdHoc`) or is an enterprise build. See [3.2 Install the App](#install-the-app) and [4. Register Your Device](#register-a-device).
 - **Release notes:** what changed in this version. Tap **Read more** to see the full notes.
 - **Tags:** labels such as the branch the version was built from.
 
@@ -80,7 +58,7 @@ When many versions are shared with you, use the tools above the list:
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-find-en.png" alt="Search, sort, and branch filter in the Testing Portal" />
 
-## Install a Build {#install-ios}
+### 3.2 Install the App {#install-the-app}
 
 1. Tap **Install** next to the version.
 2. Confirm the install prompt that iOS shows.
@@ -99,11 +77,11 @@ Tap **Proceed** in the guide to start the download.
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-enterprise-en.png" alt="Installation guide for an enterprise iOS version" />
 
-## Register a Device {#register-a-device}
+## 4. Register Your Device {#register-a-device}
 
 Some iOS versions install only on devices that the team has registered with Apple. These are the versions signed with an Ad Hoc or Development provisioning profile. If your device is not registered, the install does not finish.
 
-### Register with the Invitation Link {#register-with-invitation}
+### 4.1 Register with the Invitation Link {#register-with-invitation}
 
 If the team sends you a device registration invitation, register your device from the Testing Portal:
 
@@ -117,7 +95,7 @@ If the team sends you a device registration invitation, register your device fro
 
 The profile is temporary. It reads the unique identifier of your device (UDID) and device details such as the model, iOS version, and serial number, and sends them to the team.
 
-### Send Your UDID Manually {#send-udid}
+### 4.2 Send Your UDID Manually {#send-udid}
 
 If you do not have an invitation link, send your UDID to the team that shares the app:
 
@@ -128,15 +106,49 @@ If you do not have an invitation link, send your UDID to the team that shares th
 
 After the team adds your device, they share a new version that installs on it. A version that was shared before your device was registered does not install on it.
 
-## Frequently Asked Questions {#faq}
+## 5. Use the Portal Menus {#portal-menus}
 
-### Why is a version marked Expired? {#faq-expired}
+If the portal asks you to sign in, two menus appear at the top of the portal after you sign in. If the team shares the app with a link that opens the portal directly, these menus are not shown.
+
+### 5.1 Switch Between Shared Profiles {#switch-profiles}
+
+A distribution profile is the group of app versions that a team shares with its testers. If more than one profile is shared with your email address, you can move between them without opening each link:
+
+1. Tap the menu icon at the top left. **Shared profiles** opens and lists the profiles that are shared with your email address. A check mark shows the profile you are viewing.
+2. Tap a profile to switch to it.
+
+If the other profile uses a different sign-in method, the portal asks you to sign in again.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-profiles-en.png" alt="Shared profiles menu in the Testing Portal" />
+
+### 5.2 Manage Your Account {#account}
+
+Tap the person icon at the top right to open **Account**. It shows:
+
+- **Login method**, **Publisher**, and **Contact:** how you signed in, who publishes the app, and how to reach them.
+- **Language** and **Theme:** the portal language and its light or dark look. **Default** follows your device language, and **System** follows your device appearance.
+- **Terms**, **Privacy policy**, and **Help:** links that the publisher provides.
+- **Log out:** signs you out of the portal.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-account-en.png" alt="Account sheet in the Testing Portal" />
+
+## 6. Frequently Asked Questions {#faq}
+
+### 6.1 Why does the portal ask me to follow the app sharing link? {#faq-share-link}
+
+You opened the portal address without a sharing link. The portal needs the link that the team sent you, because the link tells the portal which profile to open. Open the link from your invitation email or the link that the team shared with you.
+
+### 6.2 Why does the portal say "Not Found"? {#faq-not-found}
+
+The portal shows **Not Found** with the message "App binary is not available" when the version or the profile is no longer available. For example, the team deleted the version or the profile, or removed your access. Contact the team that shared the app.
+
+### 6.3 Why is a version marked Expired? {#faq-expired}
 
 The sharing period of that version has ended, so you can no longer install it. Ask the team to share it again. A version marked **Expires soon** can still be installed for a short time.
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-ios-expired-en.png" alt="An expired version in the Testing Portal" />
 
-### Why can I not see a version that was shared with me? {#faq-missing-build}
+### 6.4 Why can I not see a version that was shared with me? {#faq-missing-build}
 
 - Make sure that you opened the portal on your iPhone or iPad. On an Android device, the portal shows only the Android versions.
 - If you signed in, make sure that you used the email address that received the invitation.
@@ -144,19 +156,23 @@ The sharing period of that version has ended, so you can no longer install it. A
 
 If the version is still missing, ask the team that shared it to check your access.
 
-### Why does the app not install on my iPhone? {#faq-ios-install}
+### 6.5 Why does the app not install on my iPhone? {#faq-ios-install}
 
-- For a version signed with an Ad Hoc or Development provisioning profile, your device may not be registered. See [Register a Device](#register-a-device).
-- For an enterprise version, trust the developer as described in [Install a Build](#install-ios).
+- For a version signed with an Ad Hoc or Development provisioning profile, your device may not be registered. See [4. Register Your Device](#register-a-device).
+- For an enterprise version, trust the developer as described in [3.2 Install the App](#install-the-app).
 
-### What does "Re-signed from" mean? {#faq-resigned}
+### 6.6 Why does the portal say that my device registration invitation is not found? {#faq-invitation-not-found}
+
+The invitation was removed or has expired, or the link is not complete. Ask the team for a new invitation link.
+
+### 6.7 What does "Re-signed from" mean? {#faq-resigned}
 
 The team signed an existing version again, for example with a new certificate. The label shows the version it was created from. Install it in the same way as any other version.
 
-### Why does the portal say that the license limit is full or has expired? {#faq-license}
+### 6.8 Why does the portal say that the license limit is full or has expired? {#faq-license}
 
 The organization that shares the app has reached the download limit of its plan. Contact the team that shared the app.
 
-## Need Help {#need-help}
+## 7. Need Help {#need-help}
 
 The team that shared the app with you manages your access and the versions. Contact that team for questions about a version or your access.

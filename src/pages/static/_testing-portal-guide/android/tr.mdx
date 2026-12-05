@@ -2,11 +2,11 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Bu rehber, Testing Portal üzerinden Android uygulaması yükleyen test kullanıcıları içindir. Testing Portal, bir ekibin sizinle paylaştığı uygulama sürümlerini bulup Android telefonunuza ya da tabletinize yüklediğiniz sayfadır.
 
-iPhone ya da iPad'de test ediyorsanız [iOS için Testing Portal rehberine](/static/testing-portal-guide/ios?lang=tr) bakın.
+iPhone ya da iPad'de test ediyorsanız [iOS için Testing Portal rehberine](/static/testing-portal-guide?platform=ios&lang=tr) bakın.
 
 {/* Başlık ID'leri her dilde aynı kalmalı; böylece linkler her dilde aynı bölüme gider. */}
 
-## Testing Portal'ı Açın {#open-the-portal}
+## 1. Testing Portal'ı Açın {#open-the-portal}
 
 Bir ekip sizinle bir uygulama sürümü paylaştığında, Testing Portal linkini içeren bir e-posta alırsınız. Ekip linki size doğrudan da gönderebilir.
 
@@ -18,7 +18,7 @@ Linki bir bilgisayarda açarsanız her sürümün ayrıntılarında bir indirme 
 
 :::
 
-## Giriş Yapın {#sign-in}
+## 2. Giriş Yapın {#sign-in}
 
 Nasıl giriş yapacağınızı uygulamayı paylaşan ekip belirler. Ekibin ayarlarına göre portal doğrudan açılır ya da şunlardan biriyle giriş yapmanızı ister:
 
@@ -36,31 +36,9 @@ Testing Portal, oturumunuzu açık tutmak için çerezlere ihtiyaç duyar. Giri�
 
 :::
 
-Giriş yaptıktan sonra portalın üst kısmında iki menü görünür. Bu menüler yalnızca portal giriş yapmanızı istediğinde görünür. Ekip uygulamayı portalı doğrudan açan bir linkle paylaştıysa bu menüler gösterilmez.
+## 3. Build Yükleyin {#install-a-build}
 
-### Paylaşılan Profiller Arasında Geçiş Yapın {#switch-profiles}
-
-Dağıtım profili, bir ekibin test kullanıcılarıyla paylaştığı uygulama sürümlerinin grubudur. E-posta adresinizle birden fazla profil paylaşıldıysa her linki ayrı ayrı açmadan profiller arasında geçiş yapabilirsiniz:
-
-1. Sol üstteki menü simgesine dokunun. **Paylaşılan profiller** açılır ve e-posta adresinizle paylaşılan profilleri listeler. Görüntülediğiniz profil onay işaretiyle gösterilir.
-2. Geçmek istediğiniz profile dokunun.
-
-Diğer profil farklı bir giriş yöntemi kullanıyorsa portal yeniden giriş yapmanızı ister.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-profiles-tr.png" alt="Testing Portal'da Paylaşılan profiller menüsü" />
-
-### Hesabınızı Yönetin {#account}
-
-**Hesap** bölümünü açmak için sağ üstteki kişi simgesine dokunun. Burada şunlar yer alır:
-
-- **Giriş yöntemi**, **Yayıncı** ve **İletişim:** Nasıl giriş yaptığınız, uygulamayı kimin yayınladığı ve onlara nasıl ulaşabileceğiniz.
-- **Dil** ve **Tema:** Portalın dili ve açık ya da koyu görünümü. **Varsayılan** cihazınızın dilini, **Sistem** cihazınızın görünüm ayarını kullanır.
-- **Koşullar**, **Gizlilik politikası** ve **Yardım:** Yayıncının sağladığı linkler.
-- **Çıkış yap:** Portaldaki oturumunuzu kapatır.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-account-tr.png" alt="Testing Portal'da Hesap bölümü" />
-
-## Sürüm Bulun {#find-a-version}
+### 3.1 Sürüm Bulun {#find-a-version}
 
 Portal sizinle paylaşılan sürümleri listeler. Her satırda sürüm numarası, parantez içinde build numarası ve sürümün paylaşıldığı tarih yer alır. Bir sürümün ayrıntılarını görmek için satırına dokunun:
 
@@ -78,7 +56,7 @@ Sizinle çok sayıda sürüm paylaşıldıysa listenin üstündeki araçları ku
 - **Versiyon** ve **Tarih:** Listeyi sürüm numarasına ya da paylaşım tarihine göre sıralayın.
 - **Tüm Branch'lar:** Yalnızca bir branch'ten derlenen sürümleri gösterin. Bir branch listede yoksa o sürümler derlenmek yerine elle yüklenmiştir.
 
-## Build Yükleyin {#install-android}
+### 3.2 Uygulamayı Yükleyin {#install-the-app}
 
 1. Sürümün yanındaki **Yükle**'ye dokunun.
 2. İndirme tamamlandığında bildirime dokunun ve **Yükle**'yi seçin.
@@ -87,13 +65,49 @@ Android izin isterse tarayıcınızın bilinmeyen kaynaklardan uygulama yükleme
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-install-android-tr.png" alt="Testing Portal'dan bir Android sürümünü yükleme" />
 
-## Sık Sorulan Sorular {#faq}
+## 4. Portal Menülerini Kullanın {#portal-menus}
 
-### Bir sürüm neden Süresi Doldu olarak işaretli? {#faq-expired}
+Portal giriş yapmanızı isterse, giriş yaptıktan sonra portalın üst kısmında iki menü görünür. Ekip uygulamayı portalı doğrudan açan bir linkle paylaştıysa bu menüler gösterilmez.
+
+### 4.1 Paylaşılan Profiller Arasında Geçiş Yapın {#switch-profiles}
+
+Dağıtım profili, bir ekibin test kullanıcılarıyla paylaştığı uygulama sürümlerinin grubudur. E-posta adresinizle birden fazla profil paylaşıldıysa her linki ayrı ayrı açmadan profiller arasında geçiş yapabilirsiniz:
+
+1. Sol üstteki menü simgesine dokunun. **Paylaşılan profiller** açılır ve e-posta adresinizle paylaşılan profilleri listeler. Görüntülediğiniz profil onay işaretiyle gösterilir.
+2. Geçmek istediğiniz profile dokunun.
+
+Diğer profil farklı bir giriş yöntemi kullanıyorsa portal yeniden giriş yapmanızı ister.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-profiles-tr.png" alt="Testing Portal'da Paylaşılan profiller menüsü" />
+
+### 4.2 Hesabınızı Yönetin {#account}
+
+**Hesap** bölümünü açmak için sağ üstteki kişi simgesine dokunun. Burada şunlar yer alır:
+
+- **Giriş yöntemi**, **Yayıncı** ve **İletişim:** Nasıl giriş yaptığınız, uygulamayı kimin yayınladığı ve onlara nasıl ulaşabileceğiniz.
+- **Dil** ve **Tema:** Portalın dili ve açık ya da koyu görünümü. **Varsayılan** cihazınızın dilini, **Sistem** cihazınızın görünüm ayarını kullanır.
+- **Koşullar**, **Gizlilik politikası** ve **Yardım:** Yayıncının sağladığı linkler.
+- **Çıkış yap:** Portaldaki oturumunuzu kapatır.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-account-tr.png" alt="Testing Portal'da Hesap bölümü" />
+
+## 5. Sık Sorulan Sorular {#faq}
+
+### 5.1 Portal neden uygulama paylaşım linkini takip etmemi istiyor? {#faq-share-link}
+
+Portal adresini bir paylaşım linki olmadan açtınız. Portal hangi profili açacağını bu linkten öğrenir, bu yüzden ekibin size gönderdiği linke ihtiyaç duyar. Davet e-postanızdaki linki ya da ekibin sizinle paylaştığı linki açın.
+
+### 5.2 Portal neden "Not Found" diyor? {#faq-not-found}
+
+Sürüm ya da profil artık mevcut değilse portal, "App binary is not available" mesajıyla birlikte **Not Found** gösterir. Örneğin ekip sürümü ya da profili silmiş veya erişiminizi kaldırmış olabilir. Uygulamayı paylaşan ekiple iletişime geçin.
+
+### 5.3 Bir sürüm neden Süresi Doldu olarak işaretli? {#faq-expired}
 
 O sürümün paylaşım süresi bitmiştir, bu yüzden artık yüklenemez. Ekipten sürümü yeniden paylaşmasını isteyin. **Süresi yakında doluyor** olarak işaretli bir sürüm kısa bir süre daha yüklenebilir.
 
-### Benimle paylaşılan bir sürümü neden göremiyorum? {#faq-missing-build}
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-expired-tr.png" alt="Testing Portal'da süresi dolmuş bir sürüm" />
+
+### 5.4 Benimle paylaşılan bir sürümü neden göremiyorum? {#faq-missing-build}
 
 - Portalı Android cihazınızda açtığınızdan emin olun. Portal, iPhone ya da iPad'de yalnızca iOS sürümlerini gösterir.
 - Giriş yaptıysanız daveti alan e-posta adresini kullandığınızdan emin olun.
@@ -101,20 +115,20 @@ O sürümün paylaşım süresi bitmiştir, bu yüzden artık yüklenemez. Ekipt
 
 Sürüm hâlâ görünmüyorsa, paylaşan ekipten erişiminizi kontrol etmesini isteyin.
 
-### Uygulama Android cihazıma neden yüklenmiyor? {#faq-android-install}
+### 5.5 Uygulama Android cihazıma neden yüklenmiyor? {#faq-android-install}
 
-- Tarayıcınızın bilinmeyen kaynaklardan uygulama yüklemesine izin verin. [Build Yükleyin](#install-android) bölümüne bakın.
+- Tarayıcınızın bilinmeyen kaynaklardan uygulama yüklemesine izin verin. [3.2 Uygulamayı Yükleyin](#install-the-app) bölümüne bakın.
 - Uygulama cihazınızda yüklüyse ve yeni sürüm farklı bir sertifikayla imzalandıysa uygulamayı kaldırın ve yeni sürümü yeniden yükleyin.
 - Android, bir sürümü aynı uygulamanın daha yeni bir sürümünün üzerine yüklemez. Önce uygulamayı kaldırın.
 
-### "Yeniden imzalandı" ne anlama geliyor? {#faq-resigned}
+### 5.6 "Yeniden imzalandı" ne anlama geliyor? {#faq-resigned}
 
 Ekip mevcut bir sürümü, örneğin yeni bir sertifikayla, yeniden imzalamıştır. Etiket, sürümün hangi sürümden oluşturulduğunu gösterir. Diğer sürümler gibi yükleyebilirsiniz.
 
-### Portal neden lisans limitinin dolduğunu ya da süresinin bittiğini söylüyor? {#faq-license}
+### 5.7 Portal neden lisans limitinin dolduğunu ya da süresinin bittiğini söylüyor? {#faq-license}
 
 Uygulamayı paylaşan kuruluş, planının indirme limitine ulaşmıştır. Uygulamayı paylaşan ekiple iletişime geçin.
 
-## Yardım {#need-help}
+## 6. Yardım {#need-help}
 
 Erişiminizi ve sürümleri, uygulamayı sizinle paylaşan ekip yönetir. Bir sürüm ya da erişiminizle ilgili sorular için o ekiple iletişime geçin.

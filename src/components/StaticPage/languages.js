@@ -1,5 +1,5 @@
-// Language selection for standalone pages under /static.
-// A page passes its supported language codes; the first one is the fallback.
+// Language and platform selection for standalone pages under /static.
+// A page passes its supported codes; the first one is the fallback.
 
 // Returns the primary subtag of a language tag ("tr-TR" -> "tr") when the
 // page supports it, otherwise null.
@@ -28,22 +28,57 @@ export function browserLanguages() {
     : [navigator.language];
 }
 
+// The platform of the reader's device: "ios", "android", or null on a
+// computer. iPadOS reports itself as a Mac, so a Mac with a touch screen
+// counts as iOS.
+export function devicePlatform() {
+  if (typeof navigator === "undefined") return null;
+  const ua = navigator.userAgent || "";
+  if (/android/i.test(ua)) return "android";
+  if (/iphone|ipad|ipod/i.test(ua)) return "ios";
+  if (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1) return "ios";
+  return null;
+}
+
+// Picks the platform from the ?platform= parameter, then from the device,
+// and falls back to the first supported platform.
+export function pickPlatform(search, device, supported) {
+  const requested = String(new URLSearchParams(search).get("platform") || "").toLowerCase();
+  if (supported.includes(requested)) return requested;
+  if (supported.includes(device)) return device;
+  return supported[0];
+}
+
 // Inline script for <head>. The static HTML is rendered in the fallback
-// language; when the reader needs another language, it hides the content
-// until React renders the right one, so the fallback text never flashes.
-// It shows the content after 4 seconds anyway, in case the scripts fail.
-export function pendingLanguageScript(supported) {
+// language (and platform); when the reader needs another one, it hides the
+// content until React renders the right one, so the fallback text never
+// flashes. It shows the content after 4 seconds anyway, in case the scripts
+// fail. The page sets window.__staticPageReady once it has rendered, so the
+// script does nothing when it runs later. Keep the platform rules in step
+// with devicePlatform() above.
+export function pendingLanguageScript(supported, platforms = []) {
   return `(function () {
   try {
+    if (window.__staticPageReady) return;
     var supported = ${JSON.stringify(supported)};
+    var platforms = ${JSON.stringify(platforms)};
+    var params = new URLSearchParams(location.search);
     var pick = function (tag) {
       var primary = String(tag || "").toLowerCase().split(/[-_]/)[0];
       return supported.indexOf(primary) >= 0 ? primary : null;
     };
-    var lang = pick(new URLSearchParams(location.search).get("lang"));
+    var lang = pick(params.get("lang"));
     var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
     for (var i = 0; !lang && i < tags.length; i++) lang = pick(tags[i]);
-    if (lang && lang !== supported[0]) {
+    var platform = null;
+    if (platforms.length) {
+      var ua = navigator.userAgent || "";
+      var requested = String(params.get("platform") || "").toLowerCase();
+      var device = /android/i.test(ua) ? "android"
+        : /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1) ? "ios" : null;
+      platform = platforms.indexOf(requested) >= 0 ? requested : platforms.indexOf(device) >= 0 ? device : platforms[0];
+    }
+    if ((lang && lang !== supported[0]) || (platform && platform !== platforms[0])) {
       var root = document.documentElement;
       root.setAttribute("data-static-pending", "");
       setTimeout(function () { root.removeAttribute("data-static-pending"); }, 4000);

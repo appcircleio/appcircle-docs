@@ -2,11 +2,11 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Ce guide s'adresse aux testeurs qui installent des applications Android depuis le Testing Portal. Le Testing Portal est la page où vous trouvez les versions d'application qu'une équipe partage avec vous et où vous les installez sur votre téléphone ou tablette Android.
 
-Si vous testez sur un iPhone ou un iPad, consultez le [guide du Testing Portal pour iOS](/static/testing-portal-guide/ios?lang=fr).
+Si vous testez sur un iPhone ou un iPad, consultez le [guide du Testing Portal pour iOS](/static/testing-portal-guide?platform=ios&lang=fr).
 
 {/* Les ID de titre restent identiques dans toutes les langues afin que les liens et le sélecteur de langue mènent à la même section. */}
 
-## Ouvrir le Testing Portal {#open-the-portal}
+## 1. Ouvrir le Testing Portal {#open-the-portal}
 
 Lorsqu'une équipe partage une version d'application avec vous, vous recevez un e-mail contenant un lien vers le Testing Portal. L'équipe peut aussi vous envoyer le lien directement.
 
@@ -18,7 +18,7 @@ Si vous ouvrez le lien sur un ordinateur, les détails de chaque version contien
 
 :::
 
-## Se connecter {#sign-in}
+## 2. Se connecter {#sign-in}
 
 L'équipe qui partage l'application choisit votre mode de connexion. Selon ses paramètres, le portail s'ouvre directement ou vous demande de vous connecter avec :
 
@@ -36,31 +36,9 @@ Le Testing Portal a besoin des cookies pour garder votre session ouverte. Si vou
 
 :::
 
-Une fois connecté, deux menus apparaissent en haut du portail. Ils n'apparaissent que lorsque le portail vous demande de vous connecter. Si l'équipe partage l'application avec un lien qui ouvre directement le portail, ces menus ne sont pas affichés.
+## 3. Installer un build {#install-a-build}
 
-### Passer d'un profil partagé à l'autre {#switch-profiles}
-
-Un profil de distribution est le groupe de versions d'application qu'une équipe partage avec ses testeurs. Si plusieurs profils sont partagés avec votre adresse e-mail, vous pouvez passer de l'un à l'autre sans ouvrir chaque lien :
-
-1. Touchez l'icône de menu en haut à gauche. **Profils partagés** s'ouvre et liste les profils partagés avec votre adresse e-mail. Une coche indique le profil que vous consultez.
-2. Touchez un profil pour y accéder.
-
-Si l'autre profil utilise une autre méthode de connexion, le portail vous demande de vous reconnecter.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-profiles-fr.png" alt="Menu Profils partagés dans le Testing Portal" />
-
-### Gérer votre compte {#account}
-
-Touchez l'icône de personne en haut à droite pour ouvrir **Compte**. Vous y trouvez :
-
-- **Méthode de connexion**, **Éditeur** et **Contact :** votre mode de connexion, l'éditeur de l'application et le moyen de le contacter.
-- **Langue** et **Thème :** la langue du portail et son apparence claire ou sombre. **Par défaut** suit la langue de votre appareil et **Système** suit l'apparence de votre appareil.
-- **Conditions**, **Politique de confidentialité** et **Aide :** des liens fournis par l'éditeur.
-- **Se déconnecter :** vous déconnecte du portail.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-account-fr.png" alt="Volet Compte dans le Testing Portal" />
-
-## Trouver une version {#find-a-version}
+### 3.1 Trouver une version {#find-a-version}
 
 Le portail liste les versions partagées avec vous. Chaque ligne affiche le numéro de version, le numéro de build entre parenthèses et la date de partage de la version. Touchez une ligne pour voir les détails de la version :
 
@@ -78,7 +56,7 @@ Si de nombreuses versions sont partagées avec vous, utilisez les outils au-dess
 - **Version** et **Date :** triez la liste par numéro de version ou par date de partage.
 - **Toutes les succursales** (filtre de branche) : n'affichez que les versions générées à partir d'une branche. Si une branche n'apparaît pas, ses versions ont été importées manuellement au lieu d'être générées.
 
-## Installer un build {#install-android}
+### 3.2 Installer l'application {#install-the-app}
 
 1. Touchez **Installer** à côté de la version.
 2. Une fois le téléchargement terminé, touchez la notification et choisissez **Installer**.
@@ -87,13 +65,49 @@ Si Android demande une autorisation, autorisez votre navigateur à installer des
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-install-android-fr.png" alt="Installer une version Android depuis le Testing Portal" />
 
-## Questions fréquentes {#faq}
+## 4. Utiliser les menus du portail {#portal-menus}
 
-### Pourquoi une version est-elle marquée Expiré ? {#faq-expired}
+Si le portail vous demande de vous connecter, deux menus apparaissent en haut du portail après la connexion. Si l'équipe partage l'application avec un lien qui ouvre directement le portail, ces menus ne s'affichent pas.
+
+### 4.1 Passer d'un profil partagé à l'autre {#switch-profiles}
+
+Un profil de distribution est le groupe de versions d'application qu'une équipe partage avec ses testeurs. Si plusieurs profils sont partagés avec votre adresse e-mail, vous pouvez passer de l'un à l'autre sans ouvrir chaque lien :
+
+1. Touchez l'icône de menu en haut à gauche. **Profils partagés** s'ouvre et liste les profils partagés avec votre adresse e-mail. Une coche indique le profil que vous consultez.
+2. Touchez un profil pour y accéder.
+
+Si l'autre profil utilise une autre méthode de connexion, le portail vous demande de vous reconnecter.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-profiles-fr.png" alt="Menu Profils partagés dans le Testing Portal" />
+
+### 4.2 Gérer votre compte {#account}
+
+Touchez l'icône de personne en haut à droite pour ouvrir **Compte**. Vous y trouvez :
+
+- **Méthode de connexion**, **Éditeur** et **Contact :** votre mode de connexion, l'éditeur de l'application et le moyen de le contacter.
+- **Langue** et **Thème :** la langue du portail et son apparence claire ou sombre. **Par défaut** suit la langue de votre appareil et **Système** suit l'apparence de votre appareil.
+- **Conditions**, **Politique de confidentialité** et **Aide :** des liens fournis par l'éditeur.
+- **Se déconnecter :** vous déconnecte du portail.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-account-fr.png" alt="Volet Compte dans le Testing Portal" />
+
+## 5. Questions fréquentes {#faq}
+
+### 5.1 Pourquoi le portail me demande-t-il de suivre le lien de partage de l'application ? {#faq-share-link}
+
+Vous avez ouvert l'adresse du portail sans lien de partage. Le portail a besoin du lien que l'équipe vous a envoyé, car ce lien indique au portail quel profil ouvrir. Ouvrez le lien de votre e-mail d'invitation ou le lien que l'équipe a partagé avec vous.
+
+### 5.2 Pourquoi le portail affiche-t-il « Not Found » ? {#faq-not-found}
+
+Le portail affiche **Not Found** avec le message « App binary is not available » lorsque la version ou le profil n'est plus disponible. Par exemple, l'équipe a supprimé la version ou le profil, ou a retiré votre accès. Contactez l'équipe qui a partagé l'application.
+
+### 5.3 Pourquoi une version est-elle marquée Expiré ? {#faq-expired}
 
 La période de partage de cette version est terminée, vous ne pouvez donc plus l'installer. Demandez à l'équipe de la partager à nouveau. Une version marquée **Expire bientôt** peut encore être installée pendant une courte durée.
 
-### Pourquoi ne vois-je pas une version partagée avec moi ? {#faq-missing-build}
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10428-tester-guide-android-expired-fr.png" alt="Une version expirée dans le Testing Portal" />
+
+### 5.4 Pourquoi ne vois-je pas une version partagée avec moi ? {#faq-missing-build}
 
 - Vérifiez que vous avez ouvert le portail sur votre appareil Android. Sur un iPhone ou un iPad, le portail n'affiche que les versions iOS.
 - Si vous vous êtes connecté, vérifiez que vous avez utilisé l'adresse e-mail qui a reçu l'invitation.
@@ -101,20 +115,20 @@ La période de partage de cette version est terminée, vous ne pouvez donc plus 
 
 Si la version n'apparaît toujours pas, demandez à l'équipe qui l'a partagée de vérifier votre accès.
 
-### Pourquoi l'application ne s'installe-t-elle pas sur mon appareil Android ? {#faq-android-install}
+### 5.5 Pourquoi l'application ne s'installe-t-elle pas sur mon appareil Android ? {#faq-android-install}
 
-- Autorisez votre navigateur à installer des applications de sources inconnues. Consultez [Installer un build](#install-android).
+- Autorisez votre navigateur à installer des applications de sources inconnues. Consultez [3.2 Installer l'application](#install-the-app).
 - Si l'application est déjà installée et que la nouvelle version est signée avec un autre certificat, désinstallez l'application, puis installez de nouveau la nouvelle version.
 - Android n'installe pas une version par-dessus une version plus récente de la même application. Désinstallez d'abord l'application.
 
-### Que signifie « Re-signé depuis » ? {#faq-resigned}
+### 5.6 Que signifie « Re-signé depuis » ? {#faq-resigned}
 
 L'équipe a signé à nouveau une version existante, par exemple avec un nouveau certificat. L'indication montre la version d'origine. Installez-la comme n'importe quelle autre version.
 
-### Pourquoi le portail indique-t-il que la limite de licence est atteinte ou expirée ? {#faq-license}
+### 5.7 Pourquoi le portail indique-t-il que la limite de licence est atteinte ou expirée ? {#faq-license}
 
 L'organisation qui partage l'application a atteint la limite de téléchargements de son offre. Contactez l'équipe qui a partagé l'application.
 
-## Besoin d'aide {#need-help}
+## 6. Besoin d'aide {#need-help}
 
 L'équipe qui a partagé l'application avec vous gère votre accès et les versions. Contactez cette équipe pour toute question sur une version ou sur votre accès.
