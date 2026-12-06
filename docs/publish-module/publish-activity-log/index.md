@@ -52,6 +52,10 @@ Here is the full list of actions that can be monitored:
 - App Info Store Update Partially Failed
 - App Version Rejected
 - Review Submission Cancelled
+- Marked as RC (Checks Failed)
+- Marked as RC (Checks Warning)
+
+The last two actions come from the [pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#pre-submission-checks). **Marked as RC (Checks Failed)** and **Marked as RC (Checks Warning)** record a version that was marked as a release candidate although some checks failed or returned a warning. The description shows how many checks failed.
 
 :::caution
 

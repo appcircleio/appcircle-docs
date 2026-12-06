@@ -255,13 +255,13 @@ To get more information, please refer to our [**API & CLI**](/appcircle-api-and-
 
 ### Updating Metadata
 
-- Within the Publish to Stores module, you can manage your app's metadata directly. This includes updating app descriptions, keywords, and other store-related information. Please visit the [**Metadata Details**](/publish-to-stores-module/publish-information/meta-data-information) documentation for more information.
+- Within the Publish to Stores module, you can manage your app's metadata directly. This includes updating app descriptions, keywords, and other store-related information. Open the **...** menu next to the profile name and select **Metadata information**. Metadata belongs to the publish profile, so every binary of the profile uses the same metadata. Please visit the [**Metadata Information**](/publish-to-stores-module/publish-information/meta-data-information) documentation for more information.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/7140-23_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10057-ios-profile-menu.png' alt='Metadata information option in the iOS publish profile menu' />
 
 - Regularly review and update your app's metadata to ensure it is current and relevant, as outdated information can negatively impact your app's visibility and user experience.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE4255-actionMetadataDetails_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10057-ios-panel.png' alt='iOS metadata information panel of a publish profile' />
 
 - After updating your app's metadata, use the [**Metadata Approval**](/publish-integrations/common-publish-integrations/metadata-approval)
 step to get approval before submitting the metadata to App Store Connect.
@@ -330,10 +330,10 @@ While the Publish to Stores module is designed for reliability, you may occasion
 
 #### How do I update my app's metadata?
 
-To update your app's metadata, navigate to the Publish to Stores module, select the relevant profile, open the **...** menu on the binary's version row, and select **Metadata details**. You can now update the metadata fields such as the app name, description, and screenshots. After saving your changes, submit the updated metadata for review if required.
+To update your app's metadata, navigate to the Publish to Stores module, select the relevant profile, open the **...** menu next to the profile name, and select **Metadata information**. Metadata belongs to the publish profile, so every binary of the profile uses the same metadata. You can now update the metadata fields such as the description, keywords, and screenshots. After saving your changes, submit the updated metadata for review if required.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/7140-23_v2.png' />
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE4255-actionMetadataDetails_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10057-ios-profile-menu.png' alt='Metadata information option in the iOS publish profile menu' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10057-ios-panel.png' alt='iOS metadata information panel of a publish profile' />
 
 #### How do I send my app's metadata for review before publishing?
 If you would like to get email-based approval before publishing your app's metadata, you can add the [**Metadata

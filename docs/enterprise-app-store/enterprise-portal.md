@@ -1,5 +1,5 @@
 ---
-title: Enterprise Portal 
+title: Enterprise Portal
 description: Learn how to use Enterprise Portal in Appcircle
 tags: [enterprise app store, enterprise portal setup, enterprise portal]
 sidebar_position: 5
@@ -37,11 +37,9 @@ https://developer.apple.com/programs/enterprise/
 
 When a binary is shared with users through the share action for Live and Beta channels, they will receive a link for access.
 
-Upon clicking the link, users will be redirected to the Enterprise Portal.
+Upon clicking the link, users will be redirected to the Enterprise Portal and sign in with the store's authentication method. The login page shows the logo, store title, and colors set on the [Portal Customization](/enterprise-app-store/portal-customization) page.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-store1.png" />
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-mobile1.png" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-mobile1_v2.png" alt="Enterprise Portal login page and app details on a mobile device" />
 
 :::info
 
@@ -62,33 +60,40 @@ Refer to your browser's settings to enable cookies:
 
 ## Listing and Downloading App version
 
-Once logged in, users will be able to see the app version shared from the Enterprise App Store profile. Files can be downloaded with a single click.
+Once logged in, users will see the apps shared with them from the Enterprise App Store profiles. Each app is listed with its latest version and release date for the selected channel.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-newmobile.png" />
+- Select **Beta** or **Live** to switch between channels.
+- Use the search box to find an app by its name or version.
+- Select **Version** or **Date** to sort the list, and use the sort direction button to switch between ascending and descending order.
 
-You can also navigate back to the app version list, where the shared binaries for the Live or Beta channels can be viewed. Each channel will display different app versions based on what was uploaded to the Enterprise App Store profile in Appcircle.
+Select an app to open its details. The details page shows the version, release date, description, file size, bundle ID or package name, signing certificate, release notes, and tags. Files can be downloaded with a single click: select **Install** on iOS or **Download** on Android.
 
-:::info
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-newmobile_v2.png" alt="Enterprise Portal app details and Live app list on a mobile device" />
 
-Beta channel users have access to both Live and Beta applications, while Live users can only view Beta versions.
-
-:::
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-store3.png" />
-
+Select the back arrow to return to the app list, where the shared binaries for the Live or Beta channels can be viewed. Each channel will display different app versions based on what was uploaded to the Enterprise App Store profile in Appcircle.
 
 :::info
 
-Please note that to download and install an .IPA file, you must log in from an iOS device. 
-
-Similarly, .APK files must be downloaded and installed from an Android device.
+Beta channel users have access to both Live and Beta applications, while Live users can only view Live versions.
 
 :::
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-mobile2.png" />
+:::info
 
-#### Log Out
+Please note that to download and install an .IPA file, you must log in from an iOS device.
 
-Users can logout by selecting the profile icon in the top right corner of the screen.
+Similarly, .APK files must be downloaded and installed from an Android device. On a mobile device, the portal lists only the apps that are compatible with that device's platform.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-newlogout.png" />
+:::
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-mobile2_v2.png" alt="Enterprise Portal Beta app list on an Android device" />
+
+### Language and Theme
+
+Users can change the portal language and theme from the account menu. Select the account icon in the top right corner of the screen, then choose a language from **Language** and select **Light**, **Dark**, or **System** under **Theme**.
+
+### Log Out
+
+Users can log out by selecting the account icon in the top right corner of the screen and then selecting **Log out**. Select **Log out** again in the confirmation dialog to end the session. Opening the store again requires a new login.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-newlogout_v2.png" alt="Enterprise Portal account menu with the Log out option" />

@@ -85,9 +85,9 @@ For all options, see [Portal Settings](/enterprise-app-store/portal-settings).
 
 ### Customizing the Portal
 
-Go to **Enterprise App Store** > **Customize** to align the portal with your brand: logo, header layout, store title, and colors. The preview shows the login, app list, and app detail screens as you edit.
+Go to **Enterprise App Store** > **Customize** to align the portal with your brand: logo, header layout, store title, and colors. The preview shows the login, app list, and app detail screens in light and dark themes as you edit.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE5909-eas1_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE5909-eas1_v3.png' alt='Enterprise App Store Customize page with the login preview' />
 
 For details, see [Portal Customization](/enterprise-app-store/portal-customization).
 
@@ -252,24 +252,22 @@ Select **Unpublish** from the version's **...** menu to remove it from its chann
 
 Users open the portal URL or a distribution link and sign in with the portal's authentication method. Cookies must be enabled in the browser.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-store1.png" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-mobile1_v2.png" alt="Enterprise Portal login page and app details on a mobile device" />
 
 ### App List and App Details
 
-After signing in, users see the apps available to them with their channel. Users with Beta access see both Beta and Live versions, while other users see only Live versions. Selecting an app shows its details, release notes, size, and binary tags.
+After signing in, users see the apps available to them with their channel. Users with Beta access see both Beta and Live versions, while other users see only Live versions. Users can search the list and sort it by version or date. Selecting an app shows its latest version with details, release notes, size, and binary tags.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-newmobile.png" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-newmobile_v2.png" />
 
 ### Installing on iOS and Android
 
 - **iOS**: Open the portal in a browser on the device and tap **Install**. For enterprise-signed apps, go to **Settings** > **General** > **VPN & Device Management** and trust the developer certificate before opening the app.
 - **Android**: Tap **Download**, open the `.apk`, and allow installing unknown apps for the browser when prompted.
 
-`.ipa` files can only be installed from an iOS device and `.apk` files from an Android device. On desktop, the portal shows a QR code to open the page on a mobile device.
+`.ipa` files can only be installed from an iOS device and `.apk` files from an Android device. On a mobile device, the portal lists only the apps compatible with that device's platform.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-store3.png" />
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-mobile2.png" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-mobile2_v2.png" />
 
 For more information, see [Enterprise Portal](/enterprise-app-store/enterprise-portal).
 

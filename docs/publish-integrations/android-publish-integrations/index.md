@@ -18,13 +18,13 @@ Click **Add new profile** to create a new publish profile, open it, and select *
 
 In **Publish flow**, the default steps will appear. You can add or delete steps from your flow using the **Manage flow** button.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/publish-flow-android-in_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/publish-flow-android-in_v3.png' />
 
 Click on the **Save** button if you make any changes to your flow steps, or use the **Back** button without any change.
 
 You can find Android specific steps in the Publish Flow under the headings below. For common steps, please refer to [this document](/publish-integrations/common-publish-integrations/).
 
-## [Publish to Google Play](/publish-integrations/android-publish-integrations/publish-to-google-play)
+## [Send to Google Play Console](/publish-integrations/android-publish-integrations/publish-to-google-play)
 
 - Quickly send APK and AAB binaries to Google Play.
 - Initial setup requires an app listing and uploaded binary with a keystore.
