@@ -16,6 +16,58 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 # Latest Release Notes
 
+## 4.1.0 - 2026-12-06 Pre-publish Validation, Revamped Testing Portal and Enterprise App Store, Profile-level Publish Metadata, Bug Fixes and more
+
+### 🆕 New Features
+
+- iOS publish profiles now validate the release candidate against App Store Connect rules (credentials, app record, version train and build number) before the publish starts. A publish that fails validation does not start and gets the `Validation Failed` status. <PublishBadge/> <CloudBadge/>
+- Android publish profiles now validate the binary against Google Play rules (version code, upgrade compatibility and signing certificate fingerprint) when it is marked as release candidate. <PublishBadge/> <CloudBadge/>
+- A phased release of an iOS app can now be paused and resumed from the Publish module. <PublishBadge/> <CloudBadge/>
+- `Troubleshoot with AI` is now available on publish and re-sign failures. Failed rows in the build and publish lists also have an AI analysis action. <BuildBadge/> <PublishBadge/> <CloudBadge/>
+- Linked certificates and provisioning profiles can now be shared with sub-organizations. <SigningIdentitiesBadge/> <CloudBadge/>
+- The certificate can now be selected when a provisioning profile is renewed. <SigningIdentitiesBadge/> <CloudBadge/>
+- The Testing Portal has a new design: sign-in and two-factor pages, version list and details, profiles panel, install flow, device registration and error pages. <DistributionBadge/> <CloudBadge/>
+- The Enterprise App Store has a new design: app list with Beta and Live channels, version details and install flow, portal header and branding, sign-in and two-factor pages, and error pages. The customization preview uses the new design. <EnterpriseStoreBadge/> <CloudBadge/>
+- A new GitLab plugin uploads apps to Testing Distribution, the Enterprise App Store and Publish to Stores. <APICLIBadge/> <CloudBadge/>
+- Organizations now get a notification before their SAML SSO signing certificate expires. <AccountBadge/> <CloudBadge/>
+- The new Network Accessibility Check publish step checks that the required endpoints can be reached before the publish continues. <PublishIntegrationsBadge/> <CloudBadge/>
+
+### :muscle: Improvements
+
+- Report and activity log tables now use the same column order, column names, cell formats and actions in all modules. CSV exports use the same layout, and action names and descriptions are aligned. <ReportsBadge/> <CloudBadge/>
+- Auth activity log entries now show the role of the user. <ReportsBadge/> <AccountBadge/> <CloudBadge/>
+- The re-sign report summary now shows the total duration. <ReportsBadge/> <CloudBadge/>
+- The default Google Play step in new publish profiles is now named `Send to Google Play Console`. <PublishIntegrationsBadge/> <CloudBadge/>
+- The Update Metadata (Google Play) step now fails with a clear message when the publish profile has no metadata. <PublishIntegrationsBadge/> <CloudBadge/>
+- The Jenkins and Fastlane plugins now support sub-organizations with a root organization's personal access key. <APICLIBadge/> <CloudBadge/>
+- The update password page now shows the password requirements and checks them as you type. <AccountBadge/> <CloudBadge/>
+- SSO users who are not authorized now see an `Access denied` message instead of `Something went wrong`. <AccountBadge/> <CloudBadge/>
+- The notifications button now shows a dot for unread notifications instead of a count, and the active processes counter has been removed. <CloudBadge/>
+- Visual, text and alignment improvements in Testing Distribution and shared UI components. <DistributionBadge/> <CloudBadge/>
+- General improvements for authentication, the Testing Portal, the Enterprise App Store, Publish, Signing Identities, Build and notifications. <CloudBadge/>
+- General stability improvements across services. <CloudBadge/>
+
+### 🐞 Fixes
+
+- An issue has been fixed where the `Last month` filter of the Auth activity log returned no entries and no pagination. <ReportsBadge/> <AccountBadge/> <CloudBadge/>
+- An issue has been fixed where the profile filter of the download report was empty. <ReportsBadge/> <CloudBadge/>
+- An issue has been fixed where the re-sign report CSV export wrote the start time into the `Completed On` column. <ReportsBadge/> <CloudBadge/>
+- An issue has been fixed where some re-sign and publish failures were not reported as failed. <PublishBadge/> <CloudBadge/>
+- An issue has been fixed where an App Store icon upload failure was not reported. <PublishBadge/> <CloudBadge/>
+- An issue has been fixed where Google Play `Retrieve metadata` failed without a message for some profiles. <PublishBadge/> <CloudBadge/>
+- General bug fixes for App Store Connect and Google Play operations in Publish, including TestFlight pre-release paging and metadata import. <PublishBadge/> <CloudBadge/>
+- An issue has been fixed where iOS binaries showed a wrong profile type, icon or target name. <DistributionBadge/> <CloudBadge/>
+- An issue has been fixed where the CodePush `release-react` command waited until the build time limit although the release was successful. <BuildIntegrationsBadge/> <CloudBadge/>
+- An issue has been fixed where the marketplace plugins reported a successful upload before the upload was complete. <APICLIBadge/> <CloudBadge/>
+- An invalid or never-firing cron expression on a scheduled trigger now returns a clear error message. <BuildBadge/> <CloudBadge/>
+- General bug fixes across modules. <CloudBadge/>
+
+### :warning: Breaking Changes
+
+- Publish metadata is now stored at the publish profile level instead of the binary level, for both iOS and Android. `Metadata Details` has moved from the binary actions menu to the publish profile menu. Existing metadata has been migrated. For iOS, `What's New` and the version stay on each version, and the Update Metadata step merges them with the profile metadata. <PublishBadge/> <CloudBadge/>
+- API users: The binary-level (app version) metadata endpoints are deprecated. They keep working, but they now read and update the metadata of the publish profile, and the app version ID in the request is ignored. All binaries of a profile return the same metadata, and an update made for one binary applies to the whole profile. Switch your integrations to the new profile-level metadata endpoints, because the binary-level endpoints will be removed in a later release. <APICLIBadge/>
+- The organization `Export users` CSV now includes custom roles, and the order of its columns has changed. Update any script that reads this file by column position. <AccountBadge/> <CloudBadge/>
+
 ## 4.0.2 - 2026-11-28 <PatchBadge/>
 
 Patch for [4.0.0](#4-0-0)
