@@ -20,17 +20,16 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 ### 🆕 New Features
 
-- iOS publish profiles now validate the release candidate against App Store Connect rules (credentials, app record, version train and build number) before the publish starts. A publish that fails validation does not start and gets the `Validation Failed` status. <PublishBadge/> <CloudBadge/>
-- Android publish profiles now validate the binary against Google Play rules (version code, upgrade compatibility and signing certificate fingerprint) when it is marked as release candidate. <PublishBadge/> <CloudBadge/>
+- iOS publish profiles now [validate the release candidate](/publish-to-stores-module/publish-information/marking-release-candidates#ios-checks) against App Store Connect rules (credentials, app record, version train and build number) before the publish starts. A publish that fails validation does not start and gets the `Validation Failed` status. <PublishBadge/> <CloudBadge/>
+- Android publish profiles now [validate](/publish-to-stores-module/publish-information/marking-release-candidates#android-checks) the binary against Google Play rules (version code, upgrade compatibility and signing certificate fingerprint) when it is marked as release candidate. <PublishBadge/> <CloudBadge/>
 - A phased release of an iOS app can now be paused and resumed from the Publish module. <PublishBadge/> <CloudBadge/>
 - `Troubleshoot with AI` is now available on publish and re-sign failures. Failed rows in the build and publish lists also have an AI analysis action. <BuildBadge/> <PublishBadge/> <CloudBadge/>
 - Linked certificates and provisioning profiles can now be shared with sub-organizations. <SigningIdentitiesBadge/> <CloudBadge/>
 - The certificate can now be selected when a provisioning profile is renewed. <SigningIdentitiesBadge/> <CloudBadge/>
-- The Testing Portal has a new design: sign-in and two-factor pages, version list and details, profiles panel, install flow, device registration and error pages. <DistributionBadge/> <CloudBadge/>
-- The Enterprise App Store has a new design: app list with Beta and Live channels, version details and install flow, portal header and branding, sign-in and two-factor pages, and error pages. The customization preview uses the new design. <EnterpriseStoreBadge/> <CloudBadge/>
-- A new GitLab plugin uploads apps to Testing Distribution, the Enterprise App Store and Publish to Stores. <APICLIBadge/> <CloudBadge/>
+- The [Testing Portal](/testing-distribution/testing-portal) has a new design: sign-in and two-factor pages, version list and details, profiles panel, install flow, device registration and error pages. <DistributionBadge/> <CloudBadge/>
+- The [Enterprise Portal](/enterprise-app-store/enterprise-portal) has a new design: app list with Beta and Live channels, version details and install flow, portal header and branding, sign-in and two-factor pages, and error pages. The customization preview uses the new design. <EnterpriseStoreBadge/> <CloudBadge/>
 - Organizations now get a notification before their SAML SSO signing certificate expires. <AccountBadge/> <CloudBadge/>
-- The new Network Accessibility Check publish step checks that the required endpoints can be reached before the publish continues. <PublishIntegrationsBadge/> <CloudBadge/>
+- The new [Check Network Access](/publish-integrations/common-publish-integrations/check-network-access) publish step checks that the required endpoints can be reached before the publish continues. <PublishIntegrationsBadge/> <CloudBadge/>
 
 ### :muscle: Improvements
 
@@ -64,7 +63,7 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 ### :warning: Breaking Changes
 
-- Publish metadata is now stored at the publish profile level instead of the binary level, for both iOS and Android. `Metadata Details` has moved from the binary actions menu to the publish profile menu. Existing metadata has been migrated. For iOS, `What's New` and the version stay on each version, and the Update Metadata step merges them with the profile metadata. <PublishBadge/> <CloudBadge/>
+- Publish metadata is now stored at the publish profile level instead of the binary level, for both iOS and Android. [Metadata Information](/publish-to-stores-module/publish-information/meta-data-information) has moved from the binary actions menu to the publish profile menu. Existing metadata has been migrated. For iOS, `What's New` and the version stay on each version, and the Update Metadata step merges them with the profile metadata. <PublishBadge/> <CloudBadge/>
 - API users: The binary-level (app version) metadata endpoints are deprecated. They keep working, but they now read and update the metadata of the publish profile, and the app version ID in the request is ignored. All binaries of a profile return the same metadata, and an update made for one binary applies to the whole profile. Switch your integrations to the new profile-level metadata endpoints, because the binary-level endpoints will be removed in a later release. <APICLIBadge/>
 - The organization `Export users` CSV now includes custom roles, and the order of its columns has changed. Update any script that reads this file by column position. <AccountBadge/> <CloudBadge/>
 
