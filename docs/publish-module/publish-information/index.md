@@ -49,7 +49,7 @@ The **Auto Re-sign** feature in Appcircle’s Publish to Stores module allows us
 
 ## [Marking Release Candidates](/publish-to-stores-module/publish-information/marking-release-candidates)
 
-This action is used to change the status of a build that has been previously marked as a Release Candidate (RC). This might be necessary if the build is found to have issues that require it to be retracted from the release candidate status, indicating it's not yet ready for production release.
+Mark a version as a Release Candidate (RC) to make it available for the publish flow. Before the version is marked, [pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#pre-submission-checks) validate it against App Store Connect or Google Play Console rules, so you can fix issues that the store would reject before you run the flow.
 
 ## [Binary Information](/publish-to-stores-module/publish-information/binary-information)
 
