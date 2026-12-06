@@ -203,13 +203,13 @@ To get more information, please refer to our [**API & CLI**](/appcircle-api-and-
 
 ### Updating Metadata
 
-- Within the Publish to Stores module, you can directly manage your app’s metadata. This includes editing the screenshots, video, app name, and descriptions. Please visit the [**Metadata Details**](/publish-to-stores-module/publish-information/meta-data-information#android-metadata-information) documentation for more information.
+- Within the Publish to Stores module, you can directly manage your app’s metadata. This includes editing the screenshots, video, app name, and descriptions. Open the **...** menu next to the profile name and select **Metadata information**. Metadata belongs to the publish profile, so every binary of the profile uses the same metadata. Please visit the [**Metadata Information**](/publish-to-stores-module/publish-information/meta-data-information#android-metadata-information) documentation for more information.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE6003-actionMetadata_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10057-android-profile-menu.png' alt='Metadata information option in the Android publish profile menu' />
 
 - Regularly review and update your app's metadata to ensure it is current and relevant, as outdated information can negatively impact your app's visibility and user experience.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE6003-actionMetadataDetails_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10057-android-panel.png' alt='Android metadata information panel of a publish profile' />
 
 ### Starting the Flow
 
@@ -292,7 +292,7 @@ Keep in mind that, once a rollout has started, the percentage can only be increa
 
 #### How do I update my app's metadata?
 
-To update your app's metadata, navigate to the Publish to Stores module, select the relevant profile, open the **...** menu on the binary's version row, and select **Metadata details**. You can now update the metadata fields, such as the app name, description, and screenshots. After saving your changes, submit the updated metadata for review if required.
+To update your app's metadata, navigate to the Publish to Stores module, select the relevant profile, open the **...** menu next to the profile name, and select **Metadata information**. You can now update the metadata fields, such as the app name, description, and screenshots. After saving your changes, submit the updated metadata for review if required.
 
 :::caution
 
@@ -301,8 +301,8 @@ For more details, refer to the [**Update Metadata on Google Play Console**](/pub
 
 :::
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE6003-actionMetadata_v2.png' />
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE6003-actionMetadataDetails_v2.png' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10057-android-profile-menu.png' alt='Metadata information option in the Android publish profile menu' />
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10057-android-panel.png' alt='Android metadata information panel of a publish profile' />
 
 #### Is it possible to automate notifications for team members during the release process?
 

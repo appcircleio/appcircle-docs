@@ -55,9 +55,9 @@ This action is used to change the status of a build that has been previously mar
 
 Selecting this menu item displays detailed information about the application binary. This includes metadata such as the build version, creation date, binary size, and any relevant identifiers. It's particularly useful for developers and release managers who need to verify binary specifics before distribution.
 
-## [Metadata Details](/publish-to-stores-module/publish-information/meta-data-information)
+## [Metadata Information](/publish-to-stores-module/publish-information/meta-data-information)
 
-The Meta Data Information option provides a comprehensive overview of the version's metadata. This includes details such as the application name, version, build number, and other relevant information. Users can review and edit metadata to ensure accurate and consistent versioning across the application.
+The Metadata Information option in the publish profile menu lets you manage the store metadata of your app, such as screenshots, descriptions, keywords, and release notes. App Store and Google Play metadata is stored on the publish profile, so every binary of the profile uses the same metadata.
 
 ## [App Release Information](/publish-to-stores-module/publish-information/app-release-information)
 
