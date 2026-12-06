@@ -69,7 +69,22 @@ Every failed check and warning shows a **How to fix** section that explains what
 
 ### Marking a Version With Failed Checks
 
-The checks do not stop you from marking a version as RC. If a check fails, you can still select **Mark as RC** in the panel, for example when you plan to replace the binary later.
+The checks do not stop you from marking a version as RC. If a check fails, you can still mark the version, for example when you plan to replace the binary later.
+
+When at least one check fails and you select **Mark as RC** in the panel, Appcircle asks you to confirm and lists the failed checks:
+
+- If the publish profile has no release candidate yet, the **Pre-submission Checks Failed** window opens.
+- If another version is already the release candidate, the **Change release candidate?** window opens. It also shows which version will replace the current release candidate and warns that any ongoing publish process will be stopped.
+
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10084-ios-rc-change-dialog.png' alt="Change release candidate window that lists the failed checks" />
+
+In the window, select one of the following:
+
+- **Mark as RC** to mark the version as RC with the failed checks.
+- **View details** to go back to the check results.
+- **Cancel** to close the window without marking the version.
+
+Checks that return only a warning do not open this window.
 
 A release candidate with a failed check or a warning shows a **Checks failed** or **Checks warning** label next to the **Release Candidate** label in the version list.
 
@@ -82,7 +97,7 @@ Select the label to open the latest check results. Select **Re-run checks** to r
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE-10084-ios-rerun.png' alt="Re-run checks button in the Pre-submission Checks panel" />
 
 :::info
-If the store does not respond, the store checks cannot be completed and the panel shows a message instead. On iOS, the message is "Apple checks could not be performed". On Android, it asks you to check the Google Play service account connection. A store that does not respond never blocks the publish.
+If the store does not respond, the store checks cannot be completed and the panel shows a message instead. On iOS, the message is "Apple checks could not be performed". On Android, it asks you to check the Google Play service account connection. A store that does not respond does not stop you from marking the version as RC.
 :::
 
 ## iOS Checks
@@ -115,12 +130,6 @@ iOS publish profiles are checked against App Store Connect rules. The binary che
 If the version is already waiting for review or in review, the version train check fails when the publish flow contains a submit for review step, and returns a warning when the flow only sends the binary to TestFlight.
 
 When the publish profile increases the version or the build number automatically during the publish, the version train and build number checks use the values that the publish will set, not the values in the binary.
-
-### Checks When the Publish Flow Starts
-
-On iOS, Appcircle runs the checks again when the publish flow starts, before the flow is added to the queue. If a check fails, the flow does not start and does not use a publish seat.
-
-This also applies to flows that start automatically, such as flows started with **Auto Publish**, and to flows started through the Appcircle API or CLI. An automatically started flow that fails the checks gets the **Validation Failed** status, and Appcircle sends a publish failure notification.
 
 ## Android Checks
 

@@ -54,10 +54,8 @@ Here is the full list of actions that can be monitored:
 - Review Submission Cancelled
 - Marked as RC (Checks Failed)
 - Marked as RC (Checks Warning)
-- Publish Blocked by Validation
-- Publish Started With Warnings
 
-The last four actions come from the [pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#pre-submission-checks). **Marked as RC (Checks Failed)** and **Marked as RC (Checks Warning)** record a version that was marked as a release candidate although some checks failed or returned a warning. The description shows how many checks failed. **Publish Blocked by Validation** records a publish flow that did not start because a check failed, and **Publish Started With Warnings** records a publish flow that started although some checks returned a warning.
+The last two actions come from the [pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#pre-submission-checks). **Marked as RC (Checks Failed)** and **Marked as RC (Checks Warning)** record a version that was marked as a release candidate although some checks failed or returned a warning. The description shows how many checks failed.
 
 :::caution
 
