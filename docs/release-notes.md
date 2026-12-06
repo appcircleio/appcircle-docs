@@ -20,9 +20,9 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 ### 🆕 New Features
 
-- iOS publish profiles now [validate the release candidate](/publish-to-stores-module/publish-information/marking-release-candidates#ios-checks) against App Store Connect rules (credentials, app record, version train and build number) before the publish starts. A publish that fails validation does not start and gets the `Validation Failed` status. <PublishBadge/> <CloudBadge/>
-- Android publish profiles now [validate](/publish-to-stores-module/publish-information/marking-release-candidates#android-checks) the binary against Google Play rules (version code, upgrade compatibility and signing certificate fingerprint) when it is marked as release candidate. <PublishBadge/> <CloudBadge/>
-- A phased release of an iOS app can now be paused and resumed from the Publish module. <PublishBadge/> <CloudBadge/>
+- Marking an iOS binary as release candidate now runs [pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#ios-checks) against App Store Connect rules (credentials, app record, version train and build number). The results are informational: a failed check does not prevent marking the release candidate or starting a publish, and Appcircle asks for confirmation before it marks a binary with failed checks. <PublishBadge/> <CloudBadge/>
+- Marking an Android binary as release candidate now runs [pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#android-checks) against Google Play rules (version code, upgrade compatibility and signing certificate fingerprint). The results are informational: a failed check does not prevent marking the release candidate or starting a publish, and Appcircle asks for confirmation before it marks a binary with failed checks. <PublishBadge/> <CloudBadge/>
+- A phased release of an iOS app can now be followed on its 7-day timeline, and paused, resumed or released to all users from the Publish module. <PublishBadge/> <CloudBadge/>
 - `Troubleshoot with AI` is now available on publish and re-sign failures. Failed rows in the build and publish lists also have an AI analysis action. <BuildBadge/> <PublishBadge/> <CloudBadge/>
 - Linked certificates and provisioning profiles can now be shared with sub-organizations. <SigningIdentitiesBadge/> <CloudBadge/>
 - The certificate can now be selected when a provisioning profile is renewed. <SigningIdentitiesBadge/> <CloudBadge/>
@@ -41,6 +41,7 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 - The Jenkins and Fastlane plugins now support sub-organizations with a root organization's personal access key. <APICLIBadge/> <CloudBadge/>
 - The update password page now shows the password requirements and checks them as you type. <AccountBadge/> <CloudBadge/>
 - SSO users who are not authorized now see an `Access denied` message instead of `Something went wrong`. <AccountBadge/> <CloudBadge/>
+- The organization members CSV export (Team Management > Export users) now includes custom roles. See [Breaking Changes](#warning-breaking-changes) for the new column layout. <AccountBadge/> <CloudBadge/>
 - The notifications button now shows a dot for unread notifications instead of a count, and the active processes counter has been removed. <CloudBadge/>
 - Visual, text and alignment improvements in Testing Distribution and shared UI components. <DistributionBadge/> <CloudBadge/>
 - General improvements for authentication, the Testing Portal, the Enterprise App Store, Publish, Signing Identities, Build and notifications. <CloudBadge/>
@@ -63,9 +64,12 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 ### :warning: Breaking Changes
 
-- Publish metadata is now stored at the publish profile level instead of the binary level, for both iOS and Android. [Metadata Information](/publish-to-stores-module/publish-information/meta-data-information) has moved from the binary actions menu to the publish profile menu. Existing metadata has been migrated. For iOS, `What's New` and the version stay on each version, and the Update Metadata step merges them with the profile metadata. <PublishBadge/> <CloudBadge/>
+- Publish metadata is now stored at the publish profile level instead of the binary level, for both iOS and Android. [Metadata Information](/publish-to-stores-module/publish-information/meta-data-information) has moved from the binary actions menu to the publish profile menu, and existing metadata has been migrated. For iOS, `What's New` and the version are also set in the publish profile metadata. When the version is empty, the Update Metadata step uses the version of the binary. <PublishBadge/> <CloudBadge/>
 - API users: The binary-level (app version) metadata endpoints are deprecated. They keep working, but they now read and update the metadata of the publish profile, and the app version ID in the request is ignored. All binaries of a profile return the same metadata, and an update made for one binary applies to the whole profile. Switch your integrations to the new profile-level metadata endpoints, because the binary-level endpoints will be removed in a later release. <APICLIBadge/>
-- The organization `Export users` CSV now includes custom roles, and the order of its columns has changed. Update any script that reads this file by column position. <AccountBadge/> <CloudBadge/>
+- The organization members CSV export (Team Management > Export users) has new custom role columns. <AccountBadge/> <CloudBadge/>
+  - Root organization and its sub-organizations: `Email,Roles` → `Email,Roles,Custom Roles`
+  - Export taken from a sub-organization: `Email,Roles,Inherited Roles,Membership Type` → `Email,Roles,Custom Roles,Inherited Roles,Inherited Custom Roles,Membership Type`. `Inherited Roles` moves from column 3 to 4, and `Membership Type` moves from column 4 to 6. Scripts or imports that read this file by column position must be updated.
+  - `Custom Roles` lists the custom roles granted in that organization. `Inherited Custom Roles` lists the custom roles granted in the root organization. Only role names are exported, not scopes.
 
 ## 4.0.2 - 2026-11-28 <PatchBadge/>
 
