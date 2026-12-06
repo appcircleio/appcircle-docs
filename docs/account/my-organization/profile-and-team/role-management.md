@@ -258,7 +258,7 @@ The following table details the roles and restrictions for the [**Publish**](/pu
 | TestFlight Beta Info       | List/Update TestFlight Beta Information   | ✅     | ✅       | ⛔        | ⛔             | ⛔      |
 | Auto Re-sign Configuration | List/Update Auto Re-sign Configuration    | ✅     | ✅       | ⛔        | ⛔             | ⛔      |
 | Check Release Status       | Get Relese Status                         | ✅     | ✅       | ✅        | ✅             | ✅      |
-| Metadata Details           | Update Metadata Details                   | ✅     | ✅       | ✅        | ✅             | ⛔      |
+| Metadata Information       | Update Metadata Information               | ✅     | ✅       | ✅        | ✅             | ⛔      |
 | Submit for Beta Testing    | View Submit for Beta Testing              | ✅     | ✅       | ✅        | ✅             | ✅      |
 | Submit for Beta Testing    | Beta Submission                           | ✅     | ✅       | ⛔        | ⛔             | ⛔      |
 | App Release Information    | View App Release Information              | ✅     | ✅       | ✅        | ✅             | ✅      |
@@ -303,8 +303,8 @@ The following table details the roles and restrictions for the [**Publish**](/pu
 | Publish                         | View Publish Details                        | ✅     | ✅       | ✅        | ✅             | ✅      |
 | Google Play Console Information | List/Update Google Play Console Information | ✅     | ✅       | ⛔        | ⛔             | ⛔      |
 | Auto Re-sign Configuration      | List/Update Auto Re-sign Configuration      | ✅     | ✅       | ⛔        | ⛔             | ⛔      |
-| Metadata                        | Update Metadata Details                     | ✅     | ✅       | ✅        | ✅             | ⛔      |
-| Metadata                        | View Metadata Details                       | ✅     | ✅       | ✅        | ✅             | ✅      |
+| Metadata                        | Update Metadata Information                 | ✅     | ✅       | ✅        | ✅             | ⛔      |
+| Metadata                        | View Metadata Information                   | ✅     | ✅       | ✅        | ✅             | ✅      |
 | App Rollout Information         | View App Rollout Information                | ✅     | ✅       | ✅        | ✅             | ✅      |
 | App Rollout Information         | Update App Rollout Information              | ✅     | ✅       | ⛔        | ⛔             | ⛔      |
 | App Rollout Information         | Update Rollout Status                       | ✅     | ✅       | ⛔        | ⛔             | ⛔      |

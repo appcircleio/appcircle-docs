@@ -49,15 +49,15 @@ The **Auto Re-sign** feature in Appcircle’s Publish to Stores module allows us
 
 ## [Marking Release Candidates](/publish-to-stores-module/publish-information/marking-release-candidates)
 
-This action is used to change the status of a build that has been previously marked as a Release Candidate (RC). This might be necessary if the build is found to have issues that require it to be retracted from the release candidate status, indicating it's not yet ready for production release.
+Mark a version as a Release Candidate (RC) to make it available for the publish flow. Before the version is marked, [pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#pre-submission-checks) validate it against App Store Connect or Google Play Console rules, so you can fix issues that the store would reject before you run the flow.
 
 ## [Binary Information](/publish-to-stores-module/publish-information/binary-information)
 
 Selecting this menu item displays detailed information about the application binary. This includes metadata such as the build version, creation date, binary size, and any relevant identifiers. It's particularly useful for developers and release managers who need to verify binary specifics before distribution.
 
-## [Metadata Details](/publish-to-stores-module/publish-information/meta-data-information)
+## [Metadata Information](/publish-to-stores-module/publish-information/meta-data-information)
 
-The Meta Data Information option provides a comprehensive overview of the version's metadata. This includes details such as the application name, version, build number, and other relevant information. Users can review and edit metadata to ensure accurate and consistent versioning across the application.
+The Metadata Information option in the publish profile menu lets you manage the store metadata of your app, such as screenshots, descriptions, keywords, and release notes. App Store and Google Play metadata is stored on the publish profile, so every binary of the profile uses the same metadata.
 
 ## [App Release Information](/publish-to-stores-module/publish-information/app-release-information)
 

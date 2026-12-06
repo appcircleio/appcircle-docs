@@ -108,7 +108,7 @@ Please note that all of the data displayed in the metadata approval panel is **r
 
 :::warning Lock/Unlock Rules for Metadata Update 
 
-Please note that in order to make any updates within [**Metadata Details**](/publish-to-stores-module/publish-information/meta-data-information), certain rules must be met. While the Publish Flow is running, Metadata Details are locked and no changes are permitted. Please pay close attention to the business rules outlined below.
+Please note that in order to make any updates within [**Metadata Information**](/publish-to-stores-module/publish-information/meta-data-information), certain rules must be met. While the Publish Flow is running, the metadata information is locked and no changes are permitted. Please pay close attention to the business rules outlined below.
 
 **Metadata will be locked when:**
 - the **Metadata Approval via Email** step starts, is in progress, or is completed
