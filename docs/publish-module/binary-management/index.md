@@ -53,10 +53,6 @@ Afterwards, you can start submitting your application to the stores with the pub
 
 For this, click the play icon on the release candidate (RC) version row to start the flow manually, or open the **...** menu on the version row and select **Publish details** to follow the flow for the uploaded application version.
 
-:::info Flow Does Not Start
-On iOS, Appcircle runs the pre-submission checks again when the flow starts. If a check fails, the flow does not start and does not use a publish seat. A flow that was started automatically gets the **Validation Failed** status. Open the release candidate's check results, fix the failed checks, and upload a new binary. For details, see [Pre-submission Checks](/publish-to-stores-module/publish-information/marking-release-candidates#checks-when-the-publish-flow-starts).
-:::
-
 ## Store Status
 
 Appcircle now allows you to track the App Store status of your applications directly within the Publish to Stores module. This powerful feature is tailored for **Enterprise License** holders, ensuring continuous monitoring of your application's deployment status.
