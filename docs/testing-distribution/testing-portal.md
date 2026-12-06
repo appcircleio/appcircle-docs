@@ -1,6 +1,6 @@
 ---
 title: Testing Portal
-description: Learn how to use the Testing Portal for downloading binaries. Streamline your app testing process with Appcircle.
+description: Learn how testers sign in to the Testing Portal, find the app versions shared with them, and install them on iOS and Android devices.
 tags: [appcircle, testing, portal, distribution]
 sidebar_position: 4
 ---
@@ -9,25 +9,27 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Testing Portal
 
-Appcircle has a separate distribution screen designed to make it easy for test group developers and testers download the distributed applications easily.
+The Testing Portal is a separate distribution page where testers find the app versions that you share with them and install them on their devices.
 
-For iOS and Android, the testers can login from the link shared and then view all the versions shared with them. Downloading iOS and Android binaries are done through the specific flows of each OS.
+Testers open the portal from the link they receive and see all the versions shared with them. On a phone or tablet, the portal detects the device and lists only the versions for its operating system: iOS versions on an iPhone or iPad, and Android versions on an Android device. iOS and Android apps are installed through the install flow of each operating system.
 
 ## Login
 
-When a build is shared with testers, each tester will receive an email with a link to download the binary file and other details like version number and release notes.
+When a build is shared with testers, each tester receives an email with a link to the Testing Portal and details such as the version number and release notes. When a tester selects the link, the Testing Portal opens.
 
-When the link is clicked, users will then be redirected to the testing portal.;
+The [authentication method](/testing-distribution/create-or-select-a-distribution-profile#authentication) of the testing distribution profile decides how testers sign in. The portal opens directly, or it asks testers to sign in with:
+
+- A username and password that you give them (Static).
+- Their company account (SSO).
+- Their directory account (LDAP).
 
 :::info
 
-The accounts used in the testing portal are completely independent from Appcircle accounts and only used for downloading shared apps.
+The accounts used in the Testing Portal are completely independent from Appcircle accounts and are used only to download shared apps.
 
 :::
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4071-portalentry.png" />
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal1.png" alt="Mobile Login"/>
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-signin.png" alt="Testing Portal sign-in page with username and password fields" />
 
 :::info
 
@@ -37,103 +39,97 @@ Please note that the log out option is available only if an active authenticatio
 
 :::warning
 
-Please note that to login to the Testing Portal, you must enable cookies in your browser. Cookies help maintain your session and ensure secure access.
+Please note that to log in to the Testing Portal, you must enable cookies in your browser. Cookies help maintain your session and ensure secure access.
 
 Refer to your browser's settings to enable cookies:
 
-**Chrome**: Settings > Privacy and security > Cookies.
-**Safari**: Preferences > Privacy.
+- **Chrome**: Settings > Privacy and security.
+- **Safari on iPhone or iPad**: Settings > Apps > Safari, then turn off **Block All Cookies**.
 
 :::
 
 ## Listing and Downloading Binary
 
-Once logged in, users can now see the list of distributions separated by distribution profile and release version. Files can be downloaded with one click.
+Once logged in, testers see the list of app versions shared with them. Each row shows the version number, the build number in parentheses, and the date the version was shared. A version opened from a [distribution link](/testing-distribution/create-or-select-a-distribution-profile#distribution-link) is marked **Shared via link**.
+
+Select a row to see the details of that version:
+
+- **File size**: The download size of the app.
+- **Bundle ID** or **Package name**: The identifier of the iOS or Android app.
+- **Certificate type**: How the app is signed. For more information on certificate types, please visit the [Signing Identities](/signing-identities) section.
+- **Release notes**: What changed in this version. Select **Read more** to see the full notes.
+- **Tags**: Labels such as the branch that the version was built from.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-versions.png" alt="Testing Portal version list with the details of a selected version" />
+
+### Installing an App Version
+
+To install a version, testers select **Install** next to it.
+
+- **iOS**: Testers confirm the install prompt that iOS shows. The app icon on the Home Screen shows the install progress.
+- **Android**: When the download finishes, testers tap the notification and select **Install**.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-install-ios.png" alt="Installing an iOS version from the Testing Portal" />
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-install-android.png" alt="Installing an Android version from the Testing Portal" />
 
 :::caution
 
-For running iOS apps signed with an enterprise certificate, you may need to trust the certificate provider after installing the app.
+For installing Android apps, testers may need to grant the web browser the "install apps from unknown sources" permission so that the apps downloaded from the portal can be installed.
 
-For installing Android apps, you may need to grant the web browser "install apps from unknown sources" permission so that the apps downloaded from the portal can be installed.
+iOS versions signed with an Ad Hoc or Development provisioning profile install only on registered devices. To collect the device information of your testers, see [Invited Users](/signing-identities/apple-devices#invited-users).
 
 :::
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal2.png" />
+If your app version has an enterprise-type certificate, the Testing Portal shows an **Installation guide** before the download starts. iOS does not open an enterprise app until the tester trusts its developer, so the guide lists the steps to follow after the install. Testers select **Proceed** to start the download.
 
-The Testing Portal will also display the size and the certificate type of each app version. For more information on certificate types, please visit the [Signing Identities](/signing-identities) section.
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-enterprise.png" alt="Installation guide for an enterprise iOS version" />
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal3.png" alt="Testing Portal Binary Size" />
+When the sharing period of a version ends, the version is marked **Expired** and testers can no longer install it. A version marked **Expires soon** can still be installed for a short time.
 
-:::info
-If your app version has an enterprise-type certificate, the Testing Portal will display a guidance message on how to proceed with the installation on your device.
-:::
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4071-enterprise.png" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-expired.png" alt="An expired version in the Testing Portal" />
 
 :::tip
 
 The Testing Portal supports English, German, French, and Turkish.
 
-For desktop usage, it will detect and apply your browser's language if it is supported.
+By default, the portal uses the language of the device or the browser if it is supported. If the detected language is not supported, the default language is English.
 
-For mobile devices, it will detect the device language.
-
-If the detected language is not supported, the default language will be English.
+Testers can change the language from the [account sheet](#profile-information).
 
 :::
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4071-language.png" />
-
 ## Search Binary
 
-The search bar can be used to filter the available app version list by *app names**, **app versions**, **release notes**, and **build numbers**. 
+The search bar can be used to filter the app version list by **app versions** and **release notes**.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal4.png" alt="Mobile Search" />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-find.png" alt="Search, sort, and branch filter in the Testing Portal" />
 
 ### Search By Branch
 
-The Testing Portal will provide a dropdown menu containing the source branches of the listed binaries, allowing users to quickly search for the required branch for a clearer display.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal5.png" alt="Filter by Branch" />
+The Testing Portal provides a dropdown menu, **All Branches**, that contains the source branches of the listed binaries. Testers can select a branch to list only the versions built from it.
 
 :::tip
 If the branch filter is not visible, it may be because the binary was uploaded manually to the Testing Distribution module instead of being sent via the Build module.
 :::
 
-### Filter by OS
-
-The Testing Portal includes an OS Filter that enables users to switch between different OS-specific binaries easily. This feature helps users manage and navigate their iOS and Android releases efficiently. These tabs will be available when the Testing Portal is accessed through a desktop or a laptop device.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal6.png" />
-
-#### Filter Options
-
-The filter consists of three tabs:
-- **All**: Displays both iOS and Android binaries together.
-- **iOS**: Shows only iOS binaries.
-- **Android**: Displays only Android binaries.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal7.png" />
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal8.png" />
-
 ### Sort Binaries by Version & Date
 
-The listed binaries on the Testing Portal can be sorted by version or the date they were shared, based on user preferences. This can be toggled using the Date and Version buttons located above the binary list.
-
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal9.png" alt="Sort by Date or Version" />
+The listed binaries on the Testing Portal can be sorted by version or by the date they were shared. This can be toggled using the **Version** and **Date** buttons above the binary list.
 
 ## Navigating Between Shared App Profiles
 
-Users can view other distributed app versions from different testing distribution profiles by selecting the menu icon in the top left corner.
+Users can view the app versions shared from other testing distribution profiles by selecting the menu icon in the top left corner.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE6154-portal10.png" />
+The **Shared profiles** panel lists the other testing distribution profiles that have a shared app version associated with the user's email address. A check mark shows the profile that the user is viewing. Selecting a profile switches to it.
 
-The Shared App Profiles section allows testers to view other testing distribution profiles that have a shared app version associated with their email address.
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-profiles.png" alt="Shared profiles panel in the Testing Portal" />
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4163-portal.png" />
+:::info
 
-The list will display the other testing distribution profiles along with their authentication methods.
+The menu icon and the account icon appear only after the user signs in. If a profile opens the portal directly, without an authentication method, these menus are not shown.
+
+:::
 
 :::caution
 **Re-authentication Rules:**
@@ -155,18 +151,26 @@ For more information about using distribution links, please visit the [using dis
 
 ## Profile Information
 
-#### Profile Card
+When the user icon in the top right corner is selected, the **Account** sheet opens. It shows the following information and settings:
 
-When the user icon is selected, the distribution profile information will be displayed. This information can be updated from the **Testing Portal** tab within the [profile settings](/testing-distribution/create-or-select-a-distribution-profile#config).
+- **Login method**: The authentication method of the testing distribution profile. For example, a profile with the static authentication method shows **Static**.
+- **Publisher** and **Contact**: The publisher name and the contact email of the profile. If the publisher name is empty, the organization name is shown. The contact email is shown only if it is set.
+- **Language**: The portal language. **Default** follows the device or browser language.
+- **Theme**: The light or dark look of the portal. **System** follows the device appearance.
+- **Terms**, **Privacy policy**, and **Help**: Links for the testers.
+- **Log out**: Signs the user out of the portal.
 
-<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-4071-info2.png' />
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-account.png" alt="Account sheet in the Testing Portal" />
 
-The Login Method for the Testing Distribution Profile will also be displayed.
-
-In the example image, the profile has a static authentication method, so it is displayed as Static Login.
-
-You can find out more about the login methods in the [using authentication for distribution](/testing-distribution/create-or-select-a-distribution-profile#authentication) section.
+The publisher name, the contact email, and the Terms and Privacy URLs can be updated from the **Testing Portal** tab within the [profile settings](/testing-distribution/create-or-select-a-distribution-profile#config). You can find out more about the login methods in the [using authentication for distribution](/testing-distribution/create-or-select-a-distribution-profile#authentication) section.
 
 :::info
 Please note that the Privacy and Terms URLs are optional. If they have not been configured within the **Testing Portal** tab of your profile settings, they will not be visible in the Testing Portal.
 :::
+
+## Testing Portal Guide for Testers
+
+The Testing Portal Guide for Testers explains step by step how testers open the portal, sign in, install a version, register an iOS device, and solve common problems. It is a standalone page for testers, and you can send its link to your testers.
+
+- [Testing Portal Guide for iOS Testers](/static/testing-portal-guide?platform=ios)
+- [Testing Portal Guide for Android Testers](/static/testing-portal-guide?platform=android)
