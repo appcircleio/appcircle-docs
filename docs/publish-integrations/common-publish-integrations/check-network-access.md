@@ -46,7 +46,7 @@ There are no prerequisites required before using the **Check Network Access** st
 
 :::tip
 
-Place the **Check Network Access** step before the store steps in the publish flow, such as [Send to TestFlight](/publish-integrations/ios-publish-integrations/sent-to-testflight), [Add for Review on App Store](/publish-integrations/ios-publish-integrations/add-for-review-on-app-store), [Send to Google Play Console](/publish-integrations/android-publish-integrations/publish-to-google-play) and [Send to Huawei App Gallery](/publish-integrations/android-publish-integrations/publish-to-huawei-appgallery). A blocked endpoint is then reported before the store step fails.
+Place the **Check Network Access** step before the store steps in the publish flow, such as [Send to TestFlight](/publish-integrations/ios-publish-integrations/sent-to-testflight), [Add for Review on App Store](/publish-integrations/ios-publish-integrations/add-for-review-on-app-store), [Send to Google Play Console](/publish-integrations/android-publish-integrations/publish-to-google-play) and [Send to Huawei AppGallery](/publish-integrations/android-publish-integrations/publish-to-huawei-appgallery). A blocked endpoint is then reported before the store step fails.
 
 :::
 
