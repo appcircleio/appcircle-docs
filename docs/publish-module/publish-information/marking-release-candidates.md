@@ -67,8 +67,6 @@ Each check returns one of the following results:
 
 Every failed check and warning shows a **How to fix** section that explains what to change. Most fixes require a new build, so fix the issue in your project, build the app again, and upload the new binary to the publish profile.
 
-Binaries uploaded before pre-submission checks were available may not include all the information some checks need, so those checks may not run and do not appear in the results.
-
 ### Marking a Version With Failed Checks
 
 The checks do not stop you from marking a version as RC. If a check fails, you can still mark the version, for example when you plan to replace the binary later.

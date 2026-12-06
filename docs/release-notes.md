@@ -38,7 +38,6 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 - The re-sign report summary now shows the total duration. <ReportsBadge/> <CloudBadge/>
 - The default Google Play step in new publish profiles is now named `Send to Google Play Console`. <PublishIntegrationsBadge/> <CloudBadge/>
 - The Update Metadata (Google Play) step now fails with a clear message when the publish profile has no metadata. <PublishIntegrationsBadge/> <CloudBadge/>
-- The Jenkins and Fastlane plugins now support sub-organizations with a root organization's personal access key. <APICLIBadge/> <CloudBadge/>
 - The update password page now shows the password requirements and checks them as you type. <AccountBadge/> <CloudBadge/>
 - SSO users who are not authorized now see an `Access denied` message instead of `Something went wrong`. <AccountBadge/> <CloudBadge/>
 - The organization members CSV export (Team Management > Export users) now includes custom roles. See [Breaking Changes](#warning-breaking-changes) for the new column layout. <AccountBadge/> <CloudBadge/>
@@ -58,7 +57,6 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 - General bug fixes for App Store Connect and Google Play operations in Publish, including TestFlight pre-release paging and metadata import. <PublishBadge/> <CloudBadge/>
 - An issue has been fixed where iOS binaries showed a wrong profile type, icon or target name. <DistributionBadge/> <CloudBadge/>
 - An issue has been fixed where the CodePush `release-react` command waited until the build time limit although the release was successful. <BuildIntegrationsBadge/> <CloudBadge/>
-- An issue has been fixed where the marketplace plugins reported a successful upload before the upload was complete. <APICLIBadge/> <CloudBadge/>
 - An invalid or never-firing cron expression on a scheduled trigger now returns a clear error message. <BuildBadge/> <CloudBadge/>
 - General bug fixes across modules. <CloudBadge/>
 
@@ -66,6 +64,7 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 - Publish metadata is now stored at the publish profile level instead of the binary level, for both iOS and Android. [Metadata Information](/publish-to-stores-module/publish-information/meta-data-information) has moved from the binary actions menu to the publish profile menu, and existing metadata has been migrated. For iOS, `What's New` and the version are also set in the publish profile metadata. When the version is empty, the Update Metadata step uses the version of the binary. <PublishBadge/> <CloudBadge/>
 - API users: The binary-level (app version) metadata endpoints are deprecated. They keep working, but they now read and update the metadata of the publish profile, and the app version ID in the request is ignored. All binaries of a profile return the same metadata, and an update made for one binary applies to the whole profile. Switch your integrations to the new profile-level metadata endpoints, because the binary-level endpoints will be removed in a later release. <APICLIBadge/>
+- The `Download IPA` link of the Testing Portal is no longer available on mobile devices. It is shown only in the desktop view, and only when `Allow IPA download` is turned on in the [Testing Portal settings](/testing-distribution/testing-portal) of the distribution profile. The setting is off by default, so turn it on in the distribution profile to give testers the IPA file. <DistributionBadge/> <CloudBadge/>
 - The organization members CSV export (Team Management > Export users) has new custom role columns. <AccountBadge/> <CloudBadge/>
   - Root organization and its sub-organizations: `Email,Roles` → `Email,Roles,Custom Roles`
   - Export taken from a sub-organization: `Email,Roles,Inherited Roles,Membership Type` → `Email,Roles,Custom Roles,Inherited Roles,Inherited Custom Roles,Membership Type`. `Inherited Roles` moves from column 3 to 4, and `Membership Type` moves from column 4 to 6. Scripts or imports that read this file by column position must be updated.
