@@ -231,7 +231,9 @@ Defines the threshold of failed login attempts after which captcha is displayed 
 
 The default setting is 3. However, it can be set to 0 to always enable captcha, requiring users to solve it on every login attempt.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4867-portal1.png" alt="Captcha Display for Enterprise Portal" />
+When the captcha is displayed, the Enterprise Portal login page shows a security image below the password field. Users type the text in the image into the **Security code** field before they log in. The code is case sensitive, and users can select the refresh button next to the image to get a new code.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4867-portal1_v2.png" alt="Enterprise Portal login page with the captcha security code on a mobile device" />
 
 #### Restrict Failed Attempts
 
@@ -239,7 +241,9 @@ Limits the number of login attempts a user can make after which the system block
 
 The maximum number of failed attempts is determined by the value set in this configuration. This value must be greater than 1.
 
-<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4867-portal2.png" alt="Captcha Maximum Attempts Display for Enterprise Portal" />
+When the limit is reached, the Enterprise Portal login page shows the message "Too many failed security code attempts. Try again later." and further login attempts are blocked.
+
+<Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4867-portal2_v2.png" alt="Enterprise Portal login page with the failed attempts limit message on a mobile device" />
 
 If a user gets restriction due to failed attempts, the recovery time is 1 hour.
 
