@@ -30,6 +30,7 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 - The [Enterprise Portal](/enterprise-app-store/enterprise-portal) has a new design: app list with Beta and Live channels, version details and install flow, portal header and branding, sign-in and two-factor pages, and error pages. The customization preview uses the new design. <EnterpriseStoreBadge/> <CloudBadge/>
 - Organizations now get a notification before their SAML SSO signing certificate expires. <AccountBadge/> <CloudBadge/>
 - The new [Check Network Access](/publish-integrations/common-publish-integrations/check-network-access) publish step checks that the required endpoints can be reached before the publish continues. <PublishIntegrationsBadge/> <CloudBadge/>
+- A new GitLab plugin uploads apps to Testing Distribution, the Enterprise App Store and Publish to Stores. <APICLIBadge/> <CloudBadge/>
 
 ### :muscle: Improvements
 
@@ -40,6 +41,7 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 - The Update Metadata (Google Play) step now fails with a clear message when the publish profile has no metadata. <PublishIntegrationsBadge/> <CloudBadge/>
 - The update password page now shows the password requirements and checks them as you type. <AccountBadge/> <CloudBadge/>
 - SSO users who are not authorized now see an `Access denied` message instead of `Something went wrong`. <AccountBadge/> <CloudBadge/>
+- The Jenkins and Fastlane plugins now support sub-organizations with a root organization's personal access key. <APICLIBadge/> <CloudBadge/>
 - The organization members CSV export (Team Management > Export users) now includes custom roles. See [Breaking Changes](#warning-breaking-changes) for the new column layout. <AccountBadge/> <CloudBadge/>
 - The notifications button now shows a dot for unread notifications instead of a count, and the active processes counter has been removed. <CloudBadge/>
 - Visual, text and alignment improvements in Testing Distribution and shared UI components. <DistributionBadge/> <CloudBadge/>
@@ -57,6 +59,7 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 - General bug fixes for App Store Connect and Google Play operations in Publish, including TestFlight pre-release paging and metadata import. <PublishBadge/> <CloudBadge/>
 - An issue has been fixed where iOS binaries showed a wrong profile type, icon or target name. <DistributionBadge/> <CloudBadge/>
 - An issue has been fixed where the CodePush `release-react` command waited until the build time limit although the release was successful. <BuildIntegrationsBadge/> <CloudBadge/>
+- An issue has been fixed where the marketplace plugins reported a successful upload before the upload was complete. <APICLIBadge/> <CloudBadge/>
 - An invalid or never-firing cron expression on a scheduled trigger now returns a clear error message. <BuildBadge/> <CloudBadge/>
 - General bug fixes across modules. <CloudBadge/>
 
