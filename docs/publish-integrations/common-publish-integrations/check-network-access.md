@@ -5,6 +5,7 @@ tags: [network, proxy, firewall, publish, ios, android, app store, google play, 
 sidebar_position: 5
 ---
 
+import Screenshot from '@site/src/components/Screenshot';
 import RunnerUsage from '@site/docs/\_publish-steps-runner-usage-caution.mdx';
 
 # Check Network Access
@@ -50,7 +51,7 @@ Place the **Check Network Access** step before the store steps in the publish fl
 
 :::
 
-{/* TODO: screenshot of the step in the publish flow */}
+<Screenshot url='https://cdn.appcircle.io/docs/assets/CSM-684-publishFlow.png' alt='Check Network Access step in the publish flow of an iOS publish profile' />
 
 :::caution
 
@@ -76,7 +77,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 
 #### iOS
 
-{/* TODO: screenshot of the iOS step inputs */}
+<Screenshot url='https://cdn.appcircle.io/docs/assets/CSM-684-iosInputs.png' alt='Input variables of the iOS Check Network Access step' />
 
 | Variable Name                                              | Description                                                                                                                              | Status   |
 | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------- |
@@ -88,7 +89,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 
 #### Android
 
-{/* TODO: screenshot of the Android step inputs */}
+<Screenshot url='https://cdn.appcircle.io/docs/assets/CSM-684-androidInputs.png' alt='Input variables of the Android Check Network Access step' />
 
 | Variable Name                                        | Description                                                                                                                                              | Status   |
 | ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
@@ -136,8 +137,6 @@ https://connect-api.cloud.huawei.com/          | REACHABLE     | HTTP 403 (may c
 Huawei upload host (*.obs.*.otc.t-systems.com) | NOT CHECKED   | dynamic, add it via AC_CHECK_NETWORK_EXTRA_URL_PARAMETERS
 @@[error] 1 of 3 endpoints are not reachable.
 ```
-
-{/* TODO: screenshot of the step output in the publish log */}
 
 ---
 
