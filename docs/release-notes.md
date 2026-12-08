@@ -161,6 +161,12 @@ Patch for [4.0.0](#4-0-0)
 - [Appium Server](/workflows/common-workflow-steps/appium-server) 1.0.3 and [Appcircle CodePush](/workflows/react-native-specific-workflow-steps/appcircle-codepush) 1.0.1 no longer require `sudo` on Linux runners. <BuildIntegrationsBadge/> <CloudBadge/>
 {/* - An issue has been fixed where looking up a user by email imported the user from LDAP automatically. <AccountBadge/> <SelfHostedBadge/> */}
 
+## 3.34.8 - 2026-12-08 <PatchBadge/>
+
+Patch for [3.34.0](#3-34-0)
+
+- <FixTag/> An issue has been fixed where live build logs were not shown after switching organizations from the organization menu. <BuildBadge/> <SelfHostedBadge/>
+
 ## 3.34.7 - 2026-11-20 <PatchBadge/>
 
 Patch for [3.34.0](#3-34-0)
