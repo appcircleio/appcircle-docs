@@ -225,11 +225,82 @@ You can access different actions for existing provisions from the **...** menu u
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE3953-renewOptionv2.png' alt='Apple profile actions menu' />
 
-- **Renew**: Renews provisioning that has expired or become out of date
+- **Renew**: Renews provisioning that has expired or become out of date. For details, see [Renew a Provisioning Profile](#renew-a-provisioning-profile).
 - **Share**: Shares the selected provisioning with sub-organizations
 - **Profile information**: Shows the provisioning details and the device UDIDs registered in the provision
 - **Download**: Downloads the selected provisioning
 - **Delete**: Deletes the selected provisioning from Appcircle
+
+### Renew a Provisioning Profile
+
+A provisioning profile has an expiry date. When it expires or its contents are out of date, renew it to create a new version of the profile on the Apple Developer portal. Appcircle replaces the profile in the list with the renewed version.
+
+**Prerequisite**: To renew a provisioning profile, you need an App Store Connect API key. Visit the link below for instructions.
+
+<ContentRef url="/account/my-organization/security/credentials/adding-an-app-store-connect-api-key">Adding an App Store Connect API Key</ContentRef>
+
+To renew a provisioning profile:
+
+1. In the Apple profiles list, select **...** under the **Actions** column of the profile, then select **Renew**.
+2. Select the App Store Connect API key to renew the profile with, then select **Next**.
+3. Select the certificate or certificates that the renewed profile will use, then select **Renew**.
+
+#### Select the App Store Connect API Key
+
+The first step lists the App Store Connect API keys of your organization. The key that created the provisioning profile is selected and marked with a **Current** badge, so you can continue with it. If the key you need is not in the list, add a new one from the same step.
+
+<Screenshot url='https://cdn.appcircle.io/docs/assets/FE-2879-renewApiKey.png' alt='Select an App Store Connect API key step of the Renew a provisioning profile sheet' />
+
+#### Select the Certificates
+
+The second step shows the details of the provisioning profile: its name, profile type, Bundle ID, expire date and current certificate. Appcircle then reads the profile and the certificates of the selected API key from App Store Connect, and lists the certificates you can renew the profile with.
+
+<Screenshot url='https://cdn.appcircle.io/docs/assets/FE-2879-renewCertificate.png' alt='Certificate selection step of the Renew a provisioning profile sheet' />
+
+The list only shows certificates that match all of the following:
+
+- The certificate type matches the profile type. A development profile lists development certificates. Ad Hoc, App Store and In House profiles list distribution certificates.
+- The certificate has not expired.
+- The certificate and its private key are uploaded to Appcircle. To add one, see [Apple Certificates](/signing-identities/apple-certificates).
+
+The selection rules depend on the profile type:
+
+- **Development** profiles can be renewed with one or more certificates.
+- **Ad Hoc**, **App Store** and **In House** profiles are renewed with exactly one certificate.
+- The certificates of the current profile are selected when the step opens and are marked with a **Current** badge.
+- Other profile types, such as macOS and tvOS profiles, show no certificate list. Appcircle renews them with their current certificates.
+
+<Screenshot url='https://cdn.appcircle.io/docs/assets/FE-2879-renewCertificateDevelopment.png' alt='Multiple certificate selection for a development provisioning profile' />
+
+If no certificate matches, the step shows **No matching certificates**. Upload a valid certificate with its private key to Appcircle, then renew the profile again.
+
+:::info Certificate Change
+
+When you select a certificate other than the current one, the step shows a note about the settings that use the profile:
+
+- [Auto re-sign](/testing-distribution/resigning-binaries#auto-re-sign) settings that use only this provisioning profile switch to the new certificate.
+- Sub-organizations that the profile is shared with also switch to the new certificate, unless they have their own copy of it.
+- Update any other settings that use the old certificate after the renewal.
+
+Build profiles need no change: the build reads the certificate from the renewed provisioning profile.
+
+:::
+
+:::caution Expiry Date of the Renewed Profile
+
+Apple limits the expiry date of a provisioning profile to the expiry date of its certificate. If you renew a profile with a certificate that expires soon, the renewed profile expires on the same date as that certificate.
+
+To extend the expiry date, first add a new certificate to Appcircle, then renew the provisioning profile with that certificate.
+
+:::
+
+:::info Permissions
+
+Listing certificates in the renew step requires the **List Apple Certificates and CSRs** scope, as in [registering a new provisioning profile](#register-a-new-provisioning-profile). Without this scope, the step shows a no-access message and the profile cannot be renewed. For details, see [Role Management](/account/my-organization/profile-and-team/role-management).
+
+:::
+
+If the renewal fails, the sheet shows the error message from the server and the **Renew** button becomes available again. If App Store Connect does not answer within 5 minutes, the renewal may still complete. Check the Apple profiles list before you try again.
 
 :::danger Renew
 
