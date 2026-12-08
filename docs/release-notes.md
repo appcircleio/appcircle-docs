@@ -165,7 +165,7 @@ Patch for [4.0.0](#4-0-0)
 
 Patch for [3.34.0](#3-34-0)
 
-- <FixTag/> An issue has been fixed where live build logs were not shown after switching to another organization. <BuildBadge/> <SelfHostedBadge/>
+- <FixTag/> An issue has been fixed where live build logs were not shown after switching organizations from the organization menu. <BuildBadge/> <SelfHostedBadge/>
 
 ## 3.34.7 - 2026-11-20 <PatchBadge/>
 
