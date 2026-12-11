@@ -8,7 +8,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Tuist Commands
 
-[**Tuist Commands**](https://docs.tuist.io/cli/auth) component is a component where you can run Tuist specific commands using the [**Tuist CLI**](https://docs.tuist.io/). 
+[**Tuist Commands**](https://tuist.dev/en/docs/cli) component is a component where you can run Tuist specific commands using the [**Tuist CLI**](https://tuist.dev/en/docs/cli).
 
 You can seamlessly integrate Tuist Commands into your workflow with Appcircle, making setup and utilization within your existing development processes easy.
 
@@ -27,7 +27,7 @@ Tuist must be installed in order to use the **Tuist Commands** component. Tuist 
 
 The same applies to the `tuist test` command. For example, if you run your tests with `tuist test` command, you will not need [**Xcodebuild for Unit and UI Testing**](/workflows/ios-specific-workflow-steps/xcodebuild-for-unit-and-ui-test) and [**Xcodebuild for Testing**](/workflows/ios-specific-workflow-steps/xcodebuild-for-testing) steps in the workflow.   
 
-For more information about Tuist CLI Commands, please visit the [**Tuist CLI**](https://docs.tuist.io/cli/auth) documentation.
+For more information about Tuist CLI Commands, please visit the [**Tuist CLI**](https://tuist.dev/en/docs/cli) documentation.
 
 :::
 
