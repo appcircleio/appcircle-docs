@@ -16,6 +16,13 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 # Latest Release Notes
 
+## 4.1.1 - 2026-12-08 <PatchBadge/>
+
+Patch for [4.1.0](#4-1-0)
+
+- <FixTag/> General bug fixes for the Enterprise App Store. <EnterpriseStoreBadge/> <CloudBadge/>
+- <FixTag/> General bug fixes for the Enterprise Portal and the Testing Portal on some iOS and iPadOS versions. <EnterpriseStoreBadge/> <DistributionBadge/> <CloudBadge/>
+
 ## 4.1.0 - 2026-12-06 Pre-publish Validation, Revamped Testing Portal and Enterprise App Store, Profile-level Publish Metadata, Bug Fixes and more
 
 ### 🆕 New Features
