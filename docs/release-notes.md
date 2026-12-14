@@ -45,6 +45,7 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 - The organization members CSV export (Team Management > Export users) now includes custom roles. See [Breaking Changes](#warning-breaking-changes) for the new column layout. <AccountBadge/> <CloudBadge/>
 - The notifications button now shows a dot for unread notifications instead of a count, and the active processes counter has been removed. <CloudBadge/>
 - Visual, text and alignment improvements in Testing Distribution and shared UI components. <DistributionBadge/> <CloudBadge/>
+- The [Appcircle Standard macOS Pool (arm64)](/infrastructure/ios-build-infrastructure) now has Xcode 27.3 RC installed on runners (replacing Xcode 27.3 beta 2), with the 27.3 SDKs for all Apple platforms. Continue using Xcode 27.2 (or Xcode 27.1 for iPhone Duo targets) for App Store release workflows until Xcode 27.3 is generally available. <InfrastructureBadge/> <CloudBadge/>
 - General improvements for authentication, the Testing Portal, the Enterprise App Store, Publish, Signing Identities, Build and notifications. <CloudBadge/>
 - General stability improvements across services. <CloudBadge/>
 
