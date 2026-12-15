@@ -45,3 +45,7 @@ Give Redis its own port on an HTTPS Appcircle server. This removes an internal p
 ### [Enterprise App Store and Testing Distribution in DMZ](/self-hosted-appcircle/install-server/linux-package/configure-server/advanced-configuration/store-dist-dmz)
 
 Securely distribute and test enterprise applications by placing your app store and testing environment in a DMZ (Demilitarized Zone). This configuration isolates testing from production, enhances security by acting as a buffer against external threats, and streamlines deployment processes.
+
+### [Enterprise App Store Download Link IP Binding](/self-hosted-appcircle/install-server/linux-package/configure-server/advanced-configuration/store-download-link-ip-binding)
+
+Bind each Enterprise App Store download link to the IP address that requested it. A leaked link then does not work from another network.
