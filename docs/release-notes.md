@@ -22,6 +22,7 @@ Patch for [4.1.0](#4-1-0)
 
 - <FixTag/> General bug fixes for the Enterprise App Store. <EnterpriseStoreBadge/> <CloudBadge/>
 - <FixTag/> General bug fixes for the Enterprise Portal and the Testing Portal on some iOS and iPadOS versions. <EnterpriseStoreBadge/> <DistributionBadge/> <CloudBadge/>
+- <ImprovementTag/> The [Appcircle Standard macOS Pool (arm64)](/infrastructure/ios-build-infrastructure) now has the stable release of Xcode 27.3 installed on runners (replacing Xcode 27.3 RC), with the 27.3 SDKs for all Apple platforms. You can now use Xcode 27.3 for App Store and TestFlight release workflows. We strongly recommend extensive testing of your workflows to ensure compatibility and stability with this release. <InfrastructureBadge/> <CloudBadge/>
 
 ## 4.1.0 - 2026-12-06 Pre-publish Validation, Revamped Testing Portal and Enterprise App Store, Profile-level Publish Metadata, Bug Fixes and more
 
