@@ -47,6 +47,7 @@ To upgrade your machine plan, please [contact our team](https://appcircle.io/con
 |------------------|-----------------|-------------|---------|------|
 | macOS           | M2 Pro         | `arm64`     | 10 vCPU | 15 GB |
 | macOS           | M2 Pro         | `arm64`     | 8 vCPU  | 7 GB  |
+| macOS           | M2 Pro         | `arm64`     | 8 vCPU  | 14 GB |
 | macOS           | M2 Max        | `arm64`     | 10 vCPU | 31 GB |
 | Linux           | AMD EPYC™ 7313 | `x86_64`    | 8 vCPU  | 15 GB |
 
