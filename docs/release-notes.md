@@ -16,6 +16,21 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 # Latest Release Notes
 
+## 4.1.2 - 2026-12-15 <PatchBadge/>
+
+Patch for [4.1.0](#4-1-0)
+
+- <ImprovementTag/> Testing Distribution emails now include the custom tags of the app version. <DistributionBadge/> <CloudBadge/>
+- <ImprovementTag/> Improvements for sharing certificates and provisioning profiles with sub-organizations. <SigningIdentitiesBadge/> <CloudBadge/>
+- <ImprovementTag/> In the Publish activity log, source and target binaries are now shown as `<App name> <version> (<build>)`. The Signing Identities activity log no longer has the `Profile Name` column. <ReportsBadge/> <PublishBadge/> <SigningIdentitiesBadge/> <CloudBadge/>
+- <ImprovementTag/> Visual and usability improvements for the Testing Portal and the Enterprise Portal. <DistributionBadge/> <EnterpriseStoreBadge/> <CloudBadge/>
+- <ImprovementTag/> General stability improvements across services. <CloudBadge/>
+- <FixTag/> An issue has been fixed where the Enterprise Portal showed Android apps on iPad. <EnterpriseStoreBadge/> <CloudBadge/>
+- <FixTag/> An issue has been fixed where the hide certificate details setting showed the old value when it was opened again, until the page was refreshed. <EnterpriseStoreBadge/> <CloudBadge/>
+- <FixTag/> An issue has been fixed where the Android publish metadata showed a broken screenshot as uploaded. <PublishBadge/> <CloudBadge/>
+- <FixTag/> An issue has been fixed where a certificate's share settings still showed a provisioning profile as shared after its share was removed from Apple Profiles. <SigningIdentitiesBadge/> <CloudBadge/>
+- <FixTag/> An issue has been fixed where a scheduled build whose repository connection failed appeared twice in the build history. <BuildBadge/> <ReportsBadge/> <CloudBadge/>
+
 ## 4.1.1 - 2026-12-08 <PatchBadge/>
 
 Patch for [4.1.0](#4-1-0)
