@@ -77,6 +77,12 @@ Please note that required approval email users take priority in this case, as al
 
 ## Approval or Rejection Process
 
+### Approver Requirements
+
+The approver of the **Metadata Approval via Email** step must meet the same requirements as the approver of the **Get Approval via Email** step: an Appcircle account, login with the email address that received the approval email, membership in the organization of the Publish profile, and at least the **Viewer** role in **Publish iOS** or **Publish Android**. For the full list, see the [Get Approval via Email approver requirements](/publish-integrations/common-publish-integrations/get-approval-via-email#approver-requirements).
+
+The only difference is the permission of a custom role. A custom role can approve and reject metadata if it has the **Get iOS store metadata** or **Get Android store metadata** permission.
+
 ### Approval
 
 To approve a metadata, follow the steps below:

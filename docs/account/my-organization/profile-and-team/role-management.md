@@ -273,6 +273,8 @@ The following table details the roles and restrictions for the [**Publish**](/pu
 | Download Binary            | Download Binary                           | ✅     | ✅       | ✅        | ⛔             | ✅      |
 | Cancel Submission          | Cancel Submission                         | ✅     | ✅       | ✅        | ⛔             | ⛔      |
 | Reject Binary              | Reject Binary                             | ✅     | ✅       | ✅        | ⛔             | ⛔      |
+| Email Approval             | Approve/Reject via Email Approval Link    | ✅     | ✅       | ✅        | ✅             | ✅      |
+| Metadata Approval          | Approve/Reject via Metadata Approval Link | ✅     | ✅       | ✅        | ✅             | ✅      |
 | Activity Logs              | List Activity Log Details                 | ✅     | ✅       | ✅        | ⛔             | ✅      |
 
 :::caution Resign Binary
@@ -317,6 +319,8 @@ The following table details the roles and restrictions for the [**Publish**](/pu
 | History                         | List History                                | ✅     | ✅       | ✅        | ✅             | ✅      |
 | Download Binary                 | Download Binary                             | ✅     | ✅       | ✅        | ⛔             | ✅      |
 | Reject Binary                   | Reject Binary                               | ✅     | ✅       | ✅        | ⛔             | ⛔      |
+| Email Approval                  | Approve/Reject via Email Approval Link      | ✅     | ✅       | ✅        | ✅             | ✅      |
+| Metadata Approval               | Approve/Reject via Metadata Approval Link   | ✅     | ✅       | ✅        | ✅             | ✅      |
 | Activity Logs                   | List Activity Log Details                   | ✅     | ✅       | ✅        | ⛔             | ✅      |
 
 
