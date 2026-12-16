@@ -75,9 +75,9 @@ This step runs your Android tests on Firebase Test Lab.
 
 This step runs given Gradle task.
 
-## [LambdaTest App Automate - Espresso](/workflows/android-specific-workflow-steps/lambdatest-app-automate-espresso)
+## [TestMu AI App Automation - Espresso](/workflows/android-specific-workflow-steps/lambdatest-app-automate-espresso)
 
-[LambdaTest App Automate - Espresso](https://www.lambdatest.com/support/docs/getting-started-with-espresso-testing/) is a cloud-based testing solution designed for Android applications using the [Espresso](https://developer.android.com/training/testing/espresso) testing framework. It enables developers to run automated tests for Android apps across a wide range of real devices hosted in the LambdaTest cloud infrastructure. This solution allows efficient, scalable, and reliable testing of Android applications to ensure app quality and compatibility.
+[TestMu AI App Automation - Espresso](https://www.testmuai.com/support/docs/getting-started-with-espresso-testing/) is a cloud-based testing solution designed for Android applications using the [Espresso](https://developer.android.com/training/testing/espresso) testing framework. It enables developers to run automated tests for Android apps across a wide range of real devices hosted in the TestMu AI (formerly LambdaTest) cloud infrastructure. This solution allows efficient, scalable, and reliable testing of Android applications to ensure app quality and compatibility.
 
 ## [Android Increment Build and Version Number](/workflows/android-specific-workflow-steps/increment-build-and-version-number)
 
