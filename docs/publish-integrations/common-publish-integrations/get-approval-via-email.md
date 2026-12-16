@@ -60,17 +60,17 @@ Users who decide to reject the binary, must provide an explanation. This explana
 
 ### Approver Requirements
 
-The approve and reject links in the approval email open a page inside Appcircle. The approver must meet all of the requirements below to give an answer:
+The approve and reject links in the approval email open a page in the Appcircle dashboard. Appcircle checks the identity of the person who opens the link, so only the intended approver can give an answer. The approver must meet all of the requirements below:
 
-- **An Appcircle account:** The approver must have an Appcircle account. An email address with no Appcircle account cannot approve or reject. Add the person to your organization before you add their email address to the step.
-- **Login:** The approver must log in to Appcircle. If the approver is not logged in, Appcircle opens the login screen first and then returns to the approval panel.
-- **The same email address:** The email address of the logged-in account must be the same as the email address that received the approval email (letter case is ignored). If another account is logged in, the panel shows the error `The email sent doesn't match with the logged in email`.
-- **Organization membership:** The approver must be a member of the organization (or sub-organization) that owns the Publish profile.
-- **Role:** The approver must have at least the **Viewer** role in the Publish module of the profile's platform (**Publish iOS** or **Publish Android**). The **Owner**, **Manager**, **Operator**, **Ext. Operator** and **Viewer** roles can all approve and reject. A custom role can approve and reject if it has the **Get iOS/Android publish app version** permission.
+- **An Appcircle account:** An email address with no Appcircle account cannot approve or reject. Add the person to your organization before you add their email address to the step.
+- **Login:** If the approver is not logged in, Appcircle opens the login screen first and then returns to the approval panel.
+- **The same email address:** The email address of the logged-in account must be the same as the email address that received the approval email. Letter case is ignored. If another account is logged in, the approval panel shows an error and does not accept an answer.
+- **Organization membership:** The approver must be a member of the organization that owns the Publish profile. If the Publish profile is in a sub-organization, a role inherited from the parent organization is also valid.
+- **Role:** The approver must have at least the **Viewer** role in the Publish module of the profile's platform (**Publish iOS** or **Publish Android**). The **Owner**, **Manager**, **Operator**, **Ext. Operator** and **Viewer** roles can all approve and reject. A custom role can approve and reject if it has the **Get iOS publish app version** or **Get Android publish app version** permission.
 
 :::info Approval Permission
 
-There is no separate approval permission. Approve and reject through the email link use the same permission as viewing the app version details. The [Reject Binary](/account/my-organization/profile-and-team/role-management#publish-to-stores-module-ios-permissions) permission in the Publish module is a different action and does not control the email approval.
+There is no separate approval permission. Approve and reject through the email link use the same permission as viewing the app version details. The **Reject Binary** permission in the [Publish module role permissions](/account/my-organization/profile-and-team/role-management#publish-to-stores-module-ios-permissions) is a different action and does not control the email approval.
 
 :::
 

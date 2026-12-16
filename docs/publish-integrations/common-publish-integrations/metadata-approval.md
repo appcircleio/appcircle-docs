@@ -79,19 +79,9 @@ Please note that required approval email users take priority in this case, as al
 
 ### Approver Requirements
 
-The approve and reject links in the approval email open a page inside Appcircle. The approver must meet all of the requirements below to give an answer:
+The approver of the **Metadata Approval via Email** step must meet the same requirements as the approver of the **Get Approval via Email** step: an Appcircle account, login with the email address that received the approval email, membership in the organization of the Publish profile, and at least the **Viewer** role in **Publish iOS** or **Publish Android**. For the full list, see the [Get Approval via Email approver requirements](/publish-integrations/common-publish-integrations/get-approval-via-email#approver-requirements).
 
-- **An Appcircle account:** The approver must have an Appcircle account. An email address with no Appcircle account cannot approve or reject. Add the person to your organization before you add their email address to the step.
-- **Login:** The approver must log in to Appcircle. If the approver is not logged in, Appcircle opens the login screen first and then returns to the Metadata Approval Panel.
-- **The same email address:** The email address of the logged-in account must be the same as the email address that received the approval email (letter case is ignored). If another account is logged in, the panel shows the error `You are not authorized to approve this publish request`.
-- **Organization membership:** The approver must be a member of the organization (or sub-organization) that owns the Publish profile.
-- **Role:** The approver must have at least the **Viewer** role in the Publish module of the profile's platform (**Publish iOS** or **Publish Android**). The **Owner**, **Manager**, **Operator**, **Ext. Operator** and **Viewer** roles can all approve and reject. A custom role can approve and reject if it has the **Get iOS/Android store metadata** permission.
-
-:::info Approval Permission
-
-There is no separate approval permission. Approve and reject through the email link use the same permission as viewing the store metadata. The [Reject Binary](/account/my-organization/profile-and-team/role-management#publish-to-stores-module-ios-permissions) permission in the Publish module is a different action and does not control the email approval.
-
-:::
+The only difference is the permission of a custom role. A custom role can approve and reject metadata if it has the **Get iOS store metadata** or **Get Android store metadata** permission.
 
 ### Approval
 
