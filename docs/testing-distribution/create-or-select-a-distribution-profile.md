@@ -128,7 +128,7 @@ In the upload panel, you can choose the binary file and optionally fill in the f
 
 After the file is uploaded, it is checked for errors and parsed for metadata. Any errors that occur will be displayed in the upload area.
 
-Once the upload is complete, the new version will be added to the top of the list with parsed metadata, test details and custom tags. This version can then be shared with testers or previewed on a virtual device in the browser.
+Once the upload is complete, the new version will be added to the top of the list with parsed metadata, test details and custom tags. This version can then be shared with testers.
 
 :::info
 
