@@ -1068,6 +1068,14 @@ cd /Volumes/agent-disk/appcircle-runner
 
 So, the following commands will assume that current working directory is `/Volumes/agent-disk/appcircle-runner`.
 
+Stop the runner service before you change anything in the VM.
+
+```bash
+./ac-runner service -c stop
+```
+
+The runner service starts with the VM. Until the runner is registered, it polls the Appcircle cloud, and if the VM can reach the internet, the rejected requests make it shut the VM down about 40 seconds after boot. Your SSH session then drops. Stopping the service keeps the VM running while you configure it. You start the service again in [Configure Runner Service](#5-configure-runner-service), after you register the runner.
+
 ##### 1. Check the Runner Version
 
 You may have installed the latest Appcircle runner VM image, but the Appcircle runner may not be up-to-date.
