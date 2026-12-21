@@ -53,7 +53,7 @@ The parameters required for this step to work as expected are listed below:
 
 | Variable Name          | Description                                                                                                                     | Status    |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------- |
-| `$AC_TRACK_TO_CHECK`   | Select a release track to check the app's status. It is recommended to choose the track to which you have sent the app in the previous steps. Options: `alpha`, `beta`, `production`, and `internal`. | Optional |
+| `$AC_TRACK_TO_CHECK`   | Select a release track to check the app's status. It is recommended to choose the track to which you have sent the app in the previous steps. Options: `alpha`, `beta`, `production`, and `internal`. Default: `internal`. | Required |
 | `$AC_ACCEPTED_STATUSES` | Customize the statuses to be accepted as passed by using commas. You can use statuses such as `completed`, `inProgress`, `draft`, `halted`. | Optional |
 
 :::tip
