@@ -28,7 +28,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 
 | Variable Name                 | Description                                    | Status |
 |-------------------------------|------------------------------------------------|--------|
-| `$AC_REPOSITORY_DIR`          | Specifies the cloned repository directory. This path will be generated after the [**Git Clone**](/workflows/common-workflow-steps/git-clone) step. | Required |
+| `$AC_WORKING_DIR`             | Specifies the cloned repository directory. The default value is `$AC_REPOSITORY_DIR`, which is generated after the [**Git Clone**](/workflows/common-workflow-steps/git-clone) step. | Required |
 | `$AC_NPM_COMMAND_ARGS`        | The NPM command to run. You can add different command parameters directly. The default is: `npm/yarn install`. | Optional |
 
 ---

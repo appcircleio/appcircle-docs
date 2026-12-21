@@ -39,7 +39,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 | Variable Name                            | Description                         | Status           |
 |-------------------------------|------------------------------------------------|------------------|
 | `$AC_REFERENCE_BRANCH`        | Specifies the reference branch to check permissions. | Required |
-| `$AC_REPOSITORY_DIR`          | Specifies the cloned repository directory. This path will be generated after the [**Git Clone**](/workflows/common-workflow-steps/git-clone) step. | Required |
+| `$AC_REPOSITORY_DIR`          | Specifies the cloned repository directory. This path will be generated after the [**Git Clone**](/workflows/common-workflow-steps/git-clone) step. | Optional |
 | `$AC_PROJECT_PATH`            | Specifies the project path. For example: `./appcircle.xcodeproj` | Required |
 
 ---

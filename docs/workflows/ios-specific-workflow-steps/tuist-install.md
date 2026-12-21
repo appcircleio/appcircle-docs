@@ -72,6 +72,7 @@ For this reason, iOS apps using Tuist versions `1.x` or `2.x` are not supported 
 |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
 | `$AC_TUIST_PATH`         | Specifies the path to the directory containing the project definition. This path is automatically generated after the [**Git Clone**](/workflows/common-workflow-steps/git-clone) step. | Required |
 | `$AC_TUIST_VERSION`      | Specifies the Tuist version. If not specified, the latest version of Tuist will be installed.                                                                                       | Optional |
+| `$AC_TUIST_BASE_URL` | Specifies the base URL of the Tuist release downloads. If it is empty, the step uses `https://github.com/tuist/tuist/releases/download`. Set it to an internal mirror to install Tuist without internet access. | Optional |
 
 ---
 

@@ -43,8 +43,8 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 
 | Variable Name                 | Description                                    | Status      |
 |-------------------------------|------------------------------------------------|-------------|
-| `$AC_CERTIFICATES`            | Concatenated strings of `cert_pass`\|`cert_path` combined with a pipe ('\|') character that have the paths of the certificates and their passwords if they exist. <br/><br/> For instance, when we have two certificates A and B that require passwords, then it should be like '`a_cert_pass`\|`a_cert_path`\|`b_cert_pass`\|`b_cert_path`'. <br/><br/> If there is no password, its field will be empty, like '\|`a_cert_path`'. | Required |
-| `$AC_PROVISIONING_PROFILES` | Paths of the provisioning profiles. | Required | 
+| `$AC_CERTIFICATES`            | Concatenated strings of `cert_pass`\|`cert_path` combined with a pipe ('\|') character that have the paths of the certificates and their passwords if they exist. <br/><br/> For instance, when we have two certificates A and B that require passwords, then it should be like '`a_cert_pass`\|`a_cert_path`\|`b_cert_pass`\|`b_cert_path`'. <br/><br/> If there is no password, its field will be empty, like '\|`a_cert_path`'. | Optional |
+| `$AC_PROVISIONING_PROFILES` | Paths of the provisioning profiles. | Optional |
 
 
 ### Output Variables
