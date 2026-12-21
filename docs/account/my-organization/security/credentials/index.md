@@ -18,3 +18,10 @@ Current headlines and the actions you can complete are listed below:
 - [**Microsoft Intune API Key**](/account/my-organization/security/credentials/adding-microsoft-intune-api-key)
 
 In order to see the details, check the submenu of this documentation page.
+
+:::info Credential Requirements
+
+- A credential name must be 3 to 255 characters long and unique among the credentials of the same type.
+- An uploaded key file can be at most 2 MB for App Store Connect and at most 1 MB for Google Play, Huawei AppGallery, and Microsoft Intune.
+
+:::

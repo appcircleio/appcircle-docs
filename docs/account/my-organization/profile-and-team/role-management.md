@@ -115,7 +115,7 @@ The following table details the roles and restrictions for the [**Environment Va
 
 :::info
 
-**Manager**, **Operator** and **Viewer** Environment Variable permissions can use variable groups in [**Build profile configuration**](/build/build-environment-variables).
+**Manager** and **Viewer** Environment Variable permissions can use variable groups in [**Build profile configuration**](/build/build-environment-variables).
 
 :::
 

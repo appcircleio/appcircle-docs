@@ -22,7 +22,7 @@ The Billing section allows you to monitor your usage summary, including builds, 
 
 ## Usage Summary
 
-- **[Builds](/build/build-process-management/manual-builds)** : Number of builds initiated from the build module in a single billing cycle.
+- **[Builds](/build/build-process-management/manual-builds)** : Number of builds initiated from the build module in a single billing cycle. Re-sign processes also count toward this number.
 - **[Code Push Updates](/code-push)** : The number of devices receiving CodePush updates within a single billing cycle.
 - **[Testing Distribution](/testing-distribution/testing-portal)** : Number of app downloads from the Testing Portal in a single billing cycle.
 - **[Publish to Stores](/publish-to-stores-module)** : Number of publishes initiated from the Publish to Stores module in a single billing cycle. For the operations that count against this number, see [Publish Usage Details](#publish-usage-details)

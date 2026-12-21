@@ -24,7 +24,7 @@ As an Owner, you can invite new members by going to **Organization** > **Profile
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE4255-inviteMember_v2.png' />
 
-The user will be then shown in a **Pending** state until the invitation is accepted. At the same time, you can resend the invitation by selecting **Resend invitation** from the row's **...** menu. You can also revoke a pending invite by selecting **Delete invitation** from the same menu.
+The user will be then shown in a **Pending** state until the invitation is accepted. An invitation expires 24 hours after it is sent; after that, resend it so the user can accept it. You can resend the invitation by selecting **Resend invitation** from the row's **...** menu. You can also revoke a pending invite by selecting **Delete invitation** from the same menu.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE4255-pending_v2.png' />
 

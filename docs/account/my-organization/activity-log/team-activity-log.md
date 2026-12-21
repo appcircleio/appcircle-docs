@@ -19,7 +19,7 @@ You can view team management actions such as creating, deleting, and adding memb
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE8426-1_v2.png' />
 
-Here is the full list of actions that can be monitored:
+The actions that can be monitored include:
 
 - Organization Create
 - Organization Update

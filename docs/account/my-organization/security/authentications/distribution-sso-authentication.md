@@ -13,7 +13,7 @@ import SamlCertificateUpdate from '@site/docs/account/my-organization/security/a
 
 Single Sign-On (SSO) allows users to log in to Appcircle using their existing credentials from an Identity Provider (IdP). By integrating SSO, organizations can streamline user access management, enhance security, and provide a seamless login experience across multiple platforms.
 
-This document specifically covers the SSO configuration for the Testing Portal (Testing Distribution module). Please note that a separate SSO configurations exists for the [Appcircle Login](/account/my-organization/security/authentications/sso-authentication) and [Enterprise Portal](/account/my-organization/security/authentications/store-sso-authentication). This document does not cover those configurations.
+This document specifically covers the SSO configuration for the Testing Portal (Testing Distribution module). Please note that a separate SSO configurations exists for the [Appcircle Login](/account/my-organization/security/authentications/sso-authentication) and [Enterprise Portal](/account/my-organization/security/authentications/store-sso-authentication). This document does not cover those configurations. This configuration can only be created in the root organization, not in a sub-organization.
 
 Currently, this configuration supports enabling SSO with only one identity provider at a time. Adding multiple SSO providers is not supported at this moment but may be available in the future.
 
@@ -91,7 +91,7 @@ Please refer the **Step 3: Create From Existing SSO Configuration** section in t
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/sso-form_v4.png' />
 
-6. In the setup window, manually enter a unique **Alias** for your organization.
+6. In the setup window, manually enter a unique **Alias** for your organization. The alias must be 5 to 30 characters long and cannot contain spaces or reserved characters.
 7. After setting the alias, Appcircle will automatically generate the **Distribute Redirect URL** and **Distribute Logout Redirect URL** specific to your configuration. These URLs must be used in your identity provider's settings to ensure proper redirection after authentication and logout.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/sso-openid1_v4.png' />
