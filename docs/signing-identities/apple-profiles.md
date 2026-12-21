@@ -123,7 +123,7 @@ You can select the profiles you want to download from the list and fetch them to
 
 ### Upload a Provisioning Profiles
 
-Simply upload your provisioning profiles obtained from the Apple Developer portal.
+Upload the provisioning profiles you got from the Apple Developer portal. Each profile can be at most 2 MB. You can upload up to 50 profiles at once, at most 20 MB in total.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE3953-uploadProfiles_v2.png' />
 
