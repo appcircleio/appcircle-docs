@@ -14,7 +14,7 @@ Re-sign Failure Analysis helps you find out why a re-sign failed without reading
 Re-sign Failure Analysis starts from the re-sign log of a failed re-sign. You can open re-sign logs in two modules:
 
 - **Testing Distribution:** From the binary's [re-sign history](/testing-distribution/resigning-binaries#re-sign-history).
-- **Publish to Stores:** From the [Resign History](/publish-to-stores-module/publish-information/history#accessing-resign-history) tab.
+- **Publish to Stores:** From the [re-sign history](/publish-to-stores-module/publish-information/history#accessing-resign-history) tab.
 
 ## Before You Start
 
