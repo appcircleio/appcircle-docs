@@ -1,7 +1,7 @@
 ---
 title: AI Features on Appcircle
-description: Explore the AI features built into Appcircle, from analyzing failed builds to connecting AI tools through Appcircle MCP.
-tags: [appcircle ai, ai, ai features, build failure analysis, appcircle mcp]
+description: Explore the AI features built into Appcircle, from analyzing failed builds, publishes, and re-signs to connecting AI tools through Appcircle MCP.
+tags: [appcircle ai, ai, ai features, build failure analysis, publish failure analysis, re-sign failure analysis, appcircle mcp]
 sidebar_position: 1
 ---
 
@@ -16,6 +16,18 @@ Appcircle brings AI into your mobile CI/CD workflow so you can understand proble
 Build Failure Analysis reviews a failed build from the build logs and shows the root cause of the error with a suggested fix, so you can resolve the failure without reading through the full log.
 
 <ContentRef url="/appcircle-ai/ai-features-on-appcircle/build-failure-analysis">Build Failure Analysis</ContentRef>
+
+## [Publish Failure Analysis](/appcircle-ai/ai-features-on-appcircle/publish-failure-analysis)
+
+Publish Failure Analysis reviews a failed publish from the publish logs and shows the root cause of the error with a suggested fix, so you can resolve the failure without reading through the full log.
+
+<ContentRef url="/appcircle-ai/ai-features-on-appcircle/publish-failure-analysis">Publish Failure Analysis</ContentRef>
+
+## [Re-sign Failure Analysis](/appcircle-ai/ai-features-on-appcircle/re-sign-failure-analysis)
+
+Re-sign Failure Analysis reviews a failed re-sign from the re-sign logs and shows the root cause of the error with a suggested fix, so you can resolve the failure without reading through the full log.
+
+<ContentRef url="/appcircle-ai/ai-features-on-appcircle/re-sign-failure-analysis">Re-sign Failure Analysis</ContentRef>
 
 ## [Appcircle MCP](/appcircle-ai/ai-features-on-appcircle/appcircle-mcp)
 
