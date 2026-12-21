@@ -190,9 +190,7 @@ Simply go to **Build** > select the build profile > **Configurations** > select 
 
 The Android build output can be selected as .AAB (Android App Bundle) from the configuration settings within the Build profile.
 
-When the `.AAB` build is sent to the designated Testing Distribution profile, either automatically or manually by uploading the file directly within the Testing Distribution profile, it will be automatically converted to `.APK` format when shared with a Testing Group. This ensures that the `.APK` format is used for the artifact downloaded by the receiving tester.
-
-This conversion capability also applies when app versions are sent from a Testing Distribution profile to an [Enterprise App Store](/enterprise-app-store) profile. The shared `.AAB` artifact will be converted and downloaded in `.APK` format from the Enterprise App Store profile.
+An `.AAB` file is not converted automatically. It cannot be shared with a testing group or sent to an [Enterprise App Store](/enterprise-app-store) profile. Enable **Convert AAB to APK** in [Auto Re-sign](/testing-distribution/resigning-binaries#android-auto-re-sign-configurations) to get an `.APK` that testers can install.
 
 :::
 
@@ -416,7 +414,7 @@ This visibility allows testers to filter and select the appropriate version for 
 Under the Authentication tab in the settings, you can select a preferred authentication method for sharing your application. This will be the login method for the [Testing Portal](/testing-distribution/testing-portal).
 
 - **None**: No authentication, anyone with the link can download binary files
-- **Static Username and Password**: One single username and password for all testers
+- **Static Username and Password**: One single username and password for all testers. The username must be at least 5 characters and the password at least 6 characters.
 - **SSO Login**: SSO login for all testers (Enterprise accounts only)
 - **LDAP Login**: LDAP login for all testers (Enterprise accounts only)
 
@@ -435,7 +433,7 @@ If SSO and LDAP details are not configured for your organization, these authenti
 
 #### Enable Captcha
 
-The captcha configuration in the Testing Distribution profile is designed to enhance login security for the [Testing Portal](/testing-distribution/testing-portal). It provides flexibility for administrators to control how and when captcha is enforced, as well as to set restrictions on failed login attempts. It is supported for Static and LDAP authentication methods.
+The captcha configuration in the Testing Distribution profile is designed to enhance login security for the [Testing Portal](/testing-distribution/testing-portal). It provides flexibility for administrators to control how and when captcha is enforced, as well as to set restrictions on failed login attempts. It is supported for Static and LDAP authentication methods. Enabling captcha requires the Enterprise plan.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/QA-166-5.png' />
 
@@ -456,7 +454,7 @@ The default setting is 3. However, it can be set to 0 to always enable captcha, 
 
 Limits the number of login attempts a user can make after which the system blocks further attempts.
 
-The maximum number of failed attempts is determined by the value set in this configuration. This value must be greater than 1.
+The maximum number of failed attempts is determined by the value set in this configuration. The default is 10, and the value must be greater than 1.
 
 If a user gets restricted due to failed attempts, the recovery time is 1 hour.
 
@@ -621,7 +619,7 @@ Wherever binary details are shown in the Testing Distribution module, binaries w
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE8525-10.png' />
 
 :::info Expired Binary Download Restriction
-If a binary that is shared from Testing Distribution later becomes expired, the Download button will be disabled on both Testing Distribution and Testing Portal surfaces.
+If a binary that is shared from Testing Distribution later becomes expired, the Download button is disabled in Testing Distribution, and the Testing Portal does not show an **Install** button for it.
 :::
 
 ## FAQ

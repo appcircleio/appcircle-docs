@@ -160,7 +160,7 @@ With the **Update Build Number** feature, you can automatically increment the bu
     - **Fixed**: The binary will be signed with the exact build number you enter, without referencing the uploaded binary.
 - **Build Number**: The offset value is a number to be added or subtracted from the **build number source**. This offset field only applies to the **Uploaded Binary** source.
 
-> ⚠️ Note: When **Build Number Source** is set to **Fixed**, the offset field above is replaced with a **Build Number** text input. Enter the exact build number the binary should be signed with. This value must be provided whenever **Update Build Number** is enabled and the source is **Fixed**; leaving it empty will cause the re-signing process to fail.
+> ⚠️ Note: When **Build Number Source** is set to **Fixed**, the offset field above is replaced with a **Build Number** text input. Enter the exact build number the binary should be signed with. This value must be provided whenever **Update Build Number** is enabled and the source is **Fixed**; if it is empty, the settings cannot be saved.
 
 #### Update Version Number
 
@@ -172,7 +172,7 @@ With the **Update Version Number** feature, you can automatically increment the 
 - **Version Number**: The offset value is a number to be added or subtracted from the **version number source**.
 - **Increment Strategy**: You can increase the `major`, `minor`, or `patch` value of the version number.
 
-> ⚠️ Note: When **Version Number Source** is set to **Fixed**, both the **Offset** and **Increment Strategy** controls above are hidden and replaced with a **Version Number** text input. Enter the exact version number the binary should be signed with. This value must be provided whenever **Update Version Number** is enabled and the source is **Fixed**; leaving it empty will cause the re-signing process to fail.
+> ⚠️ Note: When **Version Number Source** is set to **Fixed**, both the **Offset** and **Increment Strategy** controls above are hidden and replaced with a **Version Number** text input. Enter the exact version number the binary should be signed with. This value must be provided whenever **Update Version Number** is enabled and the source is **Fixed**; if it is empty, the settings cannot be saved.
 
 - **Signing**: Choose provisioning profiles and entitlements required for re-signing.
 
@@ -246,7 +246,7 @@ With the **Update Version Code** feature, you can automatically increment the ve
     - **Fixed**: The binary will be signed with the exact version code you enter, without referencing the uploaded binary.
 - **Version Code Offset**: The offset value is a number to be added or subtracted from the **version code source**. This offset field only applies to the **Uploaded Binary** source.
 
-> ⚠️ Note: When **Version Code Source** is set to **Fixed**, the **Version Code Offset** field above is replaced with a **Version Code** text input. Enter the exact version code the binary should be signed with. This value must be provided whenever **Update Version Code** is enabled and the source is **Fixed**; leaving it empty will cause the re-signing process to fail.
+> ⚠️ Note: When **Version Code Source** is set to **Fixed**, the **Version Code Offset** field above is replaced with a **Version Code** text input. Enter the exact version code the binary should be signed with. This value must be provided whenever **Update Version Code** is enabled and the source is **Fixed**; if it is empty, the settings cannot be saved.
 
 #### Update Version Name
 
@@ -258,7 +258,7 @@ With the **Update Version Name** feature, you can automatically increment the ve
 - **Version Name Offset**: The offset value is a number to be added or subtracted from the **version name source**.
 - **Increment Strategy**: You can increase the `major`, `minor`, or `patch` value of the version name.
 
-> ⚠️ Note: When **Version Name Source** is set to **Fixed**, both the **Version Name Offset** and **Increment Strategy** controls above are hidden and replaced with a **Version Name** text input. Enter the exact version name the binary should be signed with. This value must be provided whenever **Update Version Name** is enabled and the source is **Fixed**; leaving it empty will cause the re-signing process to fail.
+> ⚠️ Note: When **Version Name Source** is set to **Fixed**, both the **Version Name Offset** and **Increment Strategy** controls above are hidden and replaced with a **Version Name** text input. Enter the exact version name the binary should be signed with. This value must be provided whenever **Update Version Name** is enabled and the source is **Fixed**; if it is empty, the settings cannot be saved.
 
 - **Signing**: Select the keystore for signing your `.APK` or `.AAB` files.
 

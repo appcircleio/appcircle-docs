@@ -85,7 +85,7 @@ If your app version has an enterprise-type certificate, the Testing Portal shows
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-enterprise.png" alt="Installation guide for an enterprise iOS version" />
 
-When the sharing period of a version ends, the version is marked **Expired** and testers can no longer install it. A version marked **Expires soon** can still be installed for a short time.
+When the signing certificate of a version (its provisioning profile or keystore) expires, the version is marked **Expired** and has no **Install** button. A version marked **Expires soon** has two weeks or less left and can still be installed until then.
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-10268-testing-portal-expired.png" alt="An expired version in the Testing Portal" />
 
@@ -127,7 +127,7 @@ The **Shared profiles** panel lists the other testing distribution profiles that
 
 :::info
 
-The menu icon and the account icon appear only after the user signs in. If a profile opens the portal directly, without an authentication method, these menus are not shown.
+The menu icon appears only after the user signs in. The account icon is always shown. If a profile opens the portal directly, without an authentication method, the account menu has only the language, theme and profile settings, and no **Log out**.
 
 :::
 
