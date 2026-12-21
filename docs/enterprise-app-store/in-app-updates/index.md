@@ -366,6 +366,13 @@ For Android, omit https and provide only your enterprise store domain, such as a
 
 Fetch all available versions and compare them with the current version to determine if an update is required.
 
+The `/api/app-versions` endpoint returns every version of the profile, newest first, including versions that are not published to a channel. To get only published versions, add `publishTypes=Live`, or `publishTypes=Beta,Live`, to the query. To page the results, add `page` and `size`; the size is limited to 100.
+
+```bash
+curl -X GET "https://STORE_URL/api/app-versions?publishTypes=Live&page=1&size=20" \
+  -H "Authorization: Bearer ACCESS_TOKEN"
+```
+
 <Tabs defaultValue="swift" values={[
 { label: 'Swift', value: 'swift' },
 { label: 'Android', value: 'android' },

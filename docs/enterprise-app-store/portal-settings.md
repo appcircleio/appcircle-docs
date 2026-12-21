@@ -154,7 +154,7 @@ The SMS 2FA method on Docker/Podman-based self-hosted Appcircle requires a custo
 
 ## Store Domain
 
-You can customize your store prefix which will be reflected in your Enterprise Portal access URL.
+You can customize your store prefix which will be reflected in your Enterprise Portal access URL. The prefix must be 3 to 63 lowercase letters or digits, must not already be used by another store, and cannot be a reserved word such as `api`, `admin`, `www`, `store`, or `appcircle`.
 
 The URL can be copied by clicking the copy icon next to it.
 
@@ -167,7 +167,7 @@ The URL can be copied by clicking the copy icon next to it.
 It's possible to use a custom domain for the Enterprise Portal. You need to have the following to create a custom domain:
 
 - A custom domain that you can create a CNAME record.
-- SSL Certificate that is exported as a p12 or pfx file.
+- SSL Certificate that is exported as a p12 or pfx file, at most 1 MB. The certificate must not be expired, must cover your custom domain, and must include its RSA or ECDSA private key.
 
 **Creating CNAME Record**
 
@@ -225,6 +225,10 @@ The captcha configuration in the Enterprise App Store module is designed to enha
 - **Disabled**: The captcha system remains inactive regardless of the number of failed login attempts.
 - **Enabled**: The captcha system enforces additional security based on two specific settings available in the user interface.
 
+:::info
+When the captcha is disabled, Appcircle Cloud still limits failed logins on the Enterprise Portal. After 3 failed attempts from one browser, or 20 from one IP address, within 15 minutes, login is blocked for 15 minutes and the page shows "Too many failed login attempts. Try again later."
+:::
+
 #### When Captcha Will Be Shown
 
 Defines the threshold of failed login attempts after which captcha is displayed to users.
@@ -239,7 +243,7 @@ When the captcha is displayed, the Enterprise Portal login page shows a security
 
 Limits the number of login attempts a user can make after which the system blocks further attempts.
 
-The maximum number of failed attempts is determined by the value set in this configuration. This value must be greater than 1.
+The maximum number of failed attempts is determined by the value set in this configuration. The default is 10, and the value must be greater than 1.
 
 When the limit is reached, the Enterprise Portal login page shows the message "Too many failed security code attempts. Try again later." and further login attempts are blocked.
 
