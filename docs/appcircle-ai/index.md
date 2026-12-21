@@ -14,7 +14,7 @@ Explore AI-powered Appcircle and all AI-related features. This section covers in
 
 ## [AI Features on Appcircle](/appcircle-ai/ai-features-on-appcircle)
 
-Explore the AI features built into Appcircle: [Build Failure Analysis](/appcircle-ai/ai-features-on-appcircle/build-failure-analysis) reviews a failed build and shows the root cause with a suggested fix, and [Appcircle MCP](/appcircle-ai/ai-features-on-appcircle/appcircle-mcp) lets AI assistants and development tools interact with your Appcircle organization, builds, and workflows through the Model Context Protocol (MCP).
+Explore the AI features built into Appcircle: [Build Failure Analysis](/appcircle-ai/ai-features-on-appcircle/build-failure-analysis), [Publish Failure Analysis](/appcircle-ai/ai-features-on-appcircle/publish-failure-analysis), and [Re-sign Failure Analysis](/appcircle-ai/ai-features-on-appcircle/re-sign-failure-analysis) review a failed build, publish, or re-sign and show the root cause with a suggested fix, and [Appcircle MCP](/appcircle-ai/ai-features-on-appcircle/appcircle-mcp) lets AI assistants and development tools interact with your Appcircle organization, builds, and workflows through the Model Context Protocol (MCP).
 
 <ContentRef url="/appcircle-ai/ai-features-on-appcircle">AI Features on Appcircle</ContentRef>
 

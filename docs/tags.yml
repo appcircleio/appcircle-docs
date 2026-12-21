@@ -3358,6 +3358,16 @@ quay:
   description: "Documentation related to build failure analysis"
   permalink: "/build-failure-analysis"
 
+"publish failure analysis":
+  label: "publish failure analysis"
+  description: "Documentation related to publish failure analysis"
+  permalink: "/publish-failure-analysis"
+
+"re-sign failure analysis":
+  label: "re-sign failure analysis"
+  description: "Documentation related to re-sign failure analysis"
+  permalink: "/re-sign-failure-analysis"
+
 "ai features":
   label: "ai features"
   description: "Documentation related to AI features on Appcircle"
