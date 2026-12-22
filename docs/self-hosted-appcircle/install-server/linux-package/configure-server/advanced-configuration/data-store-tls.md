@@ -144,7 +144,7 @@ The `check` command reads these certificates.
 - If a certificate expires within 60 days, `check` prints a warning:
 
 ```text
-WARNING: The data store TLS certificate dataStoreTls.postgres.certificate expires on Mar 18 09:00:00 2036 GMT. Reissue the data store certificates before then: delete the dataStoreTls block from ./projects/spacetech/generated-secret.yaml, then run down, export and up.
+WARNING: The data store TLS certificate dataStoreTls.postgres.certificate expires on Mar 18 09:00:00 2036 GMT. Reissue the data store certificates before then: run the renew-datastore-tls command, then down, export and up.
 ```
 
 - If a certificate has expired, `check` stops with an error:
@@ -153,7 +153,7 @@ WARNING: The data store TLS certificate dataStoreTls.postgres.certificate expire
 ✖  The data store TLS certificate dataStoreTls.postgres.certificate expired on Mar 18 09:00:00 2036 GMT.
 
 ✖  Expired data store TLS certificates stop MongoDB, the MinIO bucket setup and Keycloak.
-   Reissue them: delete the dataStoreTls block from ./projects/spacetech/generated-secret.yaml, then run down, export and up.
+   Reissue them: run the renew-datastore-tls command, then down, export and up.
 ```
 
 With an expired certificate, the Appcircle server does not start: the `up` command fails because MongoDB does not start, the MinIO bucket setup fails, or Keycloak does not become healthy. Reissue the certificates to fix it.
@@ -170,33 +170,15 @@ Reissue the certificates before they expire, or after `check` reports an expired
 cd appcircle-server
 ```
 
-- Add the bundled tools, such as `yq`, to your `PATH`.
+- Remove the current certificates. The command only edits the `generated-secret.yaml` file of your project: it does not stop or restart anything.
 
 ```bash
-export PATH=$PATH:$(pwd)/deps/bin
-```
-
-- Back up the `generated-secret.yaml` file of your project. It holds the other secrets of the Appcircle server too.
-
-```bash
-cp -p ./projects/spacetech/generated-secret.yaml ./projects/spacetech/generated-secret.yaml.bak
-```
-
-- Delete the `dataStoreTls` section from the file.
-
-```bash
-yq -i 'del(.dataStoreTls)' ./projects/spacetech/generated-secret.yaml
+./ac-self-hosted.sh -n "spacetech" renew-datastore-tls
 ```
 
 - Restart the Appcircle server with all three commands below. The `export` command creates the new certificates, and the data stores load them only when they restart.
 
 <RestartAppcircleServer />
-
-- When the Appcircle server is healthy again, delete the backup. It still holds the old keys and the other secrets of the server.
-
-```bash
-rm ./projects/spacetech/generated-secret.yaml.bak
-```
 
 ## Turn Off Data Store TLS
 
