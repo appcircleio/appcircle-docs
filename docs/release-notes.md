@@ -16,6 +16,13 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 # Latest Release Notes
 
+## 4.1.5 - 2026-12-21 <PatchBadge/>
+
+Patch for [4.1.0](#4-1-0)
+
+<!-- - <FixTag/> An issue has been fixed where a build on a self-hosted runner could run with a different Xcode version than the one selected in its configuration when several builds were waiting in the queue. <BuildBadge/> <CloudBadge/> -->
+- <FixTag/> An issue has been fixed where the builds list of a build profile branch did not show a build that ended while the list was open in the background, until the page was reloaded. <BuildBadge/> <CloudBadge/>
+
 ## 4.1.4 - 2026-12-18 <PatchBadge/>
 
 Patch for [4.1.0](#4-1-0)
