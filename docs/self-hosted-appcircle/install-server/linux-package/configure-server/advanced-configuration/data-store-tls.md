@@ -144,7 +144,7 @@ The `check` command reads these certificates.
 - If a certificate expires within 60 days, `check` prints a warning:
 
 ```text
-WARNING: The data store TLS certificate dataStoreTls.postgres.certificate expires on Mar 18 09:00:00 2036 GMT. Reissue the data store certificates before then: delete the dataStoreTls block from ./projects/spacetech/generated-secret.yaml, then run export, down and up.
+WARNING: The data store TLS certificate dataStoreTls.postgres.certificate expires on Mar 18 09:00:00 2036 GMT. Reissue the data store certificates before then: delete the dataStoreTls block from ./projects/spacetech/generated-secret.yaml, then run down, export and up.
 ```
 
 - If a certificate has expired, `check` stops with an error:
@@ -153,7 +153,7 @@ WARNING: The data store TLS certificate dataStoreTls.postgres.certificate expire
 ✖  The data store TLS certificate dataStoreTls.postgres.certificate expired on Mar 18 09:00:00 2036 GMT.
 
 ✖  Expired data store TLS certificates stop MongoDB, the MinIO bucket setup and Keycloak.
-   Reissue them: delete the dataStoreTls block from ./projects/spacetech/generated-secret.yaml, then run export, down and up.
+   Reissue them: delete the dataStoreTls block from ./projects/spacetech/generated-secret.yaml, then run down, export and up.
 ```
 
 With an expired certificate, the Appcircle server does not start: the `up` command fails because MongoDB does not start, the MinIO bucket setup fails, or Keycloak does not become healthy. Reissue the certificates to fix it.
@@ -191,6 +191,12 @@ yq -i 'del(.dataStoreTls)' ./projects/spacetech/generated-secret.yaml
 - Restart the Appcircle server with all three commands below. The `export` command creates the new certificates, and the data stores load them only when they restart.
 
 <RestartAppcircleServer />
+
+- When the Appcircle server is healthy again, delete the backup. It still holds the old keys and the other secrets of the server.
+
+```bash
+rm ./projects/spacetech/generated-secret.yaml.bak
+```
 
 ## Turn Off Data Store TLS
 
