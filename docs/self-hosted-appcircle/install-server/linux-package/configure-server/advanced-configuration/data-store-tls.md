@@ -22,7 +22,7 @@ With data store TLS, these connections are encrypted with TLS. The Appcircle ser
 Data store TLS is off by default. Turn it on when your security policy requires encryption of the internal traffic to the data stores.
 
 :::info
-Data store TLS is available in Appcircle server `<VERSION>` and later.
+Data store TLS is available in Appcircle server `4.1.5` and later.
 :::
 
 ### What It Covers
