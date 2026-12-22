@@ -203,6 +203,6 @@ dataStoreTls:
 
 The services connect to the data stores without TLS again. Your data is not changed.
 
-The certificates and the private keys stay in the `generated-secret.yaml` file. If you turn data store TLS on again, the Appcircle server uses the same certificates. To get new ones, delete the `dataStoreTls` section as shown in [Reissue the Certificates](#reissue-the-certificates) before you turn it on.
+The certificates and the private keys stay in the `generated-secret.yaml` file. If you turn data store TLS on again, the Appcircle server uses the same certificates. To get new ones, run the `renew-datastore-tls` command as shown in [Reissue the Certificates](#reissue-the-certificates) before you turn it on.
 
 <NeedHelp />
