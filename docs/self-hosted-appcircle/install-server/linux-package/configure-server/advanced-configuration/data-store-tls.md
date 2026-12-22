@@ -56,32 +56,9 @@ dataStoreTls:
 
 <RestartAppcircleServer />
 
-## Certificate Expiry
+## Renew the Certificates
 
-The CA and the data store certificates are valid for 10 years from the first `export` with the setting on. The private key of the CA is deleted after it signs the certificates, so no other certificate can be signed with it. The certificates and the private keys of the data stores are kept in the `dataStoreTls` section of the `generated-secret.yaml` file of your project.
-
-The `check` command reads these certificates.
-
-- If a certificate expires within 60 days, `check` prints a warning:
-
-```text
-WARNING: The data store TLS certificate dataStoreTls.postgres.certificate expires on Mar 18 09:00:00 2036 GMT. Reissue the data store certificates before then: run the renew-datastore-tls command, then down, export and up.
-```
-
-- If a certificate has expired, `check` stops with an error:
-
-```text
-✖  The data store TLS certificate dataStoreTls.postgres.certificate expired on Mar 18 09:00:00 2036 GMT.
-
-✖  Expired data store TLS certificates stop MongoDB, the MinIO bucket setup and Keycloak.
-   Reissue them: run the renew-datastore-tls command, then down, export and up.
-```
-
-With an expired certificate, the Appcircle server does not start: the `up` command fails because MongoDB does not start, the MinIO bucket setup fails, or Keycloak does not become healthy. Reissue the certificates to fix it.
-
-## Reissue the Certificates
-
-Reissue the certificates before they expire, or after `check` reports an expired certificate. The Appcircle server creates a new CA and new certificates for all three data stores.
+The certificates are valid for 10 years. The `check` command warns you 60 days before they expire. If they expire, the Appcircle server does not start until you renew them.
 
 <DowntimeCaution />
 
@@ -91,13 +68,13 @@ Reissue the certificates before they expire, or after `check` reports an expired
 cd appcircle-server
 ```
 
-- Remove the current certificates. The command only edits the `generated-secret.yaml` file of your project: it does not stop or restart anything.
+- Run the renew command.
 
 ```bash
 ./ac-self-hosted.sh -n "spacetech" renew-datastore-tls
 ```
 
-- Restart the Appcircle server with all three commands below. The `export` command creates the new certificates, and the data stores load them only when they restart.
+- Restart the Appcircle server with all three commands below. The new certificates are created and loaded during the restart.
 
 <RestartAppcircleServer />
 
@@ -124,6 +101,6 @@ dataStoreTls:
 
 The services connect to the data stores without TLS again. Your data is not changed.
 
-The certificates and the private keys stay in the `generated-secret.yaml` file. If you turn data store TLS on again, the Appcircle server uses the same certificates. To get new ones, run the `renew-datastore-tls` command as shown in [Reissue the Certificates](#reissue-the-certificates) before you turn it on.
+The certificates and the private keys stay in the `generated-secret.yaml` file. If you turn data store TLS on again, the Appcircle server uses the same certificates. To get new ones, see [Renew the Certificates](#renew-the-certificates).
 
 <NeedHelp />
