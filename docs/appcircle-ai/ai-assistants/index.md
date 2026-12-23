@@ -9,11 +9,11 @@ import ContentRef from '@site/src/components/ContentRef';
 
 # AI Assistants
 
-Appcircle provides AI assistants on ChatGPT, Codex, Claude, and GitHub Copilot so you can get quick answers, step-by-step guidance, and troubleshooting support wherever you already work. 
+Appcircle provides AI assistants on Claude, Codex, ChatGPT, and GitHub Copilot so you can get quick answers, step-by-step guidance, and troubleshooting support wherever you already work.
 
 ## [Appcircle ChatGPT and Codex Assistant](/appcircle-ai/ai-assistants/appcircle-gpt-assistant)
 
-Use the Appcircle GPT in ChatGPT for quick answers, or install the Appcircle Codex Plugin in Codex and the ChatGPT desktop app for MCP tools and Appcircle-aware skills.
+Install the Appcircle Codex Plugin in Codex and the ChatGPT desktop app for MCP tools and Appcircle-aware skills, or use the Appcircle ChatGPT web assistant for quick answers.
 
 <ContentRef url="/appcircle-ai/ai-assistants/appcircle-gpt-assistant">Appcircle ChatGPT and Codex Assistant</ContentRef>
 

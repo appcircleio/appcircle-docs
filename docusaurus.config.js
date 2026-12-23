@@ -217,8 +217,8 @@ document.head.appendChild(s);
             title: "Find Us",
             items: [
               {
-                label: "Appcircle Assistant",
-                href: "https://chatgpt.com/g/g-686e31aa891481919ef3603325b15ae0-appcircle-assistant",
+                label: "Appcircle ChatGPT Web Assistant",
+                href: "https://chatgpt.com/b/appcircle",
               },
               {
                 label: "Twitter",
