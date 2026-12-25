@@ -20,7 +20,6 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 Patch for [4.1.0](#4-1-0)
 
-<!-- - <FixTag/> An issue has been fixed where a build on a self-hosted runner could run with a different Xcode version than the one selected in its configuration when several builds were waiting in the queue. <BuildBadge/> <CloudBadge/> -->
 - <FixTag/> An issue has been fixed where the builds list of a build profile branch did not show a build that ended while the list was open in the background, until the page was reloaded. <BuildBadge/> <CloudBadge/>
 
 ## 4.1.4 - 2026-12-18 <PatchBadge/>
@@ -203,6 +202,13 @@ Patch for [4.0.0](#4-0-0)
 - An issue has been fixed where [Flutter Install](/workflows/flutter-specific-workflow-steps/flutter-install) 1.0.4 and 1.0.5 failed on Linux runners. Flutter Install 1.0.6 selects the Flutter SDK for the operating system of the runner. <BuildIntegrationsBadge/> <CloudBadge/>
 - [Appium Server](/workflows/common-workflow-steps/appium-server) 1.0.3 and [Appcircle CodePush](/workflows/react-native-specific-workflow-steps/appcircle-codepush) 1.0.1 no longer require `sudo` on Linux runners. <BuildIntegrationsBadge/> <CloudBadge/>
 {/* - An issue has been fixed where looking up a user by email imported the user from LDAP automatically. <AccountBadge/> <SelfHostedBadge/> */}
+
+## 3.34.9 - 2026-12-16 <PatchBadge/>
+
+Patch for [3.34.0](#3-34-0)
+
+- <FixTag/> An issue has been fixed where a build on a self-hosted runner could run with a different Xcode version than the one selected in its configuration when several builds were waiting in the queue. <BuildBadge/> <SelfHostedBadge/>
+- <FixTag/> An issue has been fixed where the builds list of a build profile branch did not show a build that ended while the list was open in the background, until the page was reloaded. <BuildBadge/> <SelfHostedBadge/>
 
 ## 3.34.8 - 2026-12-08 <PatchBadge/>
 
