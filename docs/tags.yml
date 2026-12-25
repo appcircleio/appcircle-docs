@@ -573,6 +573,11 @@ lambdatest:
   description: "Description for LambdaTest"
   permalink: /lambdatest
 
+testmuai:
+  label: "testmuai"
+  description: "Description for TestMu AI"
+  permalink: /testmuai
+
 "brute-force":
   label: "brute-force"
   description: "Description for brute-force"

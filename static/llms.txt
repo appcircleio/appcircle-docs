@@ -127,7 +127,7 @@
 - [Firebase Test Lab for Android](https://docs.appcircle.io/workflows/android-specific-workflow-steps/firebase-test-lab): Integrate with Firebase Test Lab for continuous Android app testing.
 - [Wait for Android Emulator](https://docs.appcircle.io/workflows/android-specific-workflow-steps/wait-for-android-emulator): Wait for the Android Emulator to boot before running UI tests.
 - [BrowserStack App Automate - Espresso](https://docs.appcircle.io/workflows/android-specific-workflow-steps/browserstack-app-automate-espresso): Run Espresso tests on BrowserStack App Automate.
-- [LambdaTest App Automate - Espresso](https://docs.appcircle.io/workflows/android-specific-workflow-steps/lambdatest-app-automate-espresso): Cloud-based Espresso testing with LambdaTest.
+- [TestMu AI App Automation - Espresso](https://docs.appcircle.io/workflows/android-specific-workflow-steps/lambdatest-app-automate-espresso): Cloud-based Espresso testing with TestMu AI (formerly LambdaTest).
 - [Appdome Build-2Secure for Android](https://docs.appcircle.io/workflows/android-specific-workflow-steps/appdome-build-to-secure-for-android): Automate security feature integration for Android with Appdome.
 - [AppSweep Mobile Security Testing](https://docs.appcircle.io/workflows/android-specific-workflow-steps/appsweep-mobile-security-testing): AppSweep Mobile Security Testing workflow step in Appcircle
 - [Azure DevOps Bot for Detekt Report](https://docs.appcircle.io/workflows/android-specific-workflow-steps/azure-bot-for-detekt-report): Analyze Detekt report and post details within opened PRs in Azure DevOps.
