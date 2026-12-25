@@ -203,6 +203,13 @@ Patch for [4.0.0](#4-0-0)
 - [Appium Server](/workflows/common-workflow-steps/appium-server) 1.0.3 and [Appcircle CodePush](/workflows/react-native-specific-workflow-steps/appcircle-codepush) 1.0.1 no longer require `sudo` on Linux runners. <BuildIntegrationsBadge/> <CloudBadge/>
 {/* - An issue has been fixed where looking up a user by email imported the user from LDAP automatically. <AccountBadge/> <SelfHostedBadge/> */}
 
+## 3.34.10 - 2026-12-25 <PatchBadge/>
+
+Patch for [3.34.0](#3-34-0)
+
+- <FixTag/> An issue has been fixed where the web event Redis service could fail to restart after an unexpected stop on Podman, which could prevent the server from starting. <InfrastructureBadge/> <SelfHostedBadge/>
+- <FixTag/> An issue has been fixed where large uploads in the [Send to Huawei AppGallery](/publish-integrations/android-publish-integrations/publish-to-huawei-appgallery) step could fail with `Connection reset by peer` on networks that close idle connections. <PublishIntegrationsBadge/> <SelfHostedBadge/>
+
 ## 3.34.9 - 2026-12-16 <PatchBadge/>
 
 Patch for [3.34.0](#3-34-0)
