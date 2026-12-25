@@ -1,28 +1,18 @@
 ---
 title: Appcircle ChatGPT and Codex Assistant
-description: Use the Appcircle GPT in ChatGPT, or install the Appcircle Plugin in Codex and the ChatGPT desktop app for MCP tools and Appcircle-aware skills.
+description: Install the Appcircle Codex Plugin in Codex and the ChatGPT desktop app for MCP tools and Appcircle-aware skills, or use the Appcircle ChatGPT web assistant.
 tags: [appcircle ai, gpt, codex, assistant]
 sidebar_position: 2
 ---
 
-import Screenshot from '@site/src/components/Screenshot';
-
 Appcircle offers two ways to work with Appcircle from OpenAI tools:
 
-- **Appcircle GPT Assistant**: a custom GPT in ChatGPT that answers Appcircle questions, with step-by-step guidance and troubleshooting support.
 - **Appcircle Codex Plugin**: a plugin for Codex and the ChatGPT desktop app that bundles the [Appcircle MCP Server](/appcircle-ai/ai-features-on-appcircle/appcircle-mcp) with Appcircle-aware skills, so you can ask about your own Appcircle organization or how to use Appcircle.
+- **Appcircle ChatGPT web assistant**: an assistant in ChatGPT on the web that answers Appcircle questions, with step-by-step guidance and troubleshooting support. Use it if you prefer an assistant on the web.
 
-## How to Use Appcircle GPT Assistant
-
-The [**Appcircle GPT Assistant**](https://chatgpt.com/g/g-686e31aa891481919ef3603325b15ae0-appcircle-assistant) is available in ChatGPT:
-
-1. Log in to your [ChatGPT account](https://chatgpt.com/).
-2. In the left-hand menu, click **GPTs**.
-3. Use the search bar to type **Appcircle Assistant**.
-    <Screenshot url='https://cdn.appcircle.io/docs/assets/BE6548-chatGPTInstructions.png'/>
-
-4. Click on it to open and start your conversation with the **Appcircle GPT Assistant**.
-    <Screenshot url='https://cdn.appcircle.io/docs/assets/BE6548-assistantScreen2.png'/>
+:::warning
+The Appcircle GPT Assistant, the custom GPT in ChatGPT, is deprecated. Use the [Appcircle Codex Plugin](#how-to-use-appcircle-codex-plugin) or the [Appcircle ChatGPT web assistant](#how-to-use-appcircle-chatgpt-web-assistant) instead.
+:::
 
 ## How to Use Appcircle Codex Plugin
 
@@ -53,3 +43,9 @@ The plugin can't pass your token to the MCP server in Codex, so register the ser
 To access the source code of this plugin, please use the following link:
 
 https://github.com/appcircleio/appcircle-ai-plugins
+
+## How to Use Appcircle ChatGPT Web Assistant
+
+To access the Appcircle ChatGPT web assistant, please use the following link:
+
+https://chatgpt.com/b/appcircle

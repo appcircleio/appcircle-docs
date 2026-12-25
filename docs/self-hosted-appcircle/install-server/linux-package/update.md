@@ -65,6 +65,8 @@ Below is the version history of the self-hosted Appcircle server. This table hel
 
 <!-- Version anchor links to release notes -->
 
+[3.34.10]: https://docs.appcircle.io/release-notes#3-34-10
+[3.34.9]: https://docs.appcircle.io/release-notes#3-34-9
 [3.34.8]: https://docs.appcircle.io/release-notes#3-34-8
 [3.34.7]: https://docs.appcircle.io/release-notes#3-34-7
 [3.34.6]: https://docs.appcircle.io/release-notes#3-34-6
@@ -128,6 +130,8 @@ Below is the version history of the self-hosted Appcircle server. This table hel
         
         | Version   | Release Date |
         |-----------|--------------|
+        | [3.34.10] | 25/12/2026   |
+        | [3.34.9]  | 16/12/2026   |
         | [3.34.8]  | 08/12/2026   |
         | [3.34.7]  | 20/11/2026   |
         | [3.34.6]  | 18/11/2026   |
