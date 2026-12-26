@@ -43,7 +43,7 @@ The parameters required for this step to work as expected are listed below.
 
 | Variable Name              | Description                                                                                                                                                                                     | Status   |
 | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| `$AC_VALIDATION_CONDITION` | This parameter determines which condition must be met for the step to be successful. There are four different options: as `One of the External or Internal`, `Internal`, `External`, or `Both`. | Required |
+| `$AC_VALIDATION_CONDITION` | This parameter determines which condition must be met for the step to be successful. There are four different options: as `One of the External or Internal`, `Internal`, `External`, or `Both`. Default: `One of the External or Internal`. | Optional |
 
 ### TestFlight Informations
 

@@ -29,7 +29,7 @@ Uploading binaries to the Enterprise App Store is an important step in managing 
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE-4225-upload1_v2.png' />
 
-- Choose your APK or IPA file and click the **Upload** button.
+- Choose your `.ipa`, `.apk`, or `.aab` file and click the **Upload** button. The file can be at most 2 GB.
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-upload2_v2.png" />
 
@@ -39,7 +39,7 @@ Uploading binaries to the Enterprise App Store is an important step in managing 
 
 :::caution
 
-Ensure that the bundle ID matches the current profile and that the version or build number differs from the other files in the list.
+Ensure that the version or build number differs from the other files in the list. A binary with a different bundle ID can be uploaded, for example to re-sign it, but it cannot be published until its bundle ID matches the profile.
 
 :::
 
@@ -237,6 +237,8 @@ For further details, please refer to the document: [Okta Managing User Groups](/
 :::info
 If Beta Channel Access is not configured, versions marked for the Beta channel will not be visible to anyone by default.
 
+Once Live Channel Access is configured, users listed only under Beta Channel Access do not see Live versions. Add them to both channels if they need both.
+
 If Live Channel Access is not configured, versions marked for the Live channel will be visible to everyone by default.
 
 :::
@@ -274,6 +276,8 @@ The Enterprise App Store module includes two channels: Beta and Live.
 - **Live Channel**: The live channel serves as the production environment where all end users interact with the Enterprise App Store. This channel may contain stable, fully tested binary versions.
 
 Apps can be sent to the Beta or Live channels by hitting the `...` button and then selecting the **Publish** menu.
+
+An `.aab` file cannot be published, because it cannot be installed on a device. Convert it to `.apk` with [Re-sign Binary](/enterprise-app-store/resign-binary) first.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE8261-3_v2.png' />
 
@@ -506,7 +510,7 @@ After collecting the required parameters, set the following values as [Environme
 
 #### What kind of apps can I put to my Enterprise Portal
 
-As long as they are signed with an Ad Hoc or Enterprise Distribution Certificate, all apps with .ipa or .apk/.aab files can be uploaded.
+As long as they are signed with an Ad Hoc or Enterprise Distribution Certificate, all apps with .ipa or .apk/.aab files can be uploaded. An `.aab` must be converted to `.apk` before it can be published.
 
 #### Can we customize our Enterprise Portal and how?
 

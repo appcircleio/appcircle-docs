@@ -18,7 +18,7 @@ To use CodePush in your project, you must first create a CodePush profile in App
 
 :::info CodePush Profile Name
 
-The name you assign to your profile will be used as the `App Name` for your over-the-air updates.
+The name you assign to your profile will be used as the `App Name` for your over-the-air updates. The name must be 1 to 31 characters long and can contain letters, digits, `.`, `_`, and `-`, but no spaces.
 
 :::
 
@@ -75,6 +75,6 @@ By clicking the three dots on the channels, you can:
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE6122-addNewDeploy_v2.png' />
 
-- Provide a unique channel name in the opened modal, and save your configuration.
+- Provide a unique channel name of 3 to 50 characters in the opened modal, and save your configuration.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE6122-channelName_v2.png' />

@@ -29,6 +29,8 @@ The key will then be generated and displayed above the button. Please make sure 
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/CSM91-2_v2.png' alt="Display Personal API Token" />
 
+A Personal Access Key expires 1 year after it is generated. Appcircle sends a reminder during the last week before it expires, and requests made with an expired key are refused with a `403` error. Generate a new key to continue.
+
 If you want to delete a previously generated key, press "Delete Key" and confirm. You can then generate a new access key if you would like.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/CSM91-3_v2.png' alt="Revoke Personal API Token"/>

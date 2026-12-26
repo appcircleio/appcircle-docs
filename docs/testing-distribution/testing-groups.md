@@ -17,7 +17,7 @@ You can list, add, edit and manage your groups and testers from this module.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE5885-testing1_v2.png' />
 
-Click on the orange + button to create a new testing group. You can name groups according to your needs, such as "Alpha," "Beta," and so on. After typing the name of the new testing group, press enter to create it.
+Click on the orange + button to create a new testing group. You can name groups according to your needs, such as "Alpha," "Beta," and so on. A group name must be 3 to 256 characters long. After typing the name of the new testing group, press enter to create it.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE5885-testing2_v2.png' />
 
@@ -144,7 +144,7 @@ Also, after adding the users by CSV, you can still add or remove the tester emai
 
 - Select **Import from CSV** from the dropdown menu.
 
-- Ensure the CSV file contains a column labeled Email. Each tester's email address should be listed under this column.
+- Ensure the CSV file contains a header row with a column labeled Email. Each tester's email address should be listed under this column. The file must have the `.csv` extension and can be at most 5 MB.
 
 **Example format:**
 

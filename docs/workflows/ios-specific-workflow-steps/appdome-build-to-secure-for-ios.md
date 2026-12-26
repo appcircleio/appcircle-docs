@@ -51,10 +51,10 @@ We recommend using [**Environment Variables**](/build/build-environment-variable
 | `$AC_APPDOME_FUSION_SET_ID`         | Fusion Set ID must be taken from the Appdome.                                                                                                                                                      | Required |
 | `$AC_APPDOME_TEAM_ID`               | Team ID must be taken from the Appdome. Please follow the [Appdome documantation](https://apis.appdome.com/docs/getting-started#getting-a-teams-id).                                               |          |
 | `$AC_APPDOME_SIGN_METHOD`           | Signing method for automatically sign applications using the Appdome service in accordance with Apple's guidelines.                                                                                | Required |
-| `$AC_APPDOME_IOS_ENTITLEMENTS`      | Entitlements must be taken from the Xcode. You can separate entitlement files with commas. It must have `plist`, `txt` or `xml` file extension.                                                    | Required |
+| `$AC_APPDOME_IOS_ENTITLEMENTS`      | Entitlements must be taken from the Xcode. You can separate entitlement files with commas. It must have `plist`, `txt` or `xml` file extension.                                                    | Optional |
 | `$AC_APPDOME_PROVISIONING_PROFILES` | Paths of the provisioning profiles. You can separate files with commas. It must have `mobileprovision` extension.                                                                                  | Required |
 | `$AC_APPDOME_CERTIFICATES`          | Paths of the certificate file. It must have `p12` extension.                                                                                                                                       |          |
-| `$AC_APPDOME_CERTIFICATES_PASS`     | iOS Certificate Password.                                                                                                                                                                          | Required |
+| `$AC_APPDOME_CERTIFICATES_PASS`     | iOS Certificate Password.                                                                                                                                                                          | Optional |
 
 ### Output Variables
 

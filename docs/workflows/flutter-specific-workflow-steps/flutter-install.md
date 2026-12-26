@@ -49,6 +49,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 | Variable Name                 | Description                                    | Status 			|
 |-------------------------------|------------------------------------------------|------------------|
 | `$AC_SELECTED_FLUTTER_VERSION`| Specifies the Flutter version to install. Defaults to: `stable`. The version you set in the [Configuration](/build/platform-build-guides/building-flutter-applications#build-configuration-for-flutter-ios-applications) section will override this setting. | Optional |  
+| `$AC_FLUTTER_STORAGE_BASE_URL` | Specifies the base URL of the Flutter release archives. If it is empty, the step uses the `FLUTTER_STORAGE_BASE_URL` environment variable, and then `https://storage.googleapis.com`. Set it to an internal mirror to install Flutter without internet access. | Optional |
 
 :::caution
 

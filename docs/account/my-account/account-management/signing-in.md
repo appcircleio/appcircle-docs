@@ -14,7 +14,7 @@ The **Signing In** section allows you to manage how you access your account. You
 
 ## Basic Authentication
 
-Your account is protected by a password, which you can update at any time.
+Your account is protected by a password, which you can update at any time. Changing the password is not available while you are signed in with SSO or LDAP; sign out and sign in with your password first.
 
 - **Password**: Sign in by entering your account password.
 - **Created**: Displays the date and time when the password was last set or updated.

@@ -1,10 +1,11 @@
 ---
-title: How to Share Files Between Build Profiles 
+title: How to Share Files Between Build Profiles
 description: Learn to share files between build profiles efficiently. Enhance collaboration and streamline your development process with our guide.
 tags: [pipelines, data sharing, cache pull, cache push, efficiency]
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
+import CacheDeprecationBranch from '@site/docs/workflows/common-workflow-steps/build-cache/\_cache-deprecation-branch-based.mdx';
 
 
 # How to Share Files Between Build Profiles
@@ -23,11 +24,7 @@ To share cache between Build Profiles, the [**Cache Pull**](/workflows/common-wo
 
 :::
 
-:::caution
-
-As an example, **master** and **development** branches were used, but you can apply the same operations to different branches.
-
-:::
+<CacheDeprecationBranch />
 
 :::danger
 
@@ -49,16 +46,24 @@ You can find detailed information about the Appcircle organizational structure i
 
   <Screenshot url='https://cdn.appcircle.io/docs/assets/BE2911-buildPull_v2.png' />
 
-4. When the [**Cache Pull**](/workflows/common-workflow-steps/build-cache/cache-pull) step is entered, the **cache label** parameter is encountered, which is set as `$AC_BUILD_PROFILE_ID/$AC_GIT_BRANCH/cache` by default. Here, the value of `$AC_BUILD_PROFILE_ID` needs to be updated because a different profile is being used. To accomplish this, the build profile ID of the **`Appcircle Team`** where the files were cached will be used. This ID can be found directly at the **Appcircle URL**. For example, in the URL `my.appcircle.io/build/detail/edc136b9-85fc-4e0a-aa7c-602375a84f64`, `edc136b9-85fc-4e0a-aa7c-602375a84f64` represents the build profile ID. After setting the profile ID, the `$AC_GIT_BRANCH` value that was cached in the previous profile, **`Appcircle Team`**, is specified, which is set to the **development** branch. Consequently, the **cache label** parameter will appear as `edc136b9-85fc-4e0a-aa7c-602375a84f64/development/cache`.
+4. Open the [**Cache Pull**](/workflows/common-workflow-steps/build-cache/cache-pull) step. The **Cache Label** input is set to `$AC_BUILD_PROFILE_ID/cache` by default, which points to the cache of the current build profile. To read the cache of the **`Appcircle Team`** build profile instead, replace `$AC_BUILD_PROFILE_ID` with the build profile ID of **`Appcircle Team`**.
 
-	<Screenshot url='https://cdn.appcircle.io/docs/assets/BE2911-buildPullLabel_v2.png' />
+   You can find the build profile ID in the Appcircle URL. For example, in the URL `my.appcircle.io/build/detail/edc136b9-85fc-4e0a-aa7c-602375a84f64`, the build profile ID is `edc136b9-85fc-4e0a-aa7c-602375a84f64`. The **Cache Label** input then becomes `edc136b9-85fc-4e0a-aa7c-602375a84f64/cache`.
 
-5. After this parameter change, the CocoaPods dependencies that were cached in the **development** branch of the **`Appcircle Team`** build profile will be automatically pulled to the **master** branch of **`Appcircle Team 2`** and used directly in the pipeline.
+   <Screenshot url='https://cdn.appcircle.io/docs/assets/BE2911-buildPullLabel_v2.png' />
+
+   :::info
+
+   The **Cache Label** of the **Cache Pull** step must match the **Cache Label** of the **Cache Push** step in the **`Appcircle Team`** build profile, with only `$AC_BUILD_PROFILE_ID` replaced. If that **Cache Push** step uses [branch-based caching](/workflows/common-workflow-steps/build-cache/how-to-configure-branch-based-caching), for example `$AC_BUILD_PROFILE_ID/$AC_BUILD_BRANCH_ID/cache`, also replace `$AC_BUILD_BRANCH_ID` with the ID of the **`Appcircle Team`** branch whose cache you want to read.
+
+   :::
+
+5. After this change, the **Cache Pull** step in the **`Appcircle Team 2`** build profile downloads the CocoaPods dependencies that the **`Appcircle Team`** build profile cached, and the pipeline uses them directly.
 
 	<Screenshot url='https://cdn.appcircle.io/docs/assets/BE2911-buildCacheSuccess_v2.png' />
 
 :::danger
 
-When sharing cache files between **Build Profiles**, please make sure that you spell your build profile ID and branch names correctly and use the [**Cache Push**](/workflows/common-workflow-steps/build-cache/cache-push) and [**Cache Pull**](/workflows/common-workflow-steps/build-cache/cache-pull) steps correctly in each profile. 
+When sharing cache files between **Build Profiles**, make sure that the build profile ID in the cache label is correct and that you use the [**Cache Push**](/workflows/common-workflow-steps/build-cache/cache-push) and [**Cache Pull**](/workflows/common-workflow-steps/build-cache/cache-pull) steps correctly in each profile.
 
 :::

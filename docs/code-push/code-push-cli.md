@@ -75,7 +75,6 @@ In addition, all necessary parameters for aplication can be found in table below
 | `appcircle-code-push app remove`   | Deletes an existing CodePush app from your account.                |
 | `appcircle-code-push app rename`   | Changes the name of an existing CodePush app.                      |
 | `appcircle-code-push app list`     | Displays a list of all CodePush apps associated with your account. |
-| `appcircle-code-push app transfer` | Transfers ownership of an app to another user or organization.     |
 
 ### Adding a Deployment Channel in Appcircle
 
@@ -123,8 +122,8 @@ The table below summarizes the parameters used in this `release-react` command:
 | `MyAppName`              | The name of the app you registered via CodePush CLI.                                                          |
 | `ios` or `android`       | The target platform (`ios` or `android`).                                                                     |
 | `-d <DeploymentChannel>` | The deployment channel to which the update will be released.                                                  |
-| `--targetBinaryVersion`  | The binary version of the app that this CodePush release is compatible with (e.g `1.0.0`).                    |
-| `--rollout`              | The percentage of users that will receive the update (e.g., `50` for 50%).                                    |
+| `--targetBinaryVersion`  | The binary version of the app that this CodePush release is compatible with. Use an exact `x.y.z` version, such as `1.0.0`. |
+| `--rollout`              | The percentage of users that will receive the update (e.g., `50` for 50%). A new release is refused while the previous release in the channel is below 100%. |
 | `--mandatory`            | Marks the update as mandatory; users will be forced to update immediately.                                    |
 | `--disabled`             | Disables the release so it won’t be delivered to any devices.                                                 |
 | `--description`          | A short note describing the content of the release.                                                           |

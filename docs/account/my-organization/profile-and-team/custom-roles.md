@@ -93,6 +93,8 @@ Permissions granted through a custom role also apply to any sub-organizations, t
 
 :::note
 Even if a custom role includes owner-like scopes, changes to Owner membership or Owner role assignments are always restricted to users who already have the Owner role.
+
+A Manager cannot create, update, delete, or assign a custom role that contains Owner-only scopes.
 :::
 
 :::info 

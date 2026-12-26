@@ -14,9 +14,9 @@ The **Retention Period** feature allows you to define how long Appcircle should 
 ## Overview
 
 - **Starter Organizations** use default retention settings and **cannot modify** retention rules.  
-  By default, all artifacts are automatically removed **every month**.
+  By default, artifacts older than **30 days** are removed automatically.
 
-- **Enterprise Organizations** can **fully customize** the retention rules for each module.  
+- **Enterprise Organizations** can **fully customize** the retention rules for each module. A new Enterprise organization starts with a retention period of **2 years** for each module.  
   Available retention periods include:
     - **1 week**
     - **1 month**
@@ -35,7 +35,7 @@ The **Build** section provides advanced artifact cleanup rules:
 Automatically removes artifacts generated from **successful builds** that are older than the configured retention period.
 
 #### Delete Failed Build Artifacts  
-Deletes artifacts produced by **failed builds** that exceed the retention period.
+Deletes artifacts produced by **failed**, **canceled**, and **timed-out** builds that exceed the retention period.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE7404-8_v2.png' />
 
@@ -51,9 +51,10 @@ Example: Keep all `.ipa` files while deleting other formats.
 
 :::info Build Retention Rules
 - **Delete Artifacts Matching the Keyword** and **Keep Artifacts Matching the Keyword** cannot contain the same values.
-- Both fields cannot be empty at the same time, Appcircle will **not delete any build artifacts**.
+- Both fields cannot be empty at the same time; the settings cannot be saved.
 - **Delete Artifacts Matching the Keyword** setting cannot be empty.
 - Only **Keep Artifacts Matching the Keyword** can be empty if you would like to delete all build artifacts or just some specific file types.
+- When all artifacts of a build are deleted, the build itself and its build log are deleted as well.
 :::
 
 :::tip Build Activity Log
@@ -84,14 +85,17 @@ Please note that if a Testing Distribution profile has **Distribution Link** opt
 Automatically deletes artifacts within the Publish to Stores module profiles that are older than the retention period.
 
 #### Keep if Marked as RC
-When enabled, preserves artifacts marked as **Release Candidate (RC)** even if they exceed the retention period.
+When enabled, preserves artifacts marked as **Release Candidate (RC)** even if they exceed the retention period. This option is enabled by default.
 
 #### Keep if Published to Store
 Retains artifacts already **released to stores** such as:
  - Apple App Store
+ - TestFlight
  - Google Play Store
  - Huawei AppGallery
  - Microsoft Intune
+
+This option is disabled by default.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE7404-4_v2.png' />
 

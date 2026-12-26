@@ -34,6 +34,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 
 | Variable Name                            | Description                         | Status           |
 |-------------------------------|------------------------------------------------|------------------|
+| `$AC_FIREBASE_EXPORT_ALL` | Specifies whether to export all debug symbols, including the debug symbols of frameworks. The default value is `YES`. To export only the debug symbols of the app, set it to `NO`. | Required |
 | `$AC_FIREBASE_PLIST_PATH`         | The path of the **GoogleService-InfoPlist** file must be defined. In the project, wherever your GoogleService-InfoPlist file is, type that path directly without any characters at the beginning. Appcircle will automatically fill the beginning of the path with the repository path. For example, **`GoogleService-InfoPlist`** or **`services/GoogleService-InfoPlist`**.  | Required |
 | `$AC_FIREBASE_CRASHLYTICS_PATH`               | This path parameter specifies the path of the generated dSYM file.  | Required |
 

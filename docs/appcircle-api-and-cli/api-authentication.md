@@ -31,10 +31,10 @@ First generate a PAT using the Auth API with the Personal Access Key specified a
 curl -X POST "https://auth.appcircle.io/auth/v3/token" -H  "accept: application/json" -H  "Content-Type: application/x-www-form-urlencoded" -d "personalAccessKey=your_access_key"
 ```
 
-Then use the generated token specified as "Auth-Token-Goes-Here":
+Then send the `access_token` value from the response as a Bearer token, specified as "Auth-Token-Goes-Here":
 
 ```bash
-curl -X GET "https://api.appcircle.io/distribution/v2/profiles" -H  "accept: application/json" -H  "Authorization: Auth-Token-Goes-Here"
+curl -X GET "https://api.appcircle.io/distribution/v2/profiles" -H  "accept: application/json" -H  "Authorization: Bearer Auth-Token-Goes-Here"
 ```
 
 :::warning Personal API Token Renamed

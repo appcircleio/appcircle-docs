@@ -74,7 +74,7 @@ Select the back arrow to return to the app list, where the shared binaries for t
 
 :::info
 
-Beta channel users have access to both Live and Beta applications, while Live users can only view Live versions.
+With static login, Beta channel users have access to both Live and Beta applications, while Live users can only view Live versions. With SSO or LDAP login, each channel is checked on its own: users see Beta versions only if they are listed under Beta access, and Live versions if they are listed under Live access or Live access is not configured.
 
 :::
 

@@ -200,7 +200,7 @@ Use the **Message to testers** field to add release notes or testing instruction
 
 :::caution Expired Binaries
 
-A version whose signing certificate has expired cannot be shared, and its download button is disabled on the Testing Portal.
+A version whose signing certificate has expired cannot be shared, and the Testing Portal does not show an **Install** button for it.
 
 :::
 
@@ -234,7 +234,7 @@ After signing in, testers see the versions shared with them with their release n
 ### Installing on iOS and Android
 
 - **iOS**: Open the portal in Safari on the device and tap **Install**. For enterprise-signed apps, go to **Settings** > **General** > **VPN & Device Management** and trust the developer certificate before opening the app. The portal shows this guidance for enterprise builds.
-- **Android**: Tap **Download**, open the `.apk`, and allow installing unknown apps for the browser when prompted.
+- **Android**: Tap **Install**, open the `.apk`, and allow installing unknown apps for the browser when prompted.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE-4071-enterprise.png' />
 
@@ -291,9 +291,9 @@ Profiles, testing groups, and testers can also be managed from the CLI (`appcirc
 
 The file is validated and parsed before it is added to the profile. Make sure it is a valid, signed `.ipa`, `.apk`, or `.aab`, and that it is not corrupted. If **Bundle/Package Identifier Validation** is enabled, the binary's identifier must exactly match the identifier locked on the profile.
 
-### Why does the Testing Portal say no compatible package was found?
+### Why does the Testing Portal say there is no version for my platform?
 
-The tester's device platform does not match the versions shared with them, for example an Android tester opening a profile with only iOS versions shared. Share a version for the tester's platform. An `.aab` that was not converted to `.apk` cannot be installed either; enable **Convert AAB to APK** in [Auto Re-sign](/testing-distribution/resigning-binaries#auto-re-sign).
+The Testing Portal shows **No Android version** (or **No iOS version**) when the tester's device platform does not match the versions shared with them, for example an Android tester opening a profile with only iOS versions shared. Share a version for the tester's platform. An `.aab` that was not converted to `.apk` cannot be installed either; enable **Convert AAB to APK** in [Auto Re-sign](/testing-distribution/resigning-binaries#auto-re-sign).
 
 ### Why can't a tester install the iOS app?
 

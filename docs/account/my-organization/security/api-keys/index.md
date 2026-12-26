@@ -19,7 +19,7 @@ To generate a new API key:
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE6601-api4_v2.png' />
 
-**2.** Enter a name for your API key and select an expiry date.  
+**2.** Enter a name for your API key and select an expiry date. The name can contain only letters and digits, must be at most 20 characters long, and must be unique in the organization.  
 *Note: The expiry date and API key name cannot be modified after creation.*
 
 :::info Expiry Date

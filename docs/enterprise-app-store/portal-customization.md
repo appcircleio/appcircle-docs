@@ -16,7 +16,7 @@ The Customization feature allows you to tailor the login page and the header of 
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE5909-eas1_v3.png' alt='Enterprise App Store Customize page with the login preview' />
 
-- **Logo**: Replace the default logo with your company’s logo to reinforce brand recognition. Drag a `.png` or `.jpg` file onto the upload area, or select **Browse**. The current logo is shown next to the upload area.
+- **Logo**: Replace the default logo with your company’s logo to reinforce brand recognition. Drag a `.png`, `.jpg`, or `.webp` file of up to 1 MB onto the upload area, or select **Browse**. The current logo is shown next to the upload area.
 - **Store header**: Choose where the logo and the store title sit at the top of the Enterprise Portal: **Default**, **Title left**, or **Title centre**.
 - **Store title**: Personalize the title shown on the login page and at the top of the Enterprise Portal. You can update it to include your company name or any other relevant text that suits your brand.
 - **Colors**: Customize the color scheme of your portal to reflect your brand’s unique palette:

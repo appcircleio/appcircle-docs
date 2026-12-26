@@ -27,12 +27,18 @@ To use this feature, you need to upload the bundle file you created as a `.zip` 
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE6380-newReleaseDetails_v2.png' />  
 
-- **App Version:** Specifies which app version the update is targeted for. Make sure it matches the version defined in your project settings.
+- **App Version:** Specifies which app version the update is targeted for. Use an exact `x.y.z` version, such as `1.0.0`, that matches the version defined in your project settings.
 - **Release Note:** A description of the changes or improvements included in this release. This helps users and team members understand what the update contains.
 - **Package Diff:** When enabled, users will download only the changed files instead of the full package, reducing update size and speeding up installation.
 - **Mandatory Update:** When enabled, users are required to install the update immediately upon app launch.
 - **Disable:** Disables the current release, making it unavailable to users, even if it was previously deployed.
 - **Rollout Percentage:** Defines what percentage of users who will receive the update initially. This allows for a gradual rollout and safer deployments.
+
+:::caution Partial Rollouts
+
+While the latest release in a channel is enabled and below 100% rollout, you cannot upload a new release to that channel or promote a release into it. Increase the rollout to 100% or disable the release first. Promoted releases are always delivered at 100%.
+
+:::
 
 ## Managing Versions
 
@@ -63,7 +69,7 @@ This option allows you to view all the information and configuration details of 
 
   - **Released on:** Displays the exact date and time when this release was created.
   - **Channel:** Indicates the deployment channel (e.g., Staging or Production) to which this release belongs.
-  - **Release Method:** Shows whether the release was uploaded manually, promoted from another channel, or generated automatically by the Build Module.
+  - **Release Method:** Shows how the release was created: **Upload**, **Promote** (from another channel), or **Rollback**. Releases sent from the Build module are shown as **Upload**.
   - **Target Version:** Specifies the binary version of the app that this release is compatible with.
   - **Size:** The file size of the update bundle, giving users an idea of the download footprint.
   - **Mandatory:** States whether this update must be installed immediately by users or can be skipped.
@@ -83,7 +89,7 @@ Use this action to promote a release from one deployment channel to another, suc
   - **Description:** A brief note explaining the purpose of this promotion or summarizing the changes included in the release.
 
 ### Rollback
-This action reverts your app to the previous stable CodePush version in case of issues with the latest update. You can also roll back to any specific version if needed.
+This action reverts your app to the release just before the latest one in case of issues with the latest update. You can also roll back to a specific earlier release, as long as it targets the same app version. The rollback is published as a new release in the channel.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE6122-rollback_v2.png' />
 
@@ -110,9 +116,9 @@ Similarly, if an update was initially published as optional but later marked as 
 
 :::info Rollout Percentage
 
-The rollout percentage distributes updates randomly across devices based on the specified percentage. It is not possible to determine exactly which devices will receive the update.
+The rollout percentage selects devices based on their device ID, so the share is approximate. A device that is selected for a release stays selected, and a device that is not selected keeps getting the same result for that release.
 
-For example, if you release an update with a 70% rollout percentage, 7 out of 10 devices with the app installed will receive the update at random. The remaining 3 devices will not get the update.
+For example, if you release an update with a 70% rollout percentage, about 7 out of 10 devices with the app installed will receive the update. The remaining devices will not get it until you increase the rollout.
 
 :::
 

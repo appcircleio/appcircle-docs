@@ -123,7 +123,7 @@ To generate your iOS certificates, simply fill in your details and Appcircle wil
 
 ### Uploading P12 Certificate
 
-To upload your Apple Certificate, click **Add new**, select **Upload certificate bundle (.p12)** and upload your pre-obtained Apple Certificate file.
+To upload your Apple Certificate, click **Add new**, select **Upload certificate bundle (.p12)** and upload your pre-obtained Apple Certificate file. The `.p12` file can be at most 1 MB.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/02-02-Upload-iOS-Certificates_v2.png' />
 

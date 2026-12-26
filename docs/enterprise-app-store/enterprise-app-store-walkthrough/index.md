@@ -57,7 +57,7 @@ Go to **Enterprise App Store** > **Settings** to configure the portal.
 Select how users sign in to the Enterprise Portal:
 
 - **None**: Users enter the portal without credentials.
-- **Static Login**: A single username and password for all users.
+- **Static Login**: One username and password for the Beta channel and another for the Live channel. The two usernames must be different.
 - **SSO Login**: Users sign in with your identity provider (Enterprise plans).
 - **LDAP Login**: Users sign in with their LDAP credentials (Enterprise plans). Multiple LDAP connections and two-factor authentication (2FA) are supported.
 
@@ -107,13 +107,13 @@ For your first app, select **Add a new app**. When at least one profile exists, 
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE-4225-upload1_v2.png' />
 
-Choose your `.ipa`, `.apk`, or `.aab` file and click **Upload**.
+Choose your `.ipa`, `.apk`, or `.aab` file and click **Upload**. The file can be at most 2 GB.
 
 <Screenshot url='https://cdn.appcircle.io/docs/assets/BE-4225-upload2_v2.png' />
 
 :::caution
 
-The bundle or package identifier must match the profile, and the version or build number must differ from the versions already in the profile.
+The version or build number must differ from the versions already in the profile. A binary with a different bundle or package identifier can be uploaded, for example to re-sign it, but it cannot be published until its identifier matches the profile.
 
 :::
 
@@ -179,6 +179,7 @@ The **Manage Access** tab defines who can see the versions published to the **Be
 
 - If **Beta** channel access is not configured, beta versions are not visible to anyone.
 - If **Live** channel access is not configured, live versions are visible to everyone who can sign in to the portal.
+- Each channel is checked on its own. Once **Live** access is configured, a user listed only under **Beta** does not see live versions.
 
 Manage Access requires **SSO** or **LDAP** authentication. For group-based access, see [Store SSO Authorization](/account/my-organization/security/authorization/store-sso-authorization).
 
@@ -256,7 +257,7 @@ Users open the portal URL or a distribution link and sign in with the portal's a
 
 ### App List and App Details
 
-After signing in, users see the apps available to them with their channel. Users with Beta access see both Beta and Live versions, while other users see only Live versions. Users can search the list and sort it by version or date. Selecting an app shows its latest version with details, release notes, size, and binary tags.
+After signing in, users see the apps available to them with their channel. With static login, the Beta credentials show both Beta and Live versions, and the Live credentials show only Live versions. With SSO or LDAP login, users see Beta versions if they are listed under Beta access, and Live versions if they are listed under Live access or Live access is not configured. Without authentication, everyone sees both channels. Users can search the list and sort it by version or date. Selecting an app shows its latest version with details, release notes, size, and binary tags.
 
 <Screenshot url="https://cdn.appcircle.io/docs/assets/BE-4225-newmobile_v2.png" />
 
@@ -311,11 +312,11 @@ The profile ID is shown in the **Config** tab of the profile settings. Ready-to-
 
 ### Why can't I upload a new version to an existing profile?
 
-The bundle or package identifier of the binary must match the profile, and its version or build number must differ from the versions already in the profile. Increase the build number or version code and upload again.
+Its version or build number must differ from the versions already in the profile. Increase the build number or version code and upload again. A different bundle or package identifier does not block the upload, but it blocks publishing.
 
 ### Why can't users see the version I published to Beta?
 
-Beta versions are visible only to the users and groups listed under Beta channel access in [Manage Access](#manage-access). If no Beta access is configured, nobody can see beta versions.
+Beta versions are visible only to the users and groups listed under Beta channel access in [Manage Access](#manage-access). With SSO or LDAP login, nobody can see beta versions if no Beta access is configured. With static login, use the Beta credentials.
 
 ### Why can't a user install the iOS app?
 

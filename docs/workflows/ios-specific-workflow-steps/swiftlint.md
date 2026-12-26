@@ -45,7 +45,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 |-------------------------------|------------------------------------------------|--------|
 | `$AC_REPOSITORY_DIR`         | Specifies the cloned repository directory. | Required |
 | `$AC_LINT_PATH`               | This is the path of SwiftLint dependency. It comes from the Xcode Build Phase section. | Optional |
-| `$AC_LINT_RANGE`              | With the Range option, you can run SwiftLint on your entire project or only on changes in PR. Default is **all**. | Optional |
+| `$AC_LINT_RANGE`              | With the Range option, you can run SwiftLint on your entire project or only on changes in PR. Default is **all**. | Required |
 | `$AC_LINT_CONFIG`             | Specifies the linting configuration file. For example: `/.swiftlint.yml` | Optional |
 | `$AC_LINT_REPORTER`           | You can change the report type with the `Reporter Format` option. This option supports extensions such as **`html`**, **`json`**, **`junit`**, etc. The default is **Xcode**. | Optional |
 | `$AC_LINT_STRICT`             | If there is a failure in the running lint, you can break the pipeline with the **Strict** option. The default value is `NO`. | Optional |

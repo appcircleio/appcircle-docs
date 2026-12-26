@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 # Testing Portal LDAP Settings
 
 This document serves as a helpful guide for setting up and managing LDAP (Lightweight Directory Access Protocol) login integration within our organizational system.
-Whether you're new to LDAP or looking to streamline your authentication process, this document provides step-by-step instructions to ensure a smooth setup and management experience.
+Whether you're new to LDAP or looking to streamline your authentication process, this document provides step-by-step instructions to ensure a smooth setup and management experience. This configuration can only be created in the root organization, not in a sub-organization.
 
 To get started, go to **Organization** > **Security** and select **Testing Portal LDAP login** under **Authentication** to open its side panel.
 From there, you'll be guided through the process of creating LDAP configurations, including filling in the necessary details and enabling Two Factor Authentication (2FA) for added security.

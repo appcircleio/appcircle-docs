@@ -22,7 +22,7 @@ Google Service Account is required to upload your binary to Google Play Store. T
 
     :::danger
 
-    Skipping this step will result in your JSON being rejected by Appcircle because it will not have access to the project.
+    Skipping this step does not stop Appcircle from saving the JSON key, but the Google Play publish steps will fail because the key cannot call the Google Play Android Developer API.
 
     :::
 
@@ -181,4 +181,4 @@ No, for security reasons, you cannot download the JSON file you uploaded to Appc
 
 **Why cannot I save the JSON after uploading it?**
 
-You might have missed the first step. Please ensure that you have enabled the Service Account.
+Appcircle checks the file when you save it. Upload the unmodified JSON key of a Google Cloud service account (`"type": "service_account"` with `client_email` and `private_key`), and make sure the key is still active in Google Cloud.

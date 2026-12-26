@@ -49,8 +49,8 @@ With **warn**, the build status does not change, so check the build log for the 
 
 | Variable Name                    | Description                                    | Status                    |
 |----------------------------------|------------------------------------------------|--------------------------|
-| `$AC_ANALYZER_SOURCE_PATH`       | Full path of the **APK**, **AAB** or **IPA** file. Don't change it to use default artifacts. This path will be generated after the build steps. | Required |
-| `$AC_ANALYZER_FILESIZE_THRESHOLD`| File size threshold of the artifacts in megabytes. Enter **0** to disable the check. The default variable is **200MB**. | Required |
+| `$AC_ANALYZER_SOURCE_PATH`       | Full path of the **APK**, **AAB** or **IPA** file. Don't change it to use default artifacts. This path will be generated after the build steps. | Optional |
+| `$AC_ANALYZER_FILESIZE_THRESHOLD`| File size threshold of the artifacts in megabytes. Enter **0** to disable the check. The default variable is **200MB**. | Optional |
 | `$AC_ANALYZER_FILESIZE_ACTION`   |  Specifies whether to write a warning to the build log or fail the step if the threshold limit is exceeded. The options are **warn** and **fail**, with the default being **warn**. | Optional |
 
 :::caution

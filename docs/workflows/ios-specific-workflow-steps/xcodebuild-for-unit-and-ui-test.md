@@ -39,7 +39,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 | `$AC_OUTPUT_DIR_PATH`         | Specifies the path for outputs for generated artifacts. | Required |
 | `$AC_SCHEME`                  | Specifies the project scheme for build. If you filled in `Config => Build Schema` in the Configuration, this variable comes from [Configuration](/build/platform-build-guides/building-ios-applications#build-configuration). | Required |
 | `$AC_ARCHIVE_FLAGS`           | Specifies the extra xcodebuild flag. For example: **`-quiet`** | Optional |
-| `$AC_PROJECT_PATH`            | Specifies the project path. For example: **`./appcircle.xcodeproj`**. This variable comes from [Configuration](/build/platform-build-guides/building-ios-applications#build-configuration). | Optional |
+| `$AC_PROJECT_PATH`            | Specifies the project path. For example: **`./appcircle.xcodeproj`**. This variable comes from [Configuration](/build/platform-build-guides/building-ios-applications#build-configuration). | Required |
 | `$AC_CONFIGURATION_NAME`      | You can build your project with any configuration you want. Specify the configuration as hard-coded. Appcircle will automatically add this configuration to the xcodebuild command. For example; **`Debug`** | Optional |
 | `$AC_COMPILER_INDEX_STORE_ENABLE`| You can disable indexing during the build for a faster build. The default value is **`No`**. | Required |
 | `$AC_TEST_OS_VERSION`         | Specify the test OS version. The default value is `latest`. User can use different OS version. For example: `16.3`. | Required |

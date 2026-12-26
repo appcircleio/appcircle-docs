@@ -40,6 +40,7 @@ This step contains some input variable(s). It needs these variable(s) to work. T
 | `$AC_CONVERT_FILE_NAME`       | The name of the converted test result file. This will be the new filename for the result file. | Required |
 | `$AC_CONVERT_TYPE`            | Specify the convert-type option. Which type should it be converted to? The options are `XML` and `HTML`. The default value is `XML`. | Required |
 | `$AC_INCLUDE_COVERAGE`        | If set to `Yes`, it will include the coverage result in the converted file. The default value is `No`. | Required |
+| `$AC_XCRESULTPARSER_BASE_URL` | Specifies the base URL of the xcresultparser release downloads. If it is empty, the step uses `https://github.com/a7ex/xcresultparser/releases/download`. Set it to an internal mirror to install the tool without internet access. The step skips the download when xcresultparser is already on the `PATH`. | Optional |
 
 
 ### Output Variables

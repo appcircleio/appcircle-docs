@@ -27,7 +27,7 @@ Upload your readily available keystore file along with the password(s).
 
 :::info
 
-Only files with .keystore extension can be uploaded.
+Only files with .keystore extension can be uploaded. The file can be at most 1 MB.
 
 :::
 

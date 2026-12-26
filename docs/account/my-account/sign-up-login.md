@@ -25,7 +25,7 @@ Fill in the required information and verify your email address. Follow the instr
 
 :::caution
 
-You cannot use common and disposable email domains for registration; instead, please register using your company email account.
+You cannot use common and disposable email domains for registration; instead, please register using your company email account. Email addresses that contain a `+` sign are not supported.
 
 :::
 
