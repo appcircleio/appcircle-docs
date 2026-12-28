@@ -26,6 +26,6 @@ Appcircle supports a wide variety of AI assistants across multiple vendors for q
 
 ## [AI Insights](/appcircle-ai/ai-insights)
 
-Understand the Build Insights Report: health and trends, root cause, workflow quality, artifact health, queue time, and CI maturity scoring from the `get_build_insights_report` MCP tool.
+Get a Build Insights Report that scores your CI health and shows what to fix first, across Overview, Stability, Maturity, Duration, and Security tabs, from the `get_build_insights` MCP tool.
 
 <ContentRef url="/appcircle-ai/ai-insights">AI Insights</ContentRef>

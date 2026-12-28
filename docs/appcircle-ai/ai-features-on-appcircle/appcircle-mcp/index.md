@@ -125,7 +125,8 @@ For most users, connecting to the remote host is the fastest way to get started 
 | `get_build_history_report` | Get build history report with pagination and optional filters (date range, build profile, organization). | Read |
 | `get_build_queue_waiting_report` | Get the build queue waiting report with pagination and optional date range filters. | Read |
 | `get_build_activity_log` | Get the build activity log (workflow and profile changes, CodePush releases, and more) with pagination and filters. | Read |
-| `get_build_insights_report` | Get an aggregated Build Insights Report over build history: health snapshot and trends, root cause, artifact health, workflow quality, queue time, and maturity assessment. Defaults to the last 30 days; supports optional date range, section filtering, and sub-organization scope. See [Build Insights](/appcircle-ai/ai-insights/build-insights) for the full metric reference. | Read |
+| `get_build_insights` | Get the Build Insights Report over build history: a CI health score with Overview, Stability, Maturity, Duration, and Security tabs. Defaults to the last 30 days; supports an optional date range of up to 90 days, tab filtering, and sub-organization scope. See [Build Insights](/appcircle-ai/ai-insights/build-insights) for the full metric reference. | Read |
+| `get_build_insights_report` | Deprecated: replaced by `get_build_insights` and may be removed in a future release. Returns the previous Build Insights Report. | Read |
 | `get_signing_report` | Get signing report with pagination and optional filters (date range, organization, OS, build status). | Read |
 | `get_signing_activity_log` | Get the signing activity log (certificate, provisioning profile, and keystore expiry notices) with pagination and filters. | Read |
 | `get_distribution_app_version_report` | Get daily usage report for distributed app versions with pagination and filters (date range, profile, OS, organization). | Read |
