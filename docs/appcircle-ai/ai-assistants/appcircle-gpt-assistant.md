@@ -21,7 +21,7 @@ The plugin registers the [Appcircle MCP Server](/appcircle-ai/ai-features-on-app
 | Skill | Purpose |
 |-------|---------|
 | `appcircle-assistant` | Answers Appcircle questions using official sources (`docs.appcircle.io` and `appcircle.io`) |
-| `build-insights-report` | Renders a visual Build Insights Report (health & trends, root cause, workflow quality, artifact health, queue time, and CI maturity) from the `get_build_insights_report` MCP tool. See [Build Insights](/appcircle-ai/ai-insights/build-insights) for the full metric reference |
+| `build-insights-report` | Renders a visual Build Insights Report (CI health score with Overview, Stability, Maturity, Duration, and Security tabs) from the `get_build_insights` MCP tool. See [Build Insights](/appcircle-ai/ai-insights/build-insights) for the full metric reference |
 
 MCP tools are available in Codex. Installing the plugin in the ChatGPT desktop app gets you the skills, not the MCP tools.
 
