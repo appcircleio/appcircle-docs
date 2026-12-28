@@ -16,6 +16,22 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 # Latest Release Notes
 
+## 4.1.6 - 2026-12-26 <PatchBadge/>
+
+Patch for [4.1.0](#4-1-0)
+
+- <ImprovementTag/> [Build](/build/build-environment-variables#adding-a-description-and-an-expiry-date) and [Publish](/publish-to-stores-module/publish-variables#how-to-add-a-description-and-an-expiry-date) environment variables now support an optional description and expiry date. Expired variables are not passed to build and publish flows, and a warning is written to the log. <EnvironmentVariablesBadge/> <BuildBadge/>
+- <ImprovementTag/> Organizations can now get a notification when an environment variable is about to expire and when it has expired. <EnvironmentVariablesBadge/> <BuildBadge/> <PublishBadge/> <CloudBadge/>
+- <ImprovementTag/> [Pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#pre-submission-checks) now also check the required store metadata fields and their character limits. Checks that could not be completed are listed with the reason. <PublishBadge/> <CloudBadge/>
+- <ImprovementTag/> [Pre-submission checks](/publish-to-stores-module/publish-information/marking-release-candidates#pre-submission-checks) now run only for publish profiles that are connected to App Store Connect or Google Play Console, and only for binaries uploaded with 4.1.0 or later. <PublishBadge/> <CloudBadge/>
+- <ImprovementTag/> [The Marathon Cloud](/workflows/common-workflow-steps/marathon-cloud) step now lets you select the CLI version. It no longer writes the API key to the build log, supports run names with spaces and special characters, and detects the platform from the app file. Requires Marathon Cloud 1.0.3. <BuildIntegrationsBadge/> <CloudBadge/>
+- <ImprovementTag/> The [Send to Huawei AppGallery](/publish-integrations/android-publish-integrations/publish-to-huawei-appgallery) step now installs its fastlane plugin from the configured gem source, so it works on runners that use a gem mirror and cannot reach `rubygems.org`. Requires Send to Huawei AppGallery 1.1.2. <PublishIntegrationsBadge/> <CloudBadge/>
+- <ImprovementTag/> The [Appcircle MCP Server](/appcircle-ai/ai-features-on-appcircle/appcircle-mcp) has a new `get_build_insights tool`, which returns the metrics of the new Build Insights design. It replaces `get_build_insights_report`, which is now deprecated. <CloudBadge/>
+- <FixTag/> An issue has been fixed where a newly created branch could disappear from the branch list of a build profile after a repository refresh. <BuildBadge/> <CloudBadge/>
+- <FixTag/> An issue has been fixed where large uploads in the Send to Huawei AppGallery step could fail with `Connection reset by peer` on networks that close idle connections. <PublishIntegrationsBadge/> <CloudBadge/>
+- <FixTag/> An issue has been fixed where the alias of an Enterprise App Store SAML SSO provider could be edited after the provider was saved. <EnterpriseStoreBadge/> <AccountBadge/> <CloudBadge/>
+- <FixTag/> An issue has been fixed where the `get_store_profile_details` tool of the Appcircle MCP Server returned no app versions. <CloudBadge/>
+
 ## 4.1.5 - 2026-12-21 <PatchBadge/>
 
 Patch for [4.1.0](#4-1-0)
