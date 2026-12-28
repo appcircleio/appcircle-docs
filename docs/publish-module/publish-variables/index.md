@@ -41,6 +41,39 @@ Publish Variables are key-value pairs that can be used to store configuration se
    - Once added, the new variable will appear in the list of Publish Variables.
    - Ensure that the details are correct and the variable is saved properly.
 
+## How to Add a Description and an Expiry Date
+
+Each publish variable has two optional fields: **Description** and **Expiry date**. A description tells your team what the variable is for. An expiry date helps you keep track of values that must be renewed, such as tokens, passwords, and certificates.
+
+Both fields are available for **Text**, **Secret**, and **File** variables. They are not part of the form that adds a variable, so add the variable first and then edit it:
+
+1. Select the three dots icon in the **Actions** column of the variable, then select **Edit**.
+2. Enter a **Description** of up to 255 characters. The counter below the field shows how many characters you have used.
+3. Select an **Expiry date** and an hour. The date must be in the future, and the time is in your local time zone.
+4. Select **Save**.
+
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-11597-publish-edit-variable.png' alt='Description and Expiry date fields in the edit panel of a publish variable' />
+
+To remove the expiry date, select the **X** button next to it and save the variable.
+
+The description appears under the key in the variable list. If it is too long to fit, hover over it to read the full text. A badge next to the key shows the expiry status:
+
+| Badge             | Meaning                                                  |
+|-------------------|----------------------------------------------------------|
+| **Expiring soon** | The variable expires in less than 7 days.                |
+| **Expired**       | The expiry date has passed.                              |
+| No badge          | The variable has no expiry date, or it is not close yet. |
+
+Hover over a badge to see the exact expiry date and time.
+
+<Screenshot url='https://cdn.appcircle.io/docs/assets/BE-11597-publish-variable-list.png' alt='Publish variables with descriptions and expiry badges in the variable list' />
+
+:::warning Expired Variables Are Not Available in Publish Flows
+After the expiry date passes, the variable is no longer passed to the publish flow. The publish flow still runs, but any step that needs the variable can fail. To use the variable again, set a new expiry date or remove the current one.
+:::
+
+Appcircle can notify you when a variable is about to expire and when it has expired. To receive these notifications, configure the [organization notifications](/account/my-organization/notifications).
+
 ## Example Variable
 
 In the example provided:
@@ -79,6 +112,7 @@ In the export modal:
 
 :::info
 - Secret variables and file contents are not exposed directly for security reasons.
+- The description and expiry date of each variable are kept when you export a group and import it again.
 - Exporting multiple groups at once helps you back up or migrate configurations more easily.
 :::
 
@@ -179,6 +213,7 @@ After sharing:
 
 :::info
 - Users in sub-organizations cannot edit, rename, or delete inherited variable groups.
+- Descriptions and expiry dates of inherited variables are visible in sub-organizations, but they are read-only.
 - Any updates made in the root organization will be reflected in all shared sub-organizations.
 :::
 
