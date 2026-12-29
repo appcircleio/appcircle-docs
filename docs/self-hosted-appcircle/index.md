@@ -7,7 +7,7 @@ sidebar_position: 1
 
 import Screenshot from '@site/src/components/Screenshot';
 
-Self-hosted Appcircle enables you to use your own systems and infrastructure for all cloud features.
+[Self-hosted Appcircle](https://appcircle.io/self-hosted) enables you to use your own systems and infrastructure for all cloud features.
 
 By this way, you can build and test your apps on your choice of architectures. You have full control over the build environment. You can also customize your Appcircle installation with various options.
 

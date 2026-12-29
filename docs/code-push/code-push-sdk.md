@@ -11,7 +11,7 @@ import TabItem from '@theme/TabItem';
 
 # CodePush SDK
 
-This section provides comprehensive guidance on how to integrate the Appcircle CodePush SDK into your React Native project, enabling seamless over-the-air (OTA) updates that improve user experience by delivering updates without requiring users to download a new version from the app store.
+This section provides comprehensive guidance on how to integrate the Appcircle CodePush SDK into your React Native project, enabling seamless [over-the-air (OTA) updates](https://appcircle.io/codepush) that improve user experience by delivering updates without requiring users to download a new version from the app store.
 
 https://www.npmjs.com/package/@appcircle/react-native-code-push
 
