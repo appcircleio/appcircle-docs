@@ -29,7 +29,7 @@ After completing the required credentials information in the side panel, your Mi
 
 ### Providing Microsoft Graph API Credentials for Accessing Intune
 
-To send an app from Appcircle to Microsoft Intune, you need to [register an application with the Microsoft Identity Platform](https://learn.microsoft.com/en-us/graph/auth-register-app-v2) and provide this application's credentials.
+To send an app from [Appcircle to Microsoft Intune](https://appcircle.io/intune), you need to [register an application with the Microsoft Identity Platform](https://learn.microsoft.com/en-us/graph/auth-register-app-v2) and provide this application's credentials.
 
 :::info
 Appcircle utilizes [Microsoft Graph APIs to publish apps in Microsoft Intune](https://learn.microsoft.com/en-us/graph/api/resources/intune-graph-overview?view=graph-rest-1.0). Therefore, you need to grant the following permissions to the application you registered and provided credentials for on the Microsoft Identity Platform.
