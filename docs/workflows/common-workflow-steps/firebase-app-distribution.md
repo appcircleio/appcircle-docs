@@ -21,6 +21,8 @@ For more details, please refer to the following links:
 - [**Appcircle Enterprise App Store**](/enterprise-app-store/)
 - [**Appcircle Publish**](/publish-to-stores-module/)
 
+For a detailed comparison, see [Firebase App Distribution and Appcircle](https://appcircle.io/mobile-app-distribution-platforms/firebase).
+
 :::
 
 ### Prerequisites

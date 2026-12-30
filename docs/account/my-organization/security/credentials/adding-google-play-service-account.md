@@ -9,7 +9,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Google Play Service Account
 
-Google Service Account is required to upload your binary to Google Play Store. This JSON key must be added to your account to publish apps to Google Play.
+Google Service Account is required to upload your binary to Google Play Store. This JSON key must be added to your account to [publish apps to Google Play](https://appcircle.io/publish-to-stores).
 
 1. Please go to [Google Cloud Platform](https://console.cloud.google.com/apis) and create a Google Cloud Project.
 

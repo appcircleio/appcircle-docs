@@ -24,6 +24,8 @@ In most cases, you will be using a distribution certificate with the combination
 
 There is a one-to-many relationship between certificates and provisioning profiles, so you may have multiple provisioning profiles associated with a single certificate.
 
+To learn more about signing iOS apps, see the [iOS code signing guide](https://appcircle.io/guides/ios/ios-code-signing).
+
 :::info
 
 For app builds, signing identities are not mandatory. For example, you can use unsigned apps to run on the simulator or on third-party platforms that resign your app, such as AWS Device Farm.
