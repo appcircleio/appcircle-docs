@@ -16,6 +16,12 @@ import RedisDomainCaution from '@site/docs/self-hosted-appcircle/install-server/
 
 # Latest Release Notes
 
+## 4.1.7 - 2026-12-30 <PatchBadge/>
+
+Patch for [4.1.0](#4-1-0)
+
+- <ImprovementTag/> General stability improvements for the Build module. <BuildBadge/> <CloudBadge/>
+
 ## 4.1.6 - 2026-12-26 <PatchBadge/>
 
 Patch for [4.1.0](#4-1-0)
